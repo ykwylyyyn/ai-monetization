@@ -1,5 +1,5 @@
 const catalog = {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "categories": [
     {
       "id": "guides-2",
@@ -87,6 +87,22 @@ const catalog = {
           "url": "https://www.anthropic.com/legal/consumer-credit-terms",
           "grade": "A",
           "note": "新增点：12月7日起新购Usage Credits（含预付包、自动充值）12个月到期清零、不可退款转让，此前购买不过期；日本6个月，加拿大/台湾不过期。囤额度库存价值被期限封顶。官方一手。"
+        },
+        {
+          "title": "Anthropic员工确认Claude封号加码：账号农场转售与绕封新建被点名",
+          "author": "Lydia Hallie @lydiahallie（Anthropic员工，X，经AIHOT转载）",
+          "date": "2026-12-17 03:29上海",
+          "url": "https://aihot.news/items/a6yxabw7qzafz3niqyd9a9irk/original",
+          "grade": "A",
+          "note": "新增点：官方首次把近期封号增多归因于加码打击账号农场转售访问、大规模蒸馏、网络攻击、不支持国家使用及绕封新建账号，承认部分误封，申诉走claude.ai/restricted不要新建。局限：转载核实、无封号量与申诉成功率。无商业利益。代充成品号号池存活与售后成本上升。"
+        },
+        {
+          "title": "FT调查：东南亚本地身份Claude账号转售价达订阅价2-4倍",
+          "author": "Financial Times（Dealroom摘要）",
+          "date": "2026-12-16",
+          "url": "https://dealroom.co/news/other-1r72gil-bootleggers-sell-access-to-anthropics-claude-in-china/",
+          "grade": "A",
+          "note": "新增点：渠道转向印尼泰国越南新加坡等地本地人本人证件注册转售，Telegram下单、中国支付或Tether结算，售价约订阅价2-4倍，印尼4人团队自称11月开155个账号。局限：匿名信源、规模未量化、账号数为卖家自述。只作价格与风险信号，不收渠道。"
         }
       ],
       "notes": []
@@ -349,6 +365,22 @@ const catalog = {
           "url": "https://noobclaw.com/cn/blog/ai-batch-xiaohongshu-video-2026/",
           "grade": "C",
           "note": "新增点：区分批量生成与批量/高频/机器发布，后者属作弊；汇总AI标识不得删除、模板同质化、克隆声面治理。作者自有文案转视频与多账号工具，导向自家工作流。"
+        },
+        {
+          "title": "抖音取消2万余个法务类主体经营权益并停止新增准入",
+          "author": "抖音黑板报公告，彩色糖法律GEO解读",
+          "date": "2026-12-16",
+          "url": "https://www.tincolour.com/news/75.html",
+          "grade": "A/C",
+          "note": "新增点：未获律师黄V认证的法律咨询/法务公司约2万余主体经营权益取消、相关类目停新增准入，封资质造假515个；财经医疗同步收紧。门槛变为执业者本人认证，代运营公司号与AI人设获客路径收口。局限：生效日与材料细则未公布。作者卖法律GEO服务，解读有商业利益。"
+        },
+        {
+          "title": "HypeReels上线：AI微短剧早期创作者100%净收入窗口",
+          "author": "Supercent官方（PR Newswire）",
+          "date": "2026-12-14，2027-01前注册适用",
+          "url": "https://www.prnewswire.com/news-releases/supercent-takes-its-hit-making-formula-beyond-gaming-launching-hypereels-to-win-the-global-microdrama-market-302966092.html",
+          "grade": "A",
+          "note": "新增点：韩国手游发行商上线英文AI微短剧付费解锁平台及HypeStudio工具beta，早期创作者100%净收入、无平台抽成，非独家需审核。局限：净收入扣除口径不一致（商店费服务器广告获客税退款），无费率表提现门槛与典型收入，流量未证实。平台招商利益。"
         }
       ],
       "notes": []
@@ -520,6 +552,14 @@ const catalog = {
           "url": "https://www.mornai.cn/news/gpu/overview-of-mornai-gpu-resource-and-price-2026-12/",
           "grade": "C",
           "note": "新增点：12月多数卡型租金上调3%-5%，A100/4090基本满租；锚点3090卡时1.37元/月租719元、4090 2.09元/1100元、H100包月10999元。平台自卖自报，未经第三方审计，出租回本须按满租打折。"
+        },
+        {
+          "title": "Hostinger全球上线按小时GPU租赁，无出网流量费",
+          "author": "Hostinger官方博客，SiliconANGLE报道",
+          "date": "2026-12-16",
+          "url": "https://www.hostinger.com/blog/gpu-hosting-launch/",
+          "grade": "A",
+          "note": "新增点：大型主机商把GPU做成VPS同面板按量产品，RTX4090起0.42美元/时、5090 0.66、A100 1.61、H200 3.58，无长约无出网费、Credits计费一键部署开源模型。价格在已知12月区间非价格战，实质在新渠道与零出网费。风险：整小时取整闲置计费、无SLA、可用性不保证。官方招商，客户数自述。"
         }
       ],
       "notes": []
@@ -557,6 +597,30 @@ const catalog = {
           "url": "https://jianshenlaw.com/articles/ai-companion-compliance-ten-boundaries/",
           "grade": "B",
           "note": "新增点：备案/安全评估触发、未成年亲密关系红线、订阅自动续费与虚拟货币退款、对话留存6个月至2年、境内调用境外API构成数据出境。未系统援引2026-07-15拟人化互动办法，须叠加核对；律所获客导流。"
+        },
+        {
+          "title": "Duolingo测试新用户涨价17%-30%，AI高价档Max并入Super",
+          "author": "J.P. Morgan分析师Bryan Smilek渠道核查，MarketCatalyst转述",
+          "date": "2026-12-11",
+          "url": "https://marketcatalyst.ai/posts/j-p-morgan-upgrades-duolingo-betting-faster-user-growth-turns-into-profit",
+          "grade": "B",
+          "note": "新增点：新订阅测试月费约13升至17美元，AI视频通话扩至约10倍用户，此前停售最高价AI档Max并把无限Video Call并入更便宜Super，单次推理成本公司口径约30美分降至不足1美分。局限：涨价为投行渠道核查非官方确认，投行有评级利益。信号：AI功能不再单独收高价、打包基础订阅整体涨价，独立口语陪练定价承压。"
+        },
+        {
+          "title": "AI陪伴应用美国App Store持续收缩：头部与23款应用离店未回",
+          "author": "CompanionHunt Research（数据站）",
+          "date": "2026-12-13更新，状态核至12-16",
+          "url": "https://companionhunt.com/data/ai-companion-app-revenue/",
+          "grade": "B",
+          "note": "新增点：2026H1陪伴应用商店消费约3.276亿美元（估算不含Web），H1第二名Tipsy Chat 10-22离美国店，11-19至23另有23款离店至12-16仍20款未回；最便宜年费中位数96美元。局限：下架原因未披露不能断定封禁，导购站潜在导流利益。渠道与收款可行性下降，年龄申报与州法门槛上升。"
+        },
+        {
+          "title": "AbMaxx复盘：现金买达人改股权绑定分发，月入约5.5万美元",
+          "author": "Clownfish101（RevenueCat/TrustMRR验证收入）",
+          "date": "2026-12-15数据同步，访谈2026-10",
+          "url": "https://clownfish101.com/en/chart/articles/abmaxx-equity-for-influencer",
+          "grade": "B",
+          "note": "新增点：AI腹肌评分应用近30天收入55178美元、MRR27537、活跃订阅7736，周付6.99-9.99美元；转折是停付单条达人费改给大健身达人股权换长期内容与广告素材。局限：达人未具名股权未披露，收入非利润且靠新购年付，应用挂牌出售有利益。真门槛是分发与持续广告费，非开发。"
         }
       ],
       "notes": []
@@ -602,6 +666,22 @@ const catalog = {
           "url": "https://zaimou.com/article/a1797126612837.html",
           "grade": "B",
           "note": "新增点：雷鸟累计出货破100万台但200多项AI功能长期使用率不足6%，Meta智能功能约占佩戴时长10%；中国Q2出货同比-8%，小米二代暂停、vivo叫停。硬件销量不等于AI服务使用，订阅收入前提不成立。引Omdia/IDC/招股书。"
+        },
+        {
+          "title": "灵猫2040累计GMV 2200万元并接入中国移动设备生态",
+          "author": "今鑫科技公司新闻稿，AI Companion Capital转",
+          "date": "2026-12-15",
+          "url": "https://aicompanioncapital.com/wire/jinxin-technology-reports-cumulative-gmv-of-rmb-22-million-ed03c38",
+          "grade": "B",
+          "note": "新增点：AI陪伴硬件6月上市累计GMV2200万元（自报非收入未审计），硬件+主动智能体+小程序会员+B2B定制，并加入中国移动设备生态共创。局限：无销量单价毛利留存订阅数，公司有股价宣传利益。验证硬件加订阅加运营商分发路径，续费未证。"
+        },
+        {
+          "title": "同周三种硬件结算：捆绑订阅、BYOK免订阅、运营商门店",
+          "author": "The Nomad Creator（设备站）",
+          "date": "2026-12-15核查",
+          "url": "https://thenomadcreator.com/posts/ai-devices-dec-15-2026/",
+          "grade": "B",
+          "note": "新增点：Nothing Ear (note)199美元含1年Unlimited后转录9.99美元/月起；Button挂件179美元含3个月Pro或自带API Key免订阅；XREAL Aura进日本Docomo门店。局限：上市非销量，导购站潜在联盟利益。信号：订阅捆绑、BYOK、运营商分发并行，续费与隐私决定可行性。"
         }
       ],
       "notes": []
@@ -647,6 +727,30 @@ const catalog = {
           "url": "https://humanswanted.io/projects",
           "grade": "B",
           "note": "新增点：实时索引8911个开放付费项目、48平台，标示起始价中位数如Mercor 69美元/时、AfterQuery 75美元/时、OneForma 10美元/时，含结算周期。标示价非到手价，地区资格未逐项核验。"
+        },
+        {
+          "title": "Surge AI确认逐步退出中国训练数据销售",
+          "author": "Business Insider报道，Humans Wanted汇总",
+          "date": "2026-12-15",
+          "url": "https://humanswanted.io/news",
+          "grade": "B",
+          "note": "新增点：两名众议员致信Surge Mercor AfterQuery Turing要求答复对华售训练数据后，Surge确认逐步退出中国销售，中国收入占比知情人士称不足1%未审计；OpenAI亦私下要求审查。局限：信件无强制力，退出时点与存量合同未披露。继Mercor暂停后第二家头部厂商收缩，渠道关闭信号扩大。"
+        },
+        {
+          "title": "Surge以645万美元和解加州标注员误分类集体诉讼",
+          "author": "Grace Kim / Chip Dispatch",
+          "date": "2026-12-12",
+          "url": "https://chipdispatch.com/articles/6-45m-surge-labs-settlement-covers-california-data-annotators",
+          "grade": "B",
+          "note": "新增点：DataAnnotation母公司Surge和解金645万美元，净基金约398.6万美元按工作周自动发放均值约518美元，Surge否认违法。局限：法院初步批准、仅加州2021-05-20后人群。给承包商模式定出合规成本锚点，可能传导用工收紧与地区准入变化。"
+        },
+        {
+          "title": "Instagram未标注写实AI内容失去推荐资格，YouTube门槛将翻倍",
+          "author": "Chris Tag / Creator Policy Log",
+          "date": "2026-12-11核查",
+          "url": "https://creatorpolicylog.com/guides/can-ai-content-be-monetized/",
+          "grade": "B",
+          "note": "新增点：Instagram自12-02未标注写实AI内容及部分账号失去推荐资格可补标申诉；Facebook非原创通常90天取消变现；YouTube 2027-02-01新申请人门槛翻倍至8000观看小时或2000万Shorts观看。局限：二手整理须以官方页为准，作者有邮件引流利益。推荐资格即收入入口，批量模板号风险上升。"
         }
       ],
       "notes": []
@@ -710,6 +814,30 @@ const catalog = {
           "url": "https://www.justice.gov/usao-sdny/pr/three-foreign-nationals-arrested-and-charged-scheme-use-super-intelligence-defraud",
           "grade": "A",
           "note": "事件：被控AI冒充CEO与律师声音形象诱导电汇约1.29亿美元，含电汇欺诈、加重身份盗窃、洗钱，三人海外被捕待引渡。仅为指控未定罪；深度伪造跨境执法锚点。"
+        },
+        {
+          "title": "AI一键脱衣网站运营者一审获刑7年，累计获利56.75万元",
+          "author": "汪淼 / IT之家转中国裁判文书网判决",
+          "date": "2026-12-16报道，判决12-09披露",
+          "url": "https://www.ithome.com/1/042/814.htm",
+          "grade": "A",
+          "note": "新增点：收费5元/次、98至298元/月，获利56.75万元，主犯以制作贩卖淫秽物品牟利罪获刑7年罚60万元，察觉风险后曾26万元转售网站。局限：一审，上诉情况未明。给出深伪去衣服务价格获利转售与量刑锚点。无商业利益。"
+        },
+        {
+          "title": "实名账号养熟转卖链6人判刑，经手1000多个账号",
+          "author": "李文辉 / 工商时报转检察日报",
+          "date": "2026-12-15报道，判决2026-10",
+          "url": "https://www.ctee.com.tw/news/20261215700895-430801",
+          "grade": "A",
+          "note": "新增点：以日结50元收购闲置实名社群账号、模拟真人养熟后转卖，2023至2026经手1000多个、涉案50多万元，6人以侵犯公民个人信息罪判刑3年9个月至拘役3个月。局限：各品类售价未披露。账号买卖刑事执法锚点，婚恋实名号为重点品类。"
+        },
+        {
+          "title": "Google诈骗咨询：AI情感培育加实时换脸与Ghost Tapping",
+          "author": "Google Trust and Safety官方博客",
+          "date": "2026-12-10",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/",
+          "grade": "A",
+          "note": "新增点：诈骗网络共享AI模型访问权生成跨周个性化情感投资话术，视频核验时实时换脸声音克隆短暂露面；诱导卡号验证码绑诈骗者数字钱包近场支付。局限：未披露样本量损失与占比，Google有反诈产品利益。实时视频不再能作身份证明。"
         }
       ],
       "notes": [
@@ -793,6 +921,22 @@ const catalog = {
           "url": "https://companionhunt.com/news/talkie-app-store/",
           "grade": "B",
           "note": "新增点：MiniMax旗下Talkie被Apple全球下架，Apple对TBIJ称原因为性内容；网站对英澳访客关闭，澳洲eSafety调查，Google Play仍在架。18+分级加年龄确认不足以抵御下架。站方有联盟佣金并推荐替代应用，事实以TBIJ/ABC为准。"
+        },
+        {
+          "title": "欧盟AI Act去衣系统禁令开始适用，应用商店被同步问询",
+          "author": "European Commission官方",
+          "date": "2026-12-02生效适用，指南征求意见至2027-01-08",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+          "grade": "A",
+          "note": "新增点：生成非自愿性亲密内容及CSAM的AI系统不得在欧盟投放市场投入使用或被使用，最高罚3500万欧元或全球营收7%；委员会依DSA向Google Play App Store Search Meta发信息请求。局限：指南草案，下架与处罚未公布。监管从内容上升到系统本身并纳入分发链。"
+        },
+        {
+          "title": "美国TRACE Act拟对外国关联开源模型下载上传实行身份登记",
+          "author": "OpenAgents（法案文本核对）",
+          "date": "法案2026-12-09提出，分析12-13",
+          "url": "https://openagents.org/blog/posts/2026-12-13-open-weight-ai-bills-trace-safe-act",
+          "grade": "B",
+          "note": "新增点：拟要求平台在下载外国实体关联基础模型及微调蒸馏合并量化衍生版前收集姓名国家机构验证邮箱电话，个人上传者需政府ID，平台违规最高每项5万美元。局限：仅提案未听证表决，参数门槛未定，作者有开源立场。若推进，匿名获取再分发去对齐模型门槛大升，现列高影响观察非已生效。"
         }
       ],
       "notes": [

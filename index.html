@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI变现方式汇总 · 攻略与博主索引</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--text:#17202a;--muted:#667085;--line:#e4e7ec;--accent:#2563eb;--accent2:#7c3aed}
+@media(prefers-color-scheme:dark){:root{--bg:#0f141b;--card:#171e28;--text:#e8edf3;--muted:#98a2b3;--line:#26303d;--accent:#6aa6ff;--accent2:#b79cff}}
+*{box-sizing:border-box} body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);line-height:1.75}
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.head{max-width:1280px;margin:auto;padding:14px 20px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+h1.title{font-size:20px;margin:0} .sub{color:var(--muted);font-size:13px}
+.search{flex:1;min-width:220px} input{width:100%;padding:10px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--text);font-size:15px}
+.tabs{display:flex;gap:8px} .tab{border:1px solid var(--line);background:var(--card);color:var(--text);padding:8px 16px;border-radius:999px;cursor:pointer;font-size:14px}
+.tab.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+.layout{max-width:1280px;margin:auto;display:grid;grid-template-columns:280px 1fr;gap:20px;padding:20px}
+aside{position:sticky;top:86px;align-self:start;max-height:calc(100vh - 106px);overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px}
+.navtitle{width:100%;text-align:left;background:none;border:0;color:var(--text);font-weight:700;font-size:15px;padding:8px;cursor:pointer}
+.navlink{display:block;color:var(--muted);text-decoration:none;font-size:13px;padding:5px 8px 5px 16px;border-radius:8px}
+.navlink:hover{background:var(--bg);color:var(--accent)}
+main{min-width:0} .doc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px 34px;margin-bottom:20px}
+.doc.hidden{display:none}
+h1{font-size:28px;line-height:1.3} h2{font-size:22px;margin-top:36px;padding-top:18px;border-top:2px solid var(--line)}
+h3{font-size:18px;margin-top:26px;color:var(--accent)} h4{font-size:16px}
+p,li{font-size:15px} a{color:var(--accent);word-break:break-all} code{background:var(--bg);padding:1px 6px;border-radius:6px;font-size:13px}
+.tablewrap{overflow:auto;margin:14px 0} table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top} th{background:var(--bg)}
+mark{background:#fde68a;color:#111;padding:0 2px;border-radius:3px}
+.badge{display:inline-block;background:linear-gradient(90deg,var(--accent),var(--accent2));color:#fff;border-radius:999px;padding:2px 10px;font-size:12px;margin-left:8px;vertical-align:middle}
+@media(max-width:860px){.layout{grid-template-columns:1fr;padding:12px} aside{position:static;max-height:none} .doc{padding:20px 18px}}
+</style></head><body>
+<header><div class="head">
+<div><h1 class="title">AI变现方式汇总<span class="badge">2026-12-16</span></h1><div class="sub">12大类 · 新兴/成熟/衰退/过期 · 攻略与博主索引 · 每6小时维护</div></div>
+<div class="search"><input id="q" type="search" placeholder="搜索：跑台子、Polymarket、Claude KYC、小红书、无审核、博主名…"></div>
+<div class="tabs"><button class="tab active" data-tab="all">全部</button><button class="tab" data-tab="summary">方式汇总</button><button class="tab" data-tab="guides">攻略博主</button></div>
+</div></header>
+<div class="layout"><aside><div class="navgroup"><button class="navtitle" data-target="doc-summary">变现方式汇总</button><a class="navlink" href="#summary-1" data-doclink="summary">结论先行</a><a class="navlink" href="#summary-2" data-doclink="summary">一、新兴方向</a><a class="navlink" href="#summary-7" data-doclink="summary">二、成熟方向</a><a class="navlink" href="#summary-16" data-doclink="summary">三、衰退 / 历史过期</a><a class="navlink" href="#summary-17" data-doclink="summary">四、按人群的可行性排序</a><a class="navlink" href="#summary-18" data-doclink="summary">五、持续维护规则</a><a class="navlink" href="#summary-19" data-doclink="summary">六、2026-12-16补采：第一轮遗漏方向</a><a class="navlink" href="#summary-26" data-doclink="summary">七、完整分类树（维护口径）</a><a class="navlink" href="#summary-27" data-doclink="summary">八、覆盖口径修正（2026-12-16）</a><a class="navlink" href="#summary-28" data-doclink="summary">九、无审核 / 去对齐大模型路线（单独大类）</a></div><div class="navgroup"><button class="navtitle" data-target="doc-guides">攻略与博主索引</button><a class="navlink" href="#guides-1" data-doclink="guides">总索引源</a><a class="navlink" href="#guides-2" data-doclink="guides">1. 额度与账号套利</a><a class="navlink" href="#guides-3" data-doclink="guides">2. 金融交易</a><a class="navlink" href="#guides-4" data-doclink="guides">3. 开源产品化与开发者生态</a><a class="navlink" href="#guides-5" data-doclink="guides">4. 内容与流量（自媒体采集→分析→生成→分发）</a><a class="navlink" href="#guides-6" data-doclink="guides">5. 电商与跨境</a><a class="navlink" href="#guides-7" data-doclink="guides">6. 企业与垂直行业</a><a class="navlink" href="#guides-8" data-doclink="guides">7. 基础设施（算力/数据/部署）</a><a class="navlink" href="#guides-9" data-doclink="guides">8. 消费应用（陪伴/角色/教育等）</a><a class="navlink" href="#guides-10" data-doclink="guides">9. AI硬件</a><a class="navlink" href="#guides-11" data-doclink="guides">10. 劳动力与平台任务</a><a class="navlink" href="#guides-12" data-doclink="guides">11. 风险/禁区观察</a><a class="navlink" href="#guides-13" data-doclink="guides">12. 无审核/去对齐大模型</a><a class="navlink" href="#guides-14" data-doclink="guides">更新规则</a></div></aside><main><section class="doc" id="doc-summary" data-doc="summary"><h1 id="summary-0">AI变现方式汇总与持续维护基线</h1>
+<p>更新：2026-12-16（Asia/Shanghai）</p>
+<p>来源范围：GitHub开源项目、X公开讨论的二次报道、公开行业分析。收益数字多为当事人/平台自述，未独立审计；成本为公开锚点或区间估算，入场前须复核。</p>
+<p>边界：本文做机制、成本、门槛、可行性和风险分析，不提供批量注册、逆向鉴权、提取令牌、绕过KYC/地区限制、盗刷退款等可复现操作步骤。</p>
+<h2 id="summary-1">结论先行</h2>
+<ul>
+<li>当前最热但已快速衰退：跑台子/跑付。12月12日爆发，12月13日已出现队列饱和、暂停上号；公开复盘显示拿到结算者中过半未收回母号+子号硬成本。新手现在追入的期望值明显低于首日，封号、结算、资金与法律风险最高。</li>
+<li>最值得长期维护：卖结果而非卖额度——垂直AI SaaS、企业自动化交付、内容/设计生产线、数据API、Skills/MCP/Agent资产。启动慢，但可积累客户、品牌和复购。</li>
+<li>辅助型生意：虚拟卡、eSIM、代充、合租本质是支付/账号/通信基础设施的差价与服务费，不是AI产品本身。利润来自信息差和售后承担，门槛在KYC、支付通道、库存、退款与合规，不在技术。</li>
+<li>已过期或高度内卷：通用GPT套壳聊天站、Midjourney免费额度/低价合租、泛提示词包、AI头像/Logo低价单、免费额度批量转卖、退款套利、模型掉包、低质SEO站群。</li>
+</ul>
+<h2 id="summary-2">一、新兴方向</h2>
+<h3 id="summary-3">1. 跑台子 / 跑付（爆发后衰退，极高风险）</h3>
+<ul>
+<li>机制概述：把高阶消费级AI订阅或云接口额度，经第三方平台拆成按量Token转卖，按官方等值美元额度结算，公开报道称12月12日前后结算约2.1-2.4元人民币/1美元额度，日结USDT。</li>
+<li>公开成本锚点：低价区Google AI Ultra母号约1170-1350元，子号为数十元级耗材；配齐常见硬成本约1500-1600元。另有服务器、支付、账号损耗和时间成本。</li>
+<li>收益结构：理论上子号跑满一轮可回本，但实际取决于排队、并发、存活时长、平台结算价和是否被封。12月13日平台已因账号涌入出现速率暴跌、队列卡死、暂停开号。</li>
+<li>公开复盘：某代理两天实发19.4万元、99人拿到结算；复盘称其背后有103个母号、387个子号，54人不足1000元，未覆盖硬成本，收益被少数大户拉高。</li>
+<li>门槛：表面低，实际需要稳定账号来源、海外支付、低价区订阅、平台准入、USDT结算和快速止损；新手信息滞后是最致命门槛。</li>
+<li>可行性：首日信息差高、现在低。机制违反消费级订阅转售/共享边界的概率高，存在封号、余额冻结、平台跑路、资金来源污染、非法经营及数据安全风险。</li>
+<li>维护信号：新台子结算价、暂停/恢复上号、官方家庭共享与Antigravity权益收紧、封号波次、监管/执法、结算延迟。只报新机制或实质变化，不重复晒收益截图。</li>
+<li>来源：<a href="https://techflowpost.substack.com/p/ai-token" target="_blank" rel="noopener">https://techflowpost.substack.com/p/ai-token</a> ；<a href="https://binnn.top/x-brief-2026-12-12-pm/" target="_blank" rel="noopener">https://binnn.top/x-brief-2026-12-12-pm/</a></li>
+</ul>
+<h3 id="summary-4">2. Skills / MCP / Agent资产市场（新兴，合法路径）</h3>
+<ul>
+<li>机制：把一个可复用工作流打包为SKILL.md、MCP服务器、n8n工作流或小型Agent，在市场按次/按份出售；买家买的是可执行结果，不是提示词。</li>
+<li>公开平台条件示例：部分市场创作者保留70%-90%，少数按用量分成；常见门槛是Stripe收款、人工/安全审核、退款期和最低提现额。平台仍早期，流量与平均收入不透明。</li>
+<li>成本：0-500元启动（域名/服务器/API测试），主要成本是开发、文档、演示和维护；若接付费API，还需预付额度与防滥用。</li>
+<li>门槛：能解决一个具体岗位问题、稳定运行、处理密钥与隐私、持续适配模型/客户端变化。</li>
+<li>可行性：中高，适合开发者。先做免费版获客，再卖专业版、托管版或企业支持；不要只卖泛提示词。</li>
+<li>风险：市场抽成/规则变化、盗版复制、Stripe地区与税务、工具被官方功能替代。</li>
+<li>来源：<a href="https://www.agenthustles.com/answers/sell-ai-skills/" target="_blank" rel="noopener">https://www.agenthustles.com/answers/sell-ai-skills/</a> ；<a href="https://dev.to/kirothebot/the-state-of-mcp-monetization-in-2026-where-builders-actually-get-paid-34k9" target="_blank" rel="noopener">https://dev.to/kirothebot/the-state-of-mcp-monetization-in-2026-where-builders-actually-get-paid-34k9</a></li>
+</ul>
+<h3 id="summary-5">3. Agent部署与自动化服务（新兴到成熟）</h3>
+<ul>
+<li>机制：用OpenClaw、n8n、Dify、browser-use、Firecrawl等开源组件，为商家/团队部署客服、线索整理、舆情监控、报表、内容分发、内部知识库，收实施费+月维护费。</li>
+<li>开源线索：MakeMoneyWithAI汇总了OpenClaw、n8n、Firecrawl、Ollama等项目及其变现设想；Awesome OpenClaw Money Maker汇总自动化、内容、获客等方向，但其中交易/空投类收益不稳定。</li>
+<li>成本：云服务器约50-500元/月，模型API按量，域名与监控小额；获客和售后是主要隐性成本。</li>
+<li>门槛：销售、业务理解、集成与稳定性；纯技术部署容易被客户自学替代，必须绑定数据、流程或结果指标。</li>
+<li>可行性：高。建议卖“一个部门的一个流程”，例如电商评论监控、销售线索清洗、会议纪要到CRM，而不是卖通用AI助手。</li>
+<li>风险：许可证限制。n8n/Dify等并非无条件可做多租户SaaS底座；对外服务前逐项核对许可证与商业授权。</li>
+<li>来源：<a href="https://github.com/garylab/MakeMoneyWithAI" target="_blank" rel="noopener">https://github.com/garylab/MakeMoneyWithAI</a> ；<a href="https://github.com/BlockRunAI/awesome-OpenClaw-Money-Maker" target="_blank" rel="noopener">https://github.com/BlockRunAI/awesome-OpenClaw-Money-Maker</a></li>
+</ul>
+<h3 id="summary-6">4. Agent钱包 / x402微支付（实验期）</h3>
+<ul>
+<li>机制：Agent按次用USDC等支付API、数据和工具，形成机器对机器购买。</li>
+<li>成本：开发与链上手续费低，但需钱包安全、预算上限、审计和异常熔断。</li>
+<li>门槛：合规、税务、客户接受度、平台生态成熟度。</li>
+<li>可行性：低到中，适合做技术储备和海外开发者产品，不适合作为近期现金流主线。</li>
+<li>风险：资金被Agent误花、价格波动、监管与平台规则、真实付费需求不足。</li>
+</ul>
+<h2 id="summary-7">二、成熟方向</h2>
+<h3 id="summary-8">5. 开源AI SaaS二次开发（垂直工具）</h3>
+<ul>
+<li>机制：用开源AI SaaS脚手架补齐账号、计费、积分、防滥用、联盟分销，再做一个垂直工作流，如合同审阅、电商图片、简历、行业报告、短视频脚本。</li>
+<li>开源线索：Velobase Harness定位为MIT许可的AI SaaS基础设施，含用量计费、支付、归因、联盟与防滥用；仍需自己完成产品工作流。</li>
+<li>成本：服务器/数据库/对象存储约100-1000元/月起，模型API为变动成本，支付通道抽成与退款损耗另计。</li>
+<li>门槛：开发、支付收款、获客、客服、内容安全与备案/税务（按经营地）。</li>
+<li>可行性：中高。通用聊天/写作套壳已过期，垂直数据、行业模板、分发渠道才是壁垒。</li>
+<li>来源：<a href="https://github.com/velobase/velobase-harness?ref=madewithreactjs.com" target="_blank" rel="noopener">https://github.com/velobase/velobase-harness?ref=madewithreactjs.com</a></li>
+</ul>
+<h3 id="summary-9">6. 内容与设计生产线</h3>
+<ul>
+<li>机制：MoneyPrinterTurbo等做脚本、配音、字幕、素材拼接；ComfyUI做电商图、广告图、角色一致性；AiToEarn/social-auto-upload类工具做多平台分发。变现靠带货、广告、代运营、素材包或企业订单。</li>
+<li>成本：本地GPU一次性投入高；云GPU/API按量。素材版权、配音、剪辑审核和账号运营是持续成本。</li>
+<li>门槛：选题与账号权重、平台AI标识/版权规则、批量内容同质化。</li>
+<li>可行性：中。单账号搬运式矩阵衰退快；为商家做可复盘的商品内容、本地生活短视频、企业培训视频更稳。</li>
+<li>风险：平台限流/封号、素材侵权、虚假宣传、许可证（ComfyUI GPL、Remotion商业授权等需核对）。</li>
+</ul>
+<h3 id="summary-10">7. 合规API网关 / 企业内部聚合</h3>
+<ul>
+<li>机制：New API、One API等开源网关统一多模型接口、额度、计费和日志。合法版本是企业内部使用，或使用已授权的上游API向客户提供明确服务。</li>
+<li>开源状态：One API为MIT但版本更新停滞；New API功能更完整但为AGPLv3加附加条款，网络服务对外提供需履行开源义务或取得商业授权。</li>
+<li>成本：服务器50-500元/月起，上游API预付与坏账、日志存储、内容安全和客服成本随规模上升。</li>
+<li>门槛：上游授权、经营资质、数据出境/隐私、日志留存、税务发票、SLA。</li>
+<li>可行性：企业内部高；面向公众低价转售低且风险高。低于官方价很多的货源通常意味着号池、逆向、免费额度或模型掉包，不能只看倍率。</li>
+<li>来源：<a href="https://www.apiseven.com/one-api-vs-new-api" target="_blank" rel="noopener">https://www.apiseven.com/one-api-vs-new-api</a></li>
+</ul>
+<h3 id="summary-11">8. API中转站 / 号池低价Token（成熟但高风险）</h3>
+<ul>
+<li>机制：聚合官方API、云厂商配额、订阅号池或逆向客户端额度，向开发者按量/包月出售。</li>
+<li>成本：服务器低，真正成本是上游额度、封号损耗、退款、客服、支付与资金沉淀；包月超售在用量突增时会倒挂。</li>
+<li>门槛：货源、稳定性、计费透明度、客户信任。公开抽检称部分渠道货不对板，价格差可达20倍，根源在货源分层。</li>
+<li>可行性：头部靠规模与信任，尾部靠低价但跑路/断供频繁。个人新入局不建议把预付资金沉淀当利润。</li>
+<li>风险：封号、数据泄露、模型掉包、虚报Token、监管与刑事案例、USDT资金污染。</li>
+<li>来源：<a href="https://macin.top/posts/633c631/" target="_blank" rel="noopener">https://macin.top/posts/633c631/</a> ；<a href="https://2aran.com/claude-relay-market" target="_blank" rel="noopener">https://2aran.com/claude-relay-market</a></li>
+</ul>
+<h3 id="summary-12">9. 代充 / 合租 / 镜像（成熟、薄利、灰色）</h3>
+<ul>
+<li>机制：利用低价区、家庭组、批量采购或共享账号，为用户开通ChatGPT/Claude/Gemini等订阅，赚差价和售后服务费。</li>
+<li>成本：库存账号、支付工具、退款准备金、平台保证金与客服；价格战使单均毛利快速变薄。</li>
+<li>门槛：稳定货源、风控后补号/退款能力、获客渠道。真正暴利常来自卖课/代理裂变，而非代充本身。</li>
+<li>可行性：中低。适合已有流量和售后体系者；新手容易被上游断供、封号和退款吞掉利润。</li>
+<li>风险：违反平台条款、账号回收、隐私泄露、黑卡/盗刷上游、消费者投诉与平台封店。</li>
+</ul>
+<h3 id="summary-13">10. 虚拟卡代开（辅助服务，高合规门槛）</h3>
+<ul>
+<li>机制：帮用户选择/开通可支付海外AI订阅的虚拟或实体卡，收咨询、开卡差价、充值与售后费。</li>
+<li>成本：开卡费、充值手续费、汇率差、库存与拒付准备金；客服成本高，因为失败原因常在商户风控、地区、3DS、余额与卡段信誉。</li>
+<li>门槛：KYC身份、居住地/地址证明、资金来源、发卡机构政策。历史渠道频繁停发或收紧大陆身份申请，不能用旧教程判断。</li>
+<li>可行性：只做公开信息咨询、选卡与本人实名开卡陪跑，相对可行；代持身份、代收资金、批量开卡转售风险极高，不纳入可执行方案。</li>
+<li>维护信号：发卡方停发/恢复、KYC材料变化、AI商户成功率、拒付/冻卡、费用变化。已停或收紧渠道移入过期库，不再推荐。</li>
+</ul>
+<h3 id="summary-14">11. eSIM代购买 / 代激活（辅助服务，分合法与高风险两类）</h3>
+<ul>
+<li>合法版本：通过批发平台向旅行者转售数据eSIM，赚套餐差价；或提供选套餐、安装指导和售后。成本是批发预付、退款、客服和流量库存，毛利通常薄，靠渠道流量。</li>
+<li>高风险版本：用他人身份、批量号码或代激活来绕过地区/KYC/账号验证。此类不纳入可执行方案，存在身份盗用、SIM swap、账号黑产和运营商封禁风险。</li>
+<li>成本：批发余额、支付手续费、未激活/过期库存、退款；低价二级经销商有突然停运、QR失效和隐藏续费案例。</li>
+<li>门槛：批发供应商、目的地覆盖、激活成功率、售后时区、消费者保护。</li>
+<li>可行性：旅行数据eSIM中低（竞争激烈）；AI账号用途的代激活低且风险高。</li>
+<li>来源：<a href="https://esimtao.com/wiki/blog-esim-blacklist-2026" target="_blank" rel="noopener">https://esimtao.com/wiki/blog-esim-blacklist-2026</a> ；<a href="https://pinkcard.cc/en/guides/esim-access-charge-explained/" target="_blank" rel="noopener">https://pinkcard.cc/en/guides/esim-access-charge-explained/</a></li>
+</ul>
+<h3 id="summary-15">12. 卖课 / 社群 / 代理裂变（成熟，但信誉风险高）</h3>
+<ul>
+<li>机制：把跑台子、代充、中转、虚拟卡等信息差包装成课程、陪跑、代理资格和工具包。</li>
+<li>成本：内容与投流低，退款、投诉和声誉成本高。</li>
+<li>门槛：流量与可信战绩；玩法过期速度常快于课程交付周期。</li>
+<li>可行性：短期现金流高，长期低。若做，应卖可验证的工具、数据监测和售后服务，并明确过期与风险，不承诺收益。</li>
+</ul>
+<h2 id="summary-16">三、衰退 / 历史过期</h2>
+<div class="tablewrap"><table><thead><tr><th>方向</th><th>状态</th><th>衰退原因</th><th>替代</th></tr></thead><tbody>
+<tr><td>通用GPT/MJ套壳站</td><td>过期</td><td>官方免费/低价、获客贵、同质化</td><td>垂直工作流SaaS</td></tr>
+<tr><td>Midjourney免费25张/低价合租</td><td>过期</td><td>免费试用取消、账号风控</td><td>ComfyUI/官方API设计服务</td></tr>
+<tr><td>免费API额度批量转卖</td><td>高风险衰退</td><td>注册风控、额度回收、执法案例</td><td>授权上游的企业网关</td></tr>
+<tr><td>退款套利/模型掉包/虚报Token</td><td>禁区</td><td>欺诈与数据风险</td><td>透明计费、官方/云厂商渠道</td></tr>
+<tr><td>泛提示词包/AI头像/Logo低价单</td><td>内卷</td><td>供给无限、客单价崩塌</td><td>行业模板+交付服务</td></tr>
+<tr><td>AutoGPT式全自动赚钱Agent</td><td>概念过期</td><td>稳定性、成本、真实需求不足</td><td>有边界的自动化流程</td></tr>
+<tr><td>低质SEO站群/批量搬运短视频</td><td>衰退</td><td>搜索与平台打击同质内容</td><td>原创垂类内容与商家服务</td></tr>
+<tr><td>旧虚拟卡渠道</td><td>逐个过期</td><td>停发、KYC收紧、商户拒付</td><td>只维护当前可核实渠道</td></tr>
+<tr><td>跑台子首日红利</td><td>快速衰退</td><td>账号涌入、队列饱和、封号</td><td>只监控新机制，不追旧结算价</td></tr>
+</tbody></table></div>
+<h2 id="summary-17">四、按人群的可行性排序</h2>
+<ol>
+<li>有开发能力：Skills/MCP资产、垂直SaaS、企业自动化交付。</li>
+<li>有商家/行业资源：n8n/Dify流程交付、内容生产线、内部API网关。</li>
+<li>有流量：工具测评、选卡/eSIM咨询、合规代办陪跑、数据监测订阅。</li>
+<li>无技术无流量：先做一个具体服务样品获客，不建议囤账号、囤卡、囤eSIM或预付中转站额度。</li>
+<li>只想套利：跑台子、代充、号池的窗口以天计，信息滞后即为接盘；仓位必须按可全损处理，且法律风险不能用仓位管理消除。</li>
+</ol>
+<h2 id="summary-18">五、持续维护规则</h2>
+<ul>
+<li>频率：每6小时检查GitHub与X公开资源；无新增机制或实质变化时不推送。</li>
+<li>分类：新兴（0-30天）、成熟（可持续3个月以上）、衰退（利润/成功率明显下降）、过期（渠道关闭或规则失效）。</li>
+<li>每条推送字段：方向、状态、机制、公开成本、门槛、可行性、收益结构、主要风险、与上一版相比的变化、来源链接、核查时间。</li>
+<li>去重：同一机制换名字、换台子、晒收益不算新增；新渠道、新结算结构、新官方规则、新开源项目且能改变成本/门槛，才算新增。</li>
+<li>证据等级：官方/GitHub仓库 &gt; 当事人原始帖 &gt; 媒体复盘 &gt; 代理宣传。代理收益截图默认降权。</li>
+</ul>
+<h2 id="summary-19">六、2026-12-16补采：第一轮遗漏方向</h2>
+<p>第一轮偏重订阅套利、API中转和开源SaaS，采集不全。以下方向纳入同一维护库，后续与跑台子等方向同等监控。</p>
+<h3 id="summary-20">13. AI量化交易：股票 / 基金 / 期货</h3>
+<ul>
+<li>子方向：机器学习选股、因子挖掘、多Agent投研、新闻/财报情绪、组合优化、自动调仓、策略回测、卖投研工具/数据终端、卖策略/信号/跟单、代客理财。</li>
+<li>开源线索：Qlib做AI选股与回测，vn.py/VeighNa接国内股票期货接口，TradingAgents/TradingAgents-CN做多Agent投研，daily_stock_analysis做多市场分析与推送，AKShare/Tushare/yfinance做数据层。</li>
+<li>成本：数据费、服务器、模型API通常每月数百至数千元；真正成本是本金、滑点、手续费、回测过拟合和策略失效。基金方向还涉及申赎费、净值滞后和组合再平衡，不适合高频叙事。</li>
+<li>门槛：数据质量、样本外验证、交易接口、程序化交易报告、风控与资金管理。LLM适合读新闻财报和生成假设，不等于能预测价格。</li>
+<li>可行性：自用投研工具中高；靠策略稳定盈利低到中，取决于真实alpha；卖工具/数据服务中高；卖信号、荐股、代客理财、凑钱做基金在中国合规门槛极高，未经核准不得从事证券投资咨询，私募基金需登记且不得向非合格投资者募集或承诺保本。</li>
+<li>风险：过拟合、未来函数、幸存者偏差、流动性、极端行情、接口故障、账户出借、非法荐股/非法经营。</li>
+<li>来源：<a href="https://quantarenas.com/zh/frameworks/" target="_blank" rel="noopener">https://quantarenas.com/zh/frameworks/</a> ；<a href="https://www.socratopia.app/library/ai-quant-investing-zh/chapter-24" target="_blank" rel="noopener">https://www.socratopia.app/library/ai-quant-investing-zh/chapter-24</a></li>
+</ul>
+<h3 id="summary-21">14. AI量化交易：加密货币</h3>
+<ul>
+<li>子方向：趋势/均值回归、网格、DCA、资金费率套利、跨所价差、做市、清算/链上数据、MEV、空投交互、跟单、卖机器人/信号/数据API。</li>
+<li>开源线索：Freqtrade做方向性策略与回测，Hummingbot做做市与套利，CCXT接100+交易所，NautilusTrader做低延迟回测/实盘；资金费率方向已有扫描器、SDK与MCP只读数据服务。</li>
+<li>成本：服务器与数据API低至每月几十美元，资金费率工具公开价有30美元/月、API 100美元/月等锚点；真实成本是四笔手续费、入场基差、借币利率、深度与爆仓保证金。</li>
+<li>门槛：交易所API与密钥安全、费率层级、资金分散、7x24监控、极端波动熔断。表面APR不等于净收益，结算周期、手续费和入场价差可抹去数天套息。</li>
+<li>可行性：资金费率/跨所套利对有资金和工程能力者中；网格/DCA只是纪律工具，不创造alpha；做市/MEV门槛高；卖只读数据、扫描器、MCP工具比卖收益承诺更可持续。</li>
+<li>风险：交易所跑路/冻结、API密钥泄露、杠杆爆仓、稳定币脱锚、链上合约漏洞、托管型AI机器人诈骗。资金交给运营方的项目不纳入方案。</li>
+<li>来源：<a href="https://countroom.org/zh/articles/funding-rate-arbitrage-tools-github-apis" target="_blank" rel="noopener">https://countroom.org/zh/articles/funding-rate-arbitrage-tools-github-apis</a> ；<a href="https://capyrate.com/zh/wiki/trading-bots" target="_blank" rel="noopener">https://capyrate.com/zh/wiki/trading-bots</a></li>
+</ul>
+<h3 id="summary-22">15. Polymarket / 预测市场</h3>
+<ul>
+<li>子方向：YES+NO组合套利、跨平台套利（Polymarket/Kalshi/体育博彩）、做市赚价差与返佣、新闻速度交易、领域专长定价、天气/体育/政治/加密短周期市场、跟单、卖扫描器/数据/机器人。</li>
+<li>开源线索：Polymarket官方Agents与参考做市、PolyBot、CloddsBot、各类套利扫描与MCP工具。注意旧py-clob-client已归档，部分项目在CLOB V2后实盘不可用，只能纸面交易；新项目须核对当前SDK。</li>
+<li>成本：服务器与数据低，资金占用是主成本；做市和套利需要足够库存分散市场，短周期市场拼延迟与手续费层级。</li>
+<li>门槛：概率校准、结算规则理解、限价单执行、钱包与私钥安全、地区可用性。公开链上研究称仅12.7%-16%钱包最终盈利，约1.25%-2%净赚超过1000美元，零和且扣费后负和。</li>
+<li>可行性：结构性套利/做市对工程型玩家中；靠AI预测新闻方向低到中；跟单和BTC 5/15分钟市场衰退快、竞争激烈；卖数据与风控工具更稳。</li>
+<li>风险：结算争议、规则不一致、流动性枯竭、内幕交易、地区限制、私钥被恶意机器人盗取。</li>
+<li>来源：<a href="https://github.com/cryptuon/polybot" target="_blank" rel="noopener">https://github.com/cryptuon/polybot</a> ；<a href="https://github.com/sssobolevski/polymarket-bots" target="_blank" rel="noopener">https://github.com/sssobolevski/polymarket-bots</a> ；<a href="https://polymarket.review/can-you-make-money-on-polymarket/" target="_blank" rel="noopener">https://polymarket.review/can-you-make-money-on-polymarket/</a></li>
+</ul>
+<h3 id="summary-23">16. Claude KYC / 代认证 / 已验证账号</h3>
+<ul>
+<li>机制：Anthropic自2026年4月起对部分用户要求实体证件加现场自拍核验，中文市场随即出现代认证与已过验证账号。公开报价从50-366元的核验服务，到350-2400元的所谓当地人注册账号不等，均为卖家标价或媒体报道，未经平台证实。</li>
+<li>成本：表面几十至数百元，隐性成本是账号被封、订阅费损失、付款信息与对话数据暴露、身份被重复使用。</li>
+<li>门槛：本质是借用他人证件与人脸冒充账号持有人，并规避不支持地区限制；2026年11月Anthropic新版政策明确禁止未经授权转售/代理、让不支持地区用户使用和欺诈付款。</li>
+<li>可行性：不纳入可执行方案。只监控价格、封号波次、政策变化和诈骗案例，作为风险信号；不提供代认证渠道、身份来源或绕过方法。</li>
+<li>替代：使用所在地区可合法获得的模型/API、云厂商合规渠道，或等待官方开放；重要项目多模型备份并定期导出。</li>
+<li>来源：<a href="https://ruibao.news/claude-kyc-proxy-verification-gray-market-2026-11-24/" target="_blank" rel="noopener">https://ruibao.news/claude-kyc-proxy-verification-gray-market-2026-11-24/</a></li>
+</ul>
+<h3 id="summary-24">17. 自媒体采集 → 分析 → 生成 → 分发（小红书 / 抖音 / TikTok等）</h3>
+<ul>
+<li>链路：热点雷达（TrendRadar、NewsNow、DailyHotApi、RSSHub）→ 平台采集（MediaCrawler采小红书/抖音/快手/B站/微博/知乎，Douyin_TikTok_Download_API、TikTokDownloader采抖音/TikTok）→ AI分析（选题、竞品拆解、评论洞察、爆款结构、广告素材）→ 生成（MoneyPrinterTurbo、ComfyUI、CosyVoice、Remotion）→ 分发（social-auto-upload、AiToEarn、Postiz、xiaohongshu-mcp）。</li>
+<li>变现：自有账号广告/带货/私域、MCN代运营、商家舆情与竞品报告、选品与投流素材、数据API/看板订阅、模板与工作流出售。</li>
+<li>成本：服务器、代理与存储、模型API、素材版权、账号运营；采集维护成本随平台改版和风控上升。商业数据产品还要付平台/第三方数据授权费。</li>
+<li>门槛：平台规则。抖音官方API需企业资质与逐项申请，小红书/视频号没有面向普通第三方的发布API；浏览器模拟上传是风控高压线。采集评论和用户信息还涉及隐私、平台条款与数据再分发许可。</li>
+<li>可行性：做商家竞品/舆情分析、选题雷达、素材生产线中高；批量采集搬运、矩阵号、自动评论引流衰退快且封号风险高。开源生态各环节都有成熟件，但没有生产可用、自包含的全链路项目，整合与合规才是产品价值。</li>
+<li>风险：账号封禁、Cookie泄露、版权侵权、虚假宣传、个人信息处理、许可证（TrendRadar GPL-3.0、Remotion商业授权等）。</li>
+<li>来源：<a href="https://blog.pengfanao.top/demos/mcn-content-workbench-research/" target="_blank" rel="noopener">https://blog.pengfanao.top/demos/mcn-content-workbench-research/</a> ；<a href="https://github.locker/topics/social-media" target="_blank" rel="noopener">https://github.locker/topics/social-media</a></li>
+</ul>
+<h3 id="summary-25">18. 其他应纳入分类树的方向</h3>
+<ul>
+<li>算力与硬件：GPU出租、AI装机调试、本地模型部署、AI眼镜/玩具/学习机。重资产，拼电费、散热、利用率与售后。</li>
+<li>数据与模型服务：数据标注/治理、知识库搭建、模型微调外包、评测与红队、合成数据。拼行业数据与交付质量，合同须写清数据合规。</li>
+<li>企业应用：AI客服/销售、GEO（AI搜索曝光）、电商选品与详情页、跨境本地化、教育陪练、法律/财税/医疗辅助。拼客户资源与结果指标。</li>
+<li>消费应用：陪伴/角色、游戏NPC、音乐/播客、数字分身、心理树洞。拼留存、内容安全与支付转化。</li>
+<li>合规与安全：算法备案、内容标识、AI检测、隐私与数据出境咨询。监管落地后是刚需，但专业资质门槛高。</li>
+<li>开发者生态：MCP/Skills市场、n8n/Dify模板、编程Agent插件、API数据产品。拼分发与维护。</li>
+</ul>
+<h2 id="summary-26">七、完整分类树（维护口径）</h2>
+<ol>
+<li>额度与账号套利：跑台子、代充、合租、镜像、API中转、号池、Claude KYC、虚拟卡、eSIM。</li>
+<li>金融交易：股票/基金/期货量化、加密货币量化、Polymarket/预测市场、卖信号/跟单/投研工具。</li>
+<li>开源产品化：AI SaaS、Agent部署、自动化交付、Skills/MCP、数据API。</li>
+<li>内容与流量：自媒体采集分析、短视频/图文生产线、MCN代运营、卖课/社群。</li>
+<li>企业服务：客服销售、电商、教育、垂直行业、数据治理、微调、合规安全。</li>
+<li>算力与硬件：GPU出租、装机部署、AI硬件。</li>
+<li>消费应用：陪伴、游戏、音乐、数字分身。</li>
+<li>衰退/过期：每个方向单独记录失效证据，不与新兴方向混排。</li>
+</ol>
+<h2 id="summary-27">八、覆盖口径修正（2026-12-16）</h2>
+<p>用户要求覆盖全面，不只关注几个方向。维护口径改为：每6小时先对全部大类广谱扫描，再轮换深挖2个大类，保证每个大类至少每周深挖一次；不得连续多轮只查跑台子、代充、中转等套利方向。</p>
+<p>全覆盖分类树：</p>
+<ol>
+<li>额度与账号套利：跑台子/跑付、API中转/号池、代充/合租/镜像、KYC代认证、虚拟卡、eSIM、地区价差、家庭组、教育/试用优惠、免费额度、账号生态风险观察。</li>
+<li>金融交易：股票/基金/期货/期权/外汇量化、加密货币量化、Polymarket/Kalshi预测市场、卖策略/信号/投研工具/数据API。</li>
+<li>开源产品化与开发者生态：AI SaaS、Agent部署、自动化交付、Skills/MCP市场、模板、插件、小程序/办公平台应用、机器人、开源赞助与商业授权。</li>
+<li>内容与流量：自媒体采集→分析→生成→分发（小红书、抖音、TikTok、B站、快手、视频号、YouTube、X）、热点雷达、竞品/评论分析、短视频/短剧/漫剧、直播数字人、小说、音乐、播客、游戏、SEO/GEO、广告投流、MCN代运营、卖课/社群。</li>
+<li>电商与跨境：选品、详情页/AI模特、客服、翻译本地化、独立站、数字产品、POD、Dropshipping、广告素材与投放优化。</li>
+<li>企业与垂直行业：客服/销售/CRM、办公自动化、知识库、招聘、法务、财税、医疗辅助、教育、房产、农业、制造、政务、数据治理、微调、评测红队、合规安全。</li>
+<li>基础设施：GPU/算力出租、云资源转售、模型API聚合、数据集、标注/RLHF、合成数据、部署运维、AI装机调试。</li>
+<li>消费应用：陪伴/角色、心理、健身饮食、旅行、语言学习、儿童教育、老人陪护、数字分身。</li>
+<li>AI硬件：眼镜、耳机、玩具、学习机、机器人、安防摄像头及配套服务。</li>
+<li>劳动力与平台任务：AI训练师、标注员、自由职业、模型评测、众包任务、平台创作者分成。</li>
+<li>风险/禁区观察：刷量、账号买卖、接码、身份冒用、盗刷退款、模型掉包、数据转卖、深度伪造诈骗，只记录趋势与执法，不提供操作方案。</li>
+</ol>
+<p>每个大类内部再按新兴、成熟、衰退、历史过期维护；发现分类树外的新机制时新增分类。</p>
+<h2 id="summary-28">九、无审核 / 去对齐大模型路线（单独大类）</h2>
+<p>定义：通过权重编辑（abliteration/Heretic）、去拒绝数据微调（Dolphin等）或可调策略训练（Hermes等）得到低拒绝率的开源权重模型。2026年三条技术路线并存；Hugging Face上被标注为abliterated/uncensored等模型数以千计，下载量大。无审核不等于更聪明，编辑可能损害准确性、推理与工具调用，模型来源与文件安全也要核验。</p>
+<h3 id="summary-29">A. 合法/相对可行路线</h3>
+<ol>
+<li>私有化部署与隐私服务：为律所、医疗、金融、研究团队在本地/私有云部署开源模型，处理敏感文档、离线场景和自定义策略。卖部署、运维、权限、审计与行业微调，不卖“绕过审核”。成本是GPU、存储、备份与安全；门槛是数据合规和客户信任。可行性中高。</li>
+<li>创作与游戏：黑暗题材小说、成人向（限合法地区与成年人）浪漫创作、游戏NPC、互动叙事、角色卡与世界书。用户为长期记忆、叙事连续性和低误伤付费；公开价格带约9.99-68.99美元/月。成本是推理、记忆存储、内容审核与客服。可行性中，拼IP、记忆和社区，不拼模型本身。</li>
+<li>角色扮演/陪伴平台：订阅+按量token、语音/图片/视频加购、创作者分成。中国2026年拟人化互动新规强化未成年保护与情感依赖干预，通用平台下线角色智能体，垂类向合规与IP迁移。可行性中，但监管与推理成本高。</li>
+<li>安全研究与红队：授权渗透测试、漏洞分析、恶意软件样本分析、模型安全评测、拒绝率/越狱防护测试。卖报告与修复建议，须有授权范围、隔离环境、日志与输出复核。可行性中高。</li>
+<li>模型工程服务：选型、量化、推理优化、去对齐/再对齐评测、企业自有策略层、内容分级与审核系统。客户买的是可控性，不是无底线输出。可行性中高。</li>
+<li>托管API/聊天产品（合法地区）：以开源权重提供低拒绝率API或聊天订阅。成本是GPU集群、带宽、滥用防控、年龄验证、内容审核、支付通道。主流支付与应用商店对成人/无过滤生成限制严，拒付与储备金会吞噬利润；须用合规的高风险支付与严格护栏。可行性中低到中。</li>
+</ol>
+<h3 id="summary-30">B. 灰色/高风险路线（只监控，不做方案）</h3>
+<ul>
+<li>卖越狱提示词、破解版系统提示词、无审核中转站：易被模型更新淘汰，伴随封号、数据泄露、支付冻结。</li>
+<li>成人图片/视频生成、虚拟伴侣擦边订阅：地区法律、年龄验证、支付、应用商店与广告渠道四重门槛；中国大陆制作传播淫秽内容牟利有刑事风险。</li>
+<li>政治宣传、批量水军、虚假信息、竞品抹黑：平台封禁与法律风险高。</li>
+<li>灰帽爬虫、账号批量操作、规避风控的自动化：可能违反平台条款并牵连账号与资金。</li>
+</ul>
+<h3 id="summary-31">C. 禁区（不提供方案，只记录执法与封禁信号）</h3>
+<ul>
+<li>任何涉及未成年人的性内容、非自愿亲密影像/换脸脱衣、真实人物色情深度伪造。</li>
+<li>诈骗话术与冒充、钓鱼、恶意软件、勒索、盗号、洗钱、恐怖与武器相关协助。</li>
+<li>明知他人犯罪仍提供工具或技术支持，可能构成帮助信息网络犯罪活动等责任；深度伪造在中国按诈骗、敲诈、侮辱诽谤、传播淫秽物品、虚假信息等既有罪名评价，平台另有深度合成标识与审核义务。</li>
+</ul>
+<h3 id="summary-32">成本与门槛总评</h3>
+<ul>
+<li>小模型本地运行：8GB显存可跑8B级量化模型，16-24GB可跑24B级；70B级通常需要多卡或大显存云GPU。软件免费不等于运营免费，推理、并发、存储、审核、支付与客服是持续成本。</li>
+<li>真正门槛排序：合法地区与主体 &gt; 支付通道 &gt; 年龄验证与内容审核 &gt; 获客 &gt; GPU &gt; 模型本身。</li>
+<li>维护信号：Heretic/Dolphin/Hermes等新版本、Hugging Face下架、支付与应用商店政策、年龄验证法规、拟人化互动监管、非自愿影像立法、恶意模型文件与假安装包。</li>
+<li>来源：<a href="https://www.reviewramble.com/uncensored-open-models-2026/" target="_blank" rel="noopener">https://www.reviewramble.com/uncensored-open-models-2026/</a> ；<a href="https://slash-digital.io/en/insights/uncensored-models/" target="_blank" rel="noopener">https://slash-digital.io/en/insights/uncensored-models/</a> ；<a href="https://www.h33.top/report/20261201-4013" target="_blank" rel="noopener">https://www.h33.top/report/20261201-4013</a> ；<a href="https://fastopayments.com/adult-content-payment-gateway-for-ai-how-to-process-payments-for-ai-companions-and-digital-avatars/" target="_blank" rel="noopener">https://fastopayments.com/adult-content-payment-gateway-for-ai-how-to-process-payments-for-ai-companions-and-digital-avatars/</a></li>
+</ul></section><section class="doc" id="doc-guides" data-doc="guides"><h1 id="guides-0">AI变现攻略与博主索引</h1>
+<p>更新：2026-12-16（Asia/Shanghai）</p>
+<p>用途：为12大类维护“最新策略/教程 + 对应博主/作者”，持续增删更新。</p>
+<p>字段口径：方向 | 攻略/教程 | 博主/作者与平台 | 日期/状态 | 链接 | 可信度与商业利益</p>
+<p>可信度：A=官方/一手仓库/媒体调查；B=实操复盘但收益自述；C=卖课/代理/带货/邀请码，需降权；D=过期或已失效。</p>
+<p>边界：跑台子、代认证、无审核有害用途等灰色/禁区，只收公开分析、复盘与风险报道，不收可复现操作教程，不收卖家渠道。</p>
+<h2 id="guides-1">总索引源</h2>
+<ul>
+<li>2026年值得关注的150位用AI赚钱的博主合集 | 好文集（13方向：网站/App/游戏/代充/中转/视频/生图设计/培训/硬件/插件/FDE/GEO/自媒体） | 2026-12-13 | <a href="https://haowenji.com/articles/x-2128858911050731520" target="_blank" rel="noopener">https://haowenji.com/articles/x-2128858911050731520</a> | B：适合当博主发现源，逐个核验战绩与商业利益，不直接采信收益。</li>
+<li>MakeMoneyWithAI | garylab（GitHub） | 2026-12-15更新 | <a href="https://github.com/garylab/MakeMoneyWithAI" target="_blank" rel="noopener">https://github.com/garylab/MakeMoneyWithAI</a> | B：开源项目清单，变现设想需逐项验证。</li>
+</ul>
+<h2 id="guides-2">1. 额度与账号套利</h2>
+<ul>
+<li>AI跑付浪潮：币圈大军集体转向卖Token | 小饼/深潮TechFlow，X博主田赐、鸟哥、八神、Spark、冰蛙 | 2026-12-14前后，新兴后衰退 | <a href="https://techflowpost.substack.com/p/ai-token" target="_blank" rel="noopener">https://techflowpost.substack.com/p/ai-token</a> | A/B：媒体复盘；田赐/鸟哥为代理，有抽成利益，收益截图降权；八神拆账可作反方校验。</li>
+<li>扒光代充与中转站 | 极客的赛博空间 | 2026-12更新 | <a href="https://macin.top/posts/633c631/" target="_blank" rel="noopener">https://macin.top/posts/633c631/</a> | B：机制与风险分析，非操作教程。</li>
+<li>同一个Claude，报价能差20倍（119家渠道） | 涂阿燃 | 2026-11-26快照 | <a href="https://2aran.com/claude-relay-market" target="_blank" rel="noopener">https://2aran.com/claude-relay-market</a> | B：比价与货源分层，价格需复核。</li>
+<li>Claude推行身份核验后，中文网络兜售代认证 | 锐报；深潮TechFlow、Siberaman、WIRED为引用源 | 2026-11-24 | <a href="https://ruibao.news/claude-kyc-proxy-verification-gray-market-2026-11-24/" target="_blank" rel="noopener">https://ruibao.news/claude-kyc-proxy-verification-gray-market-2026-11-24/</a> | A：调查报道，只作风险信号。</li>
+<li>AI访问动态周报（注册/封号/KYC/中转政策） | chinesevpn（GitHub） | 2026-12-04核实，持续更新 | <a href="https://github.com/chinesevpn/chatgpt-vpn-guide" target="_blank" rel="noopener">https://github.com/chinesevpn/chatgpt-vpn-guide</a> | B：明确反对代认证；涉及地区限制内容只作政策跟踪。</li>
+<li>虚拟卡/eSIM实测类博主 | 湾区阿瑟（Gate Card实测，含邀请码） | 2026年更新 | <a href="https://bayase.com/post/gate-card-review-2026/" target="_blank" rel="noopener">https://bayase.com/post/gate-card-review-2026/</a> | C：有邀请码利益，且与已知大陆受限信息需交叉核对，结论以发卡方官方为准。</li>
+<li>防封四件套类教程 | huangserva @servasyy_ai | 2026年 | <a href="https://aiyqx.cc/p/10231/" target="_blank" rel="noopener">https://aiyqx.cc/p/10231/</a> | C：含产品推广与规避风控叙事，只记录市场话术与费用锚点，不采纳操作步骤。</li>
+</ul>
+<h2 id="guides-3">2. 金融交易</h2>
+<ul>
+<li>开源量化框架对比（18项目，周更） | Quant Arena | 2026-12-16数据 | <a href="https://quantarenas.com/zh/frameworks/" target="_blank" rel="noopener">https://quantarenas.com/zh/frameworks/</a> | A/B：选型与活跃度，收益不作承诺。</li>
+<li>量化学习站：教程/论文雷达/研报库 | 湖南大学金融科技协会Quant Group（Barca0412，GitHub） | 2026-12-14更新 | <a href="https://github.com/Barca0412/Introduction-to-Quantitative-Finance" target="_blank" rel="noopener">https://github.com/Barca0412/Introduction-to-Quantitative-Finance</a> | A/B：教育研究，含AI×金融论文雷达。</li>
+<li>AI量化合规：程序化报告、荐股/卖信号/代客理财红线 | Socratopia | 2026-10核实 | <a href="https://www.socratopia.app/library/ai-quant-investing-zh/chapter-24" target="_blank" rel="noopener">https://www.socratopia.app/library/ai-quant-investing-zh/chapter-24</a> | A/B：合规解读，非法律意见。</li>
+<li>资金费率套利工具与GitHub项目对比 | Countroom | 2026-12-09复核 | <a href="https://countroom.org/zh/articles/funding-rate-arbitrage-tools-github-apis" target="_blank" rel="noopener">https://countroom.org/zh/articles/funding-rate-arbitrage-tools-github-apis</a> | B/C：卖数据工具，费率与回本测算可作方法参考。</li>
+<li>交易机器人原理、风险与核查 | Capyrate | 2026-11 | <a href="https://capyrate.com/zh/wiki/trading-bots" target="_blank" rel="noopener">https://capyrate.com/zh/wiki/trading-bots</a> | B：网格/DCA/做市风险说明。</li>
+<li>Polymarket BTC 5m做市与套利指南 | Exmon Academy | 2026年，费率规则需复核 | <a href="https://academy.exmon.pro/polymarket-btc-5m-trading-market-making-arbitrage-guide" target="_blank" rel="noopener">https://academy.exmon.pro/polymarket-btc-5m-trading-market-making-arbitrage-guide</a> | B：费用数学与策略失效分析。</li>
+<li>Polymarket二元对冲套利实盘复盘 | FMZ Quant，原idea来自X博主@the_smart_ape | 2026-03-04 | <a href="https://blog.mathquant.com/2026/03/04/polymarket-binary-hedging-arbitrage-from-concept-to-live-execution.html" target="_blank" rel="noopener">https://blog.mathquant.com/2026/03/04/polymarket-binary-hedging-arbitrage-from-concept-to-live-execution.html</a> | B：策略复盘，收益自述。</li>
+<li>Polymarket跨周期套利（5m/15m） | Michaeltang（Medium） | 2026-12 | <a href="https://medium.com/@michaeltang608/a-cross-period-arbitrage-strategy-on-polymarket-b5c92c310c74" target="_blank" rel="noopener">https://medium.com/@michaeltang608/a-cross-period-arbitrage-strategy-on-polymarket-b5c92c310c74</a> | B：最新策略，回测假设需校验滑点与费用。</li>
+<li>Polymarket机器人目录（153个） | sssobolevski（GitHub） | 2026-12-12更新 | <a href="https://github.com/sssobolevski/polymarket-bots" target="_blank" rel="noopener">https://github.com/sssobolevski/polymarket-bots</a> | B：发现源，逐个核验开源与私钥风险。</li>
+</ul>
+<h2 id="guides-4">3. 开源产品化与开发者生态</h2>
+<ul>
+<li>AI Micro SaaS单人开发者指南 | WayToClawEarn | 2026-07-05 | <a href="https://waytoclawearn.com/en/tutorials/ai-micro-saas-complete-guide-solo-developer-2026" target="_blank" rel="noopener">https://waytoclawearn.com/en/tutorials/ai-micro-saas-complete-guide-solo-developer-2026</a> | B/C：框架可参考，MRR案例自述。</li>
+<li>微产品矩阵30天SOP | 卷帘人CurtainRaiser（X双号运营者） | 2026-11-02 | <a href="https://joyceway.github.io/curtainraiser/log/2026-11-02-case10-playbook.html" target="_blank" rel="noopener">https://joyceway.github.io/curtainraiser/log/2026-11-02-case10-playbook.html</a> | B：Build in Public打法。</li>
+<li>Dify与n8n工作流实战 | my919（GitHub Pages） | 2026-11更新 | <a href="https://my919.github.io/ai-engineering/09-dify-n8n-ai-orchestration/" target="_blank" rel="noopener">https://my919.github.io/ai-engineering/09-dify-n8n-ai-orchestration/</a> | B：工程教程，含企业落地案例口径。</li>
+<li>普通人用AI Agent赚钱5条路径 | 内森淼文 | 2026-02-22 | <a href="https://hydraxman.github.io/2026/02/22/ai-agent-make-money-2026/" target="_blank" rel="noopener">https://hydraxman.github.io/2026/02/22/ai-agent-make-money-2026/</a> | C：收入区间为宣传口径，只作方向清单。</li>
+<li>MCP变现：x402/USDC | Edison Flores（dev.to）/MarketNow | 2026-07-04，08-29更新 | <a href="https://dev.to/edison_flores_6d2cd381b13/how-to-monetize-your-mcp-server-x402-usdc-and-the-agent-economy-3n6l" target="_blank" rel="noopener">https://dev.to/edison_flores_6d2cd381b13/how-to-monetize-your-mcp-server-x402-usdc-and-the-agent-economy-3n6l</a> | C：平台方教程，分成与流量需核验。</li>
+<li>MCP变现完整指南 | Shekhar，AgenticMarket创始人（dev.to） | 2026-03 | <a href="https://dev.to/shekharp1536/how-to-monetize-mcp-servers-in-2026-the-complete-developers-guide-6bk" target="_blank" rel="noopener">https://dev.to/shekharp1536/how-to-monetize-mcp-servers-in-2026-the-complete-developers-guide-6bk</a> | C：平台方，定价区间可参考。</li>
+<li>卖AI Skills市场对比（8家） | AgentHustles | 2026-12-08更新 | <a href="https://www.agenthustles.com/answers/sell-ai-skills/" target="_blank" rel="noopener">https://www.agenthustles.com/answers/sell-ai-skills/</a> | B：分成、审核、收款门槛对比。</li>
+</ul>
+<h2 id="guides-5">4. 内容与流量（自媒体采集→分析→生成→分发）</h2>
+<ul>
+<li>一人自媒体工作室：Antigravity一条龙选题到发布 | @Lonely__MH（X），开源one-person-video-studio | 2026-12-09 | <a href="https://onlinestool.com/zh/blog/one-person-media-studio-antigravity-workflow" target="_blank" rel="noopener">https://onlinestool.com/zh/blog/one-person-media-studio-antigravity-workflow</a> | B：最新全链路攻略，含小红书/抖音/视频号/B站/YouTube。</li>
+<li>麦田：多平台发布中控与数据监控 | CzzzzzzJ（GitHub） | 2026-11-14建仓，持续更新 | <a href="https://github.com/CzzzzzzJ/mdldm-maitian" target="_blank" rel="noopener">https://github.com/CzzzzzzJ/mdldm-maitian</a> | A/B：一手仓库，国内平台只填不发的人工确认设计值得参考。</li>
+<li>MCN内容全链路开源调研 | pengfanao | 2026-11-12快照 | <a href="https://blog.pengfanao.top/demos/mcn-content-workbench-research/" target="_blank" rel="noopener">https://blog.pengfanao.top/demos/mcn-content-workbench-research/</a> | B：TrendRadar/MediaCrawler/AiToEarn/social-auto-upload选型与平台规则断点。</li>
+<li>150博主合集之AI视频/AI自媒体/GEO分册 | 好文集 | 2026-12-13 | <a href="https://haowenji.com/articles/x-2128858911050731520" target="_blank" rel="noopener">https://haowenji.com/articles/x-2128858911050731520</a> | B：博主发现源，逐个核验。</li>
+</ul>
+<h2 id="guides-6">5. 电商与跨境</h2>
+<ul>
+<li>AI跨境选品与营销全攻略 | AI赚钱博客（caishen-ai） | 2026-05-25 | <a href="https://caishen-ai.github.io/138-ai-cross-border-ecommerce-selection-marketing.html" target="_blank" rel="noopener">https://caishen-ai.github.io/138-ai-cross-border-ecommerce-selection-marketing.html</a> | C：含工具包引流，方法框架可参考。</li>
+<li>AI主图与详情页：步骤、成本与避坑 | AI搞钱地图 | 2026-11-26更新 | <a href="https://aiincomeatlas.com/r/ai-detail-page/" target="_blank" rel="noopener">https://aiincomeatlas.com/r/ai-detail-page/</a> | B：接单闭环与合规红线较完整。</li>
+</ul>
+<h2 id="guides-7">6. 企业与垂直行业</h2>
+<ul>
+<li>智能客服多场景落地案例与最佳实践 | 数码风物叙（极客范） | 2026-11-23 | <a href="https://www.geekfan.net/rgzn/1123319942.html" target="_blank" rel="noopener">https://www.geekfan.net/rgzn/1123319942.html</a> | B：厂商案例口径，未独立审计。</li>
+<li>企业知识库/AI落地顾问定价与案例 | 范文多多 | 2026年 | <a href="https://www.fwdd.net/ai-landing-arbitrage.html" target="_blank" rel="noopener">https://www.fwdd.net/ai-landing-arbitrage.html</a> | C：收入与单价为叙事口径，只作定价锚点待核验。</li>
+<li>Dify+n8n售后知识助手案例 | my919 | 2026-11 | <a href="https://my919.github.io/ai-engineering/09-dify-n8n-ai-orchestration/" target="_blank" rel="noopener">https://my919.github.io/ai-engineering/09-dify-n8n-ai-orchestration/</a> | B：置信度分流+人工兜底方法论。</li>
+</ul>
+<h2 id="guides-8">7. 基础设施（算力/数据/部署）</h2>
+<ul>
+<li>GPU出租平台与收益拆解 | @starmexxx（X，经YouMind转载） | 2026年 | <a href="https://youmind.com/zh-HK/landing/x-viral-articles/gpu-mining-to-ai-rental" target="_blank" rel="noopener">https://youmind.com/zh-HK/landing/x-viral-articles/gpu-mining-to-ai-rental</a> | C：收益数字需按电费、利用率、平台抽成复算。</li>
+<li>RentGPUPower Linux出租指南 | RentGPUPower官方 | 2026-11更新 | <a href="https://rentgpupower.com/guides/rent-out-a-linux-pc-or-server?lang=en" target="_blank" rel="noopener">https://rentgpupower.com/guides/rent-out-a-linux-pc-or-server?lang=en</a> | A/C：平台官方教程。</li>
+<li>DePIN算力部署与经济模型 | MillionMiner | 2026年 | <a href="https://millionminer.com/news/how-to-mine-ai-servers-depin-guide" target="_blank" rel="noopener">https://millionminer.com/news/how-to-mine-ai-servers-depin-guide</a> | C：硬件厂商利益，门槛参数可参考。</li>
+</ul>
+<h2 id="guides-9">8. 消费应用（陪伴/角色/教育等）</h2>
+<ul>
+<li>AI角色扮演商业化报告：定价、监管、MaaS迁移 | H33研报 | 2026-12-01 | <a href="https://www.h33.top/report/20261201-4013" target="_blank" rel="noopener">https://www.h33.top/report/20261201-4013</a> | B：价格带与拟人化新规分析。</li>
+<li>垂直AI情感陪伴副业实战 | 程序员副业宝典转载 | 2026年 | <a href="http://m.lqnn.cn/news/406836" target="_blank" rel="noopener">http://m.lqnn.cn/news/406836</a> | C：收益测算为假设，产品框架可参考。</li>
+</ul>
+<h2 id="guides-10">9. AI硬件</h2>
+<ul>
+<li>150博主合集之AI硬件10人：libapi @libapi_、铁柱AGI @cgnot996、Nik Shevchenko @kodjima33、Eric Migicovsky @ericmigi、Thomas Wolf @Thom_Wolf、Bobak Tavangar @btavangar、LE @lewangx等 | 好文集 | 2026-12-13 | <a href="https://haowenji.com/articles/x-2128858911050731520" target="_blank" rel="noopener">https://haowenji.com/articles/x-2128858911050731520</a> | B：博主与产品对应表，逐个核验销量与订阅。</li>
+<li>AI玩具双11账本：量价、退货、留存 | 新熵/新浪财经 | 2026-11 | <a href="https://cj.sina.com.cn/articles/view/2718971581/a21036bd00101nn3o" target="_blank" rel="noopener">https://cj.sina.com.cn/articles/view/2718971581/a21036bd00101nn3o</a> | A/B：行业数据与监管。</li>
+</ul>
+<h2 id="guides-11">10. 劳动力与平台任务</h2>
+<ul>
+<li>AI训练数据标注与清洗副业指南 | DuckDB Lab / AI副业工具箱 | 2026-07-21 | <a href="https://www.duckdblab.com/zh/post/ai-training-data-side-hustle/" target="_blank" rel="noopener">https://www.duckdblab.com/zh/post/ai-training-data-side-hustle/</a> | C：含公众号引流，平台单价需复核。</li>
+<li>AI训练/评测工作指南（RLHF/专家评分） | kzk.kr | 2026-10-30估算口径 | <a href="https://kzk.kr/ai-training-data-jobs/" target="_blank" rel="noopener">https://kzk.kr/ai-training-data-jobs/</a> | B：时薪与首单周期标注为估算。</li>
+</ul>
+<h2 id="guides-12">11. 风险/禁区观察</h2>
+<ul>
+<li>只收执法、封禁、诈骗拆解与平台政策，不收操作教程。固定源：锐报、深潮TechFlow、Siberaman、国家安全部/网信办公开提示、Anthropic/OpenAI/Google官方政策页。</li>
+<li>每条记录：事件、日期、涉及方向、处置结果、来源链接；不记录卖家联系方式与购买渠道。</li>
+</ul>
+<h2 id="guides-13">12. 无审核/去对齐大模型</h2>
+<ul>
+<li>无审核模型选型：abliterated vs 微调 vs steerable | Rost Glukhov | 2026-11-11数据 | <a href="https://www.glukhov.org/ai-models/comparisons/choosing-uncensored-abliterated-llm/" target="_blank" rel="noopener">https://www.glukhov.org/ai-models/comparisons/choosing-uncensored-abliterated-llm/</a> | B：方法与显存选型。</li>
+<li>Dolphin/Abliterated/Heretic模型表 | MyBabes Hub | 2026-10-08更新 | <a href="https://mybabes.ai/hub/dolphin-abliterated-models" target="_blank" rel="noopener">https://mybabes.ai/hub/dolphin-abliterated-models</a> | B/C：成人站背景，模型信息需回Hugging Face核验。</li>
+<li>本地无审核模型实测（8GB显存） | KextCache | 2026-11-18实测 | <a href="https://kextcache.com/uncensored-ai-models/" target="_blank" rel="noopener">https://kextcache.com/uncensored-ai-models/</a> | B：一手跑分与拒绝率小样本。</li>
+<li>无审核AI风险、法律与企业管控 | Slash Digital | 2026-12-03更新 | <a href="https://slash-digital.io/en/insights/uncensored-models/" target="_blank" rel="noopener">https://slash-digital.io/en/insights/uncensored-models/</a> | B：恶意应用与文件安全风险。</li>
+<li>关键作者/组织：p-e-w（Heretic）、Eric Hartford/dphn（Dolphin）、Nous Research（Hermes）、Maxime Labonne（abliteration）、huihui-ai（社区构建）。只跟踪版本、许可证与安全公告，不整理有害用途教程。</li>
+</ul>
+<h2 id="guides-14">更新规则</h2>
+<ul>
+<li>每6小时广谱扫描时同步查攻略与博主：新教程、新策略、新博主、旧攻略失效、博主卖课/代理/邀请码利益变化。</li>
+<li>每条新增须有：标题、作者/账号、平台、发布或更新日期、链接、所属大类、可信度、商业利益、与旧攻略相比的新增点。</li>
+<li>攻略过期判定：平台规则变化、费率/价格变化、项目归档、链接失效、作者更正。过期不删除，标D并注明失效原因。</li>
+<li>博主去重：同一人多账号合并，记录主平台与代表作；只晒收益、无方法、无反方数据的降为C。</li>
+<li>推送门槛：新策略能改变成本/门槛/可行性，或重要博主发布系统性复盘，或旧攻略被证伪。普通转载、课程广告不推送。</li>
+</ul></section>
+<p class="sub" style="text-align:center">收益数字多为当事人自述，未独立审计；灰色/禁区只做风险分析，不提供操作方案。</p>
+</main></div>
+<script>
+const tabs=document.querySelectorAll('.tab'),docs=document.querySelectorAll('.doc');
+function show(key){docs.forEach(d=>d.classList.toggle('hidden',key!=='all'&&d.dataset.doc!==key));tabs.forEach(t=>t.classList.toggle('active',t.dataset.tab===key));}
+tabs.forEach(t=>t.onclick=()=>show(t.dataset.tab));
+document.querySelectorAll('[data-doclink]').forEach(a=>a.addEventListener('click',()=>show(a.dataset.doclink)));
+document.querySelectorAll('.navtitle').forEach(b=>b.onclick=()=>{show(b.dataset.target.replace('doc-',''));document.getElementById(b.dataset.target).scrollIntoView({behavior:'smooth'});});
+const q=document.getElementById('q');let timer;
+q.addEventListener('input',()=>{clearTimeout(timer);timer=setTimeout(()=>{
+ const kw=q.value.trim().toLowerCase();
+ document.querySelectorAll('main p,main li,main h2,main h3,main tr').forEach(el=>{
+   el.style.display=(!kw||el.textContent.toLowerCase().includes(kw))?'':'none';
+ });
+ if(kw)show('all');
+},180);});
+</script></body></html>

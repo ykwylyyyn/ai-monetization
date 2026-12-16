@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 540 270" fill="none">
+ <defs>
+  <linearGradient id="side">
+   <stop stop-color="#26ce91"/><stop offset=".44" stop-color="#069768"/><stop offset=".53" stop-color="#047858"/><stop offset="1" stop-color="#04ab70"/>
+  </linearGradient>
+  <linearGradient id="top" x2=".8" y2="1">
+   <stop stop-color="#6ef2b2"/><stop offset=".53" stop-color="#12cf8d"/><stop offset="1" stop-color="#00a569"/>
+  </linearGradient>
+  <linearGradient id="glass">
+   <stop stop-color="#9cecca"/><stop offset=".45" stop-color="#59dcb0"/><stop offset=".52" stop-color="#06b581"/><stop offset="1" stop-color="#57e1a9"/>
+  </linearGradient>
+  <linearGradient id="gold">
+   <stop stop-color="#ffad18"/><stop offset=".23" stop-color="#ffdd61"/><stop offset=".5" stop-color="#ffba18"/><stop offset=".9" stop-color="#ef8d02"/><stop offset="1" stop-color="#ffcb48"/>
+  </linearGradient>
+  <linearGradient id="face" x2=".65" y2="1">
+   <stop stop-color="#ffe68a"/><stop offset="1" stop-color="#ffb420"/>
+  </linearGradient>
+  <filter id="shadow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="9"/></filter>
+  <path id="plane" d="M-104-9-17-55Q0-64 17-55L104-9Q121 0 104 9L17 55Q0 64-17 55L-104 9Q-121 0-104-9Z"/>
+  <path id="edge" d="M-112.5 0H112.5V18Q112.5 23 104 27L17 73Q0 82-17 73L-104 27Q-112.5 23-112.5 18Z"/>
+  <g id="tile">
+   <use xlink:href="#edge" fill="url(#glass)"/>
+   <use xlink:href="#plane" fill="#d2ffed" stroke="white" stroke-width="2"/>
+   <use xlink:href="#plane" fill="#07b382" opacity=".55" transform="scale(.89)"/>
+  </g>
+  <g id="coin">
+   <path d="M-33 0H33V8A33 14 0 0 1-33 8Z" fill="url(#gold)" stroke="#eda21d"/>
+   <ellipse rx="33" ry="14" fill="url(#face)" stroke="#fff0a6" stroke-width="1.6"/>
+   <ellipse rx="26" ry="10.8" stroke="#ee9b07" stroke-width="1.4"/>
+  </g>
+  <g id="bar">
+   <path d="M0 0 14 7v100L0 93Z" fill="url(#top)"/>
+   <path d="M14 7 29-1v93l-15 8Z" fill="url(#side)"/>
+   <path d="M0 0 15-8 29-1 14 7Z" fill="#87f6bf"/>
+  </g>
+  <path id="star" d="M0-13Q1-1 11 0Q1 1 0 13Q-1 1-11 0Q-1-1 0-13Z"/>
+ </defs>
+ <g stroke="#51c89c" stroke-width="1.4" stroke-dasharray="5 5">
+  <path d="m48 167 100-53 61 33m100-40 71-38 104 55-81 43 55 30-93 50-55-29M82 204l93 49 100-54"/>
+ </g>
+ <g fill="#22bf88" stroke="#ecfff6" stroke-width="2">
+  <circle cx="48" cy="167" r="5"/><circle cx="484" cy="124" r="5"/><circle cx="175" cy="253" r="5"/><circle cx="458" cy="197" r="5"/>
+ </g>
+ <g transform="translate(259 106)">
+  <use xlink:href="#plane" transform="translate(0 90) scale(1.1)" fill="#009b6b" opacity=".3" filter="url(#shadow)"/>
+  <use xlink:href="#tile" y="60" opacity=".75"/>
+  <use xlink:href="#tile" y="31"/>
+  <use xlink:href="#edge" fill="url(#side)"/>
+  <use xlink:href="#plane" fill="url(#top)" stroke="#a3ffd1" stroke-width="2"/>
+  <use xlink:href="#plane" transform="scale(.92)" stroke="#fff" opacity=".45"/>
+  <g transform="matrix(.91 -.48 .91 .48 2 2)" fill-rule="evenodd">
+   <path id="letters" fill="#077e57" d="M-44 25-22-31H-5L16 25H0L-4 13H-25L-29 25ZM-21 1H-8L-14-18ZM22-31H37V25H22Z"/>
+   <use xlink:href="#letters" transform="translate(4 -4)" style="fill:#c2ffe7"/>
+   <path transform="translate(7 -7)" fill="#fff" d="M-44 25-22-31H-5L16 25H0L-4 13H-25L-29 25ZM-21 1H-8L-14-18ZM22-31H37V25H22Z"/>
+  </g>
+ </g>
+ <ellipse cx="384" cy="202" rx="53" ry="13" fill="#009668" opacity=".24" filter="url(#shadow)"/>
+ <use xlink:href="#bar" transform="translate(335 181) scale(1 .41)"/>
+ <use xlink:href="#bar" transform="translate(372 138) scale(1 .65)"/>
+ <use xlink:href="#bar" transform="translate(409 85)"/>
+ <path d="m348 150 33-49 12 3 35-64m-29 10 29-10 3 30" stroke="#008e60" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+ <ellipse cx="149" cy="215" rx="62" ry="12" fill="#09875b" opacity=".22" filter="url(#shadow)"/>
+ <g transform="translate(162 190)">
+  <use xlink:href="#coin"/><use xlink:href="#coin" y="-10"/><use xlink:href="#coin" y="-20"/><use xlink:href="#coin" y="-30"/><use xlink:href="#coin" y="-40"/>
+ </g>
+ <g transform="translate(118 185) rotate(-18) skewY(14)">
+  <ellipse rx="34" ry="42" fill="#e9950b" cx="8"/>
+  <ellipse rx="34" ry="42" fill="url(#face)" stroke="#fff2a6" stroke-width="2"/>
+  <ellipse rx="27" ry="34" fill="#ffbc25" stroke="#ef9810" stroke-width="2"/>
+  <path d="M11-14C-10-24-17-4 0 0S11 23-12 14M0-24V24" stroke="#ffe992" stroke-width="6" stroke-linecap="round"/>
+ </g>
+ <g transform="translate(103 34) skewY(23)">
+  <rect x="5" y="-3" width="55" height="48" rx="10" fill="#86dfbd"/>
+  <rect width="55" height="48" rx="10" fill="#fff"/>
+  <path d="m17 17-7 7 7 7m21-14 7 7-7 7M31 12l-7 24" stroke="#00b077" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+ </g>
+ <g fill="#13bf83"><use xlink:href="#star" x="67" y="102"/><use xlink:href="#star" x="337" y="41"/><use xlink:href="#star" x="477" y="165"/></g>
+ <g fill="#ffbf26"><use xlink:href="#star" x="205" y="40"/><use xlink:href="#star" x="206" y="214"/></g>
+</svg>

@@ -71,6 +71,22 @@ const catalog = {
           "url": "https://aiyqx.cc/p/10231/",
           "grade": "C",
           "note": "含产品推广与规避风控叙事，只记录市场话术与费用锚点，不采纳操作步骤。"
+        },
+        {
+          "title": "闲鱼全面封禁AI账号/代充/API中转/Token交易",
+          "author": "闲鱼官方公告，IT之家转载",
+          "date": "2026-12-11",
+          "url": "https://m.ithome.com/html/1040761.htm",
+          "grade": "A",
+          "note": "新增点：六类治理含境外大模型账号买卖出租共享代充代注册、API密钥与中转镜像聚合、Token额度、越狱、去AI标识、深度伪造滥用；按实际交付认定，改名谐音暗语不豁免，删商品至冻结账号。国内二手渠道关闭信号。无带货利益。"
+        },
+        {
+          "title": "Claude消费Credits新增12个月过期",
+          "author": "Anthropic官方条款",
+          "date": "2026-12-07生效",
+          "url": "https://www.anthropic.com/legal/consumer-credit-terms",
+          "grade": "A",
+          "note": "新增点：12月7日起新购Usage Credits（含预付包、自动充值）12个月到期清零、不可退款转让，此前购买不过期；日本6个月，加拿大/台湾不过期。囤额度库存价值被期限封顶。官方一手。"
         }
       ],
       "notes": []
@@ -158,6 +174,22 @@ const catalog = {
           "url": "https://github.com/sssobolevski/polymarket-bots",
           "grade": "B",
           "note": "发现源，逐个核验开源与私钥风险。"
+        },
+        {
+          "title": "CFTC预测市场最终规则落地，24州起诉",
+          "author": "CFTC/Federal Register官方",
+          "date": "2026-12-04批准，12-09刊登，2027-02-08生效",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-09/html/2026-25000.htm",
+          "grade": "A",
+          "note": "新增点：事件合约违背公共利益判定因素、90天审查与gaming定义成文，已上市合约不溯及；12-14有24州起诉阻止生效。可交易品类与地域可行性取决于审查与诉讼。"
+        },
+        {
+          "title": "Polymarket国际站迁移Nex并上线pre-IPO估值永续",
+          "author": "DexSheet汇总Polymarket官方公告/API",
+          "date": "2026-12-09至12-14",
+          "url": "https://dexsheet.com/polymarket/news/",
+          "grade": "B",
+          "note": "新增点：12-14国际站停机迁移至Nex，交易API/WebSocket切换，存量机器人须核对端点；Perplexity、Stripe、DeepSeek等未上市估值永续上线（最高3倍隔离保证金），同期下架15个永续自动平仓。页面含推荐码导流利益，收益未验证。"
         }
       ],
       "notes": []
@@ -230,6 +262,30 @@ const catalog = {
           "url": "https://www.agenthustles.com/answers/sell-ai-skills/",
           "grade": "B",
           "note": "分成、审核、收款门槛对比。"
+        },
+        {
+          "title": "OpenAI全面下线Custom GPTs，GPT Store变现终止",
+          "author": "OpenAI Help Center官方",
+          "date": "2026-12-11下线",
+          "url": "https://help.openai.com/en/articles/8554407-gpts-in-chatgpt",
+          "grade": "A",
+          "note": "新增点：所有套餐Custom GPTs退役，未迁移链接Not Found，个人账号不可新建发布，官方引导迁移plugins；GPT Store分成安排未说明。靠GPT流量/分成模式失效。"
+        },
+        {
+          "title": "百度文心智能体平台12月31日停运",
+          "author": "PANews报道官方通知",
+          "date": "2026-12-16公告，12-31停运",
+          "url": "https://panews.io/articles/01a27ce2-7c1e-7112-8bf6-f85b6be2ed93",
+          "grade": "A",
+          "note": "新增点：用户智能体、插件、工作流、知识库届时全部不可用，收益须尽快提现迁移；创建入口8月已关闭。国内Agent托管变现渠道关闭。"
+        },
+        {
+          "title": "Heyron托管Agent复盘：累计32.8万美元后连跌6个月",
+          "author": "掘金，案例主体Robby Houston/Heyron",
+          "date": "2026-12-13",
+          "url": "https://juejin.cn/post/7718396688222257215",
+          "grade": "B",
+          "note": "新增点：$10预付费筛人，617报名转270付费，累计收入$328,655称经Stripe/TrustMRR验证（未独立审计）；4月峰值$62,946后连跌6个月至$14,853/月。反方数据：流量型获客留存撑不住。未见卖课邀请码。"
         }
       ],
       "notes": []
@@ -277,6 +333,22 @@ const catalog = {
           "url": "https://haowenji.com/articles/x-2128858911050731520",
           "grade": "B",
           "note": "博主发现源，逐个核验。"
+        },
+        {
+          "title": "AI生成内容变现规则2026：四平台官方口径汇总",
+          "author": "Chris Tag/Creator Policy Log（独立站）",
+          "date": "2026-12-11",
+          "url": "https://creatorpolicylog.com/guides/can-ai-content-be-monetized/",
+          "grade": "B",
+          "note": "新增点：逐条引YouTube/TikTok/Meta/X官方规则；2026-12-02起Instagram未标注写实AI内容及部分账号失去推荐资格，可自加标签或申诉恢复。站内邮件订阅获客，未见卖课。"
+        },
+        {
+          "title": "AI批量生成小红书视频：4种做法与发布检查表",
+          "author": "NoobClaw编辑团队（官方博客）",
+          "date": "2026-12-02",
+          "url": "https://noobclaw.com/cn/blog/ai-batch-xiaohongshu-video-2026/",
+          "grade": "C",
+          "note": "新增点：区分批量生成与批量/高频/机器发布，后者属作弊；汇总AI标识不得删除、模板同质化、克隆声面治理。作者自有文案转视频与多账号工具，导向自家工作流。"
         }
       ],
       "notes": []
@@ -307,6 +379,38 @@ const catalog = {
           "url": "https://aiincomeatlas.com/r/ai-detail-page/",
           "grade": "B",
           "note": "接单闭环与合规红线较完整。"
+        },
+        {
+          "title": "Etsy AI政策2026年10月后：什么仍允许",
+          "author": "Vladislav Kovnerov（个人站）",
+          "date": "2026-10-27，规则2026-10-22发布",
+          "url": "https://kovnerov.com/writing/etsy-ai-policy-october-2026/",
+          "grade": "B",
+          "note": "新增点：多数listing至少一张未编辑实物图；禁无人工参与机器人批量上架；AI生成功能性指南（图案/配方/说明书）被禁，须展示真实成品。生效日与例外类目未公布。对数字产品/POD/AI图案卖家是实质门槛。文内推广作者计算工具。"
+        },
+        {
+          "title": "ecom-agent-skills：跨境电商七阶段Agent技能集",
+          "author": "xianglouw（GitHub）",
+          "date": "2026-09-14建仓",
+          "url": "https://github.com/xianglouw/ecom-agent-skills",
+          "grade": "B",
+          "note": "新增点：平台规则费率、数据清洗、选品利润保本价、广告素材多语本地化、投放、采购、ROI复盘，每阶段输出Excel，花钱退款合规只给判定由人执行。MIT开源，无真实店铺收益验证。"
+        },
+        {
+          "title": "Shopify Agentic Commerce：POD卖家指南",
+          "author": "PodVector AI官方博客",
+          "date": "2026-12-16",
+          "url": "https://podvector.ai/articles/the-ai-employee/agentic-shopping-and-ai-search/shopify-agentic-commerce",
+          "grade": "C",
+          "note": "新增点：符合条件商品自动入Shopify Catalog被ChatGPT/Copilot/Gemini/Meta AI发现，部分站内结账无额外渠道费；但Google/Copilot/Meta AI结账通常排除可定制、捆绑、订阅商品，个性化POD仍回独立站。尚无可靠AI渠道销量数据；推广自家POD AI员工。"
+        },
+        {
+          "title": "AI商品图披露规则：六平台实际要求",
+          "author": "PicViva官方博客",
+          "date": "2026-11-20",
+          "url": "https://picviva.ai/zh-CN/blog/ai-image-disclosure-rules-six-platforms",
+          "grade": "C",
+          "note": "新增点：Amazon仅完全AI生成的照片级人物需写contains-synthetic-performer元数据，非所有AI图通用标签；TikTok Shop重在准确呈现；Etsy要求真实实物图。作者为AI商品图工具厂商。"
         }
       ],
       "notes": []
@@ -346,6 +450,14 @@ const catalog = {
           "url": "https://my919.github.io/ai-engineering/09-dify-n8n-ai-orchestration/",
           "grade": "B",
           "note": "置信度分流+人工兜底方法论。"
+        },
+        {
+          "title": "Upcoming updates to Dify Cloud plans",
+          "author": "Dify官方博客",
+          "date": "2026-11-30发布，12-17生效",
+          "url": "https://dify.ai/blog/dify-cloud-plan-updates-december-2026",
+          "grade": "A",
+          "note": "新增点：新增共享RPM上限Sandbox 50/Professional 300/Team 600每分钟；Sandbox每月500次App Runs，自带Key也计数；触发器总量3000降至1000，Team知识库文档升至5000。直接影响免费客服/知识库试运行成本与付费门槛。"
         }
       ],
       "notes": []
@@ -384,6 +496,30 @@ const catalog = {
           "url": "https://millionminer.com/news/how-to-mine-ai-servers-depin-guide",
           "grade": "C",
           "note": "硬件厂商利益，门槛参数可参考。"
+        },
+        {
+          "title": "Spartera：卖数据答案给AI用户，卖家留70%",
+          "author": "AgentHustles Research引Spartera卖家页",
+          "date": "2026-12-16核查，12-15起新卖家适用",
+          "url": "https://www.agenthustles.com/h/sell-answers-from-your-data-to-claude-chatgpt-and-gemini-users-on-spartera-keep-70-no-listing-fee/",
+          "grade": "B",
+          "note": "新增点：不卖数据集副本，只读连接自有数仓，查询在卖家环境运行仅答案出境，经Marketplace/API/MCP与三大模型网关按次售卖；70/30分成、无上架费、Stripe Connect月结。未公布卖家收益，需求未验证；平台抽30%另售付费服务。"
+        },
+        {
+          "title": "AI数据授权平台与市场2026对比",
+          "author": "Vaquill AI博客",
+          "date": "2026-12-10",
+          "url": "https://www.vaquill.ai/blog/ai-data-licensing-platforms",
+          "grade": "B",
+          "note": "新增点：费率锚点Datarade免费档抽30%/年费档降至15%、DataVendor提现抽20%、Opendatabay抽30%随单量降至5%、AWS Data Exchange抽3%，托管授权商费率不公开。作者自列为其中一家并卖法律数据API，有自荐利益。"
+        },
+        {
+          "title": "晨涧云2026年12月GPU租赁盘点：报价与卡池",
+          "author": "晨涧云AI算力平台官网博客",
+          "date": "2026-12-16",
+          "url": "https://www.mornai.cn/news/gpu/overview-of-mornai-gpu-resource-and-price-2026-12/",
+          "grade": "C",
+          "note": "新增点：12月多数卡型租金上调3%-5%，A100/4090基本满租；锚点3090卡时1.37元/月租719元、4090 2.09元/1100元、H100包月10999元。平台自卖自报，未经第三方审计，出租回本须按满租打折。"
         }
       ],
       "notes": []
@@ -413,6 +549,14 @@ const catalog = {
           "url": "http://m.lqnn.cn/news/406836",
           "grade": "C",
           "note": "收益测算为假设，产品框架可参考。"
+        },
+        {
+          "title": "AI伴侣合规十项清单：未成年、角色扮演、付费与数据出境",
+          "author": "简深律师事务所AI产业研究组",
+          "date": "2026-12-15核验",
+          "url": "https://jianshenlaw.com/articles/ai-companion-compliance-ten-boundaries/",
+          "grade": "B",
+          "note": "新增点：备案/安全评估触发、未成年亲密关系红线、订阅自动续费与虚拟货币退款、对话留存6个月至2年、境内调用境外API构成数据出境。未系统援引2026-07-15拟人化互动办法，须叠加核对；律所获客导流。"
         }
       ],
       "notes": []
@@ -442,6 +586,22 @@ const catalog = {
           "url": "https://cj.sina.com.cn/articles/view/2718971581/a21036bd00101nn3o",
           "grade": "A/B",
           "note": "行业数据与监管。"
+        },
+        {
+          "title": "圣诞旺季亚马逊大规模下架AI玩具",
+          "author": "ChaoBuy转载雨果跨境Cifnews",
+          "date": "2026-12-12",
+          "url": "https://www.chaobuyzw.com/news/cifnews-190609",
+          "grade": "B",
+          "note": "新增点：称11月底至12月初亚马逊多站点集中下架上千AI玩具链接并启动上架前预审批，BubblePal/Ropet/Alilo/Curio等被下架，换账号重上亦移除；合规升至内容护栏独立测试+COPPA儿童语音数据，退货率部分达30%。未附亚马逊官方通知，下架数为媒体口径；文末社群引流。"
+        },
+        {
+          "title": "AI眼镜卖出100万台，功能却只用了6%",
+          "author": "在眸zaimou.com",
+          "date": "2026-12-13",
+          "url": "https://zaimou.com/article/a1797126612837.html",
+          "grade": "B",
+          "note": "新增点：雷鸟累计出货破100万台但200多项AI功能长期使用率不足6%，Meta智能功能约占佩戴时长10%；中国Q2出货同比-8%，小米二代暂停、vivo叫停。硬件销量不等于AI服务使用，订阅收入前提不成立。引Omdia/IDC/招股书。"
         }
       ],
       "notes": []
@@ -471,6 +631,22 @@ const catalog = {
           "url": "https://kzk.kr/ai-training-data-jobs/",
           "grade": "B",
           "note": "时薪与首单周期标注为估算。"
+        },
+        {
+          "title": "Google reportedly paused work with Mercor",
+          "author": "Pietro Romeo，aitrainer.work引Forbes/TechCrunch",
+          "date": "2026-12-14",
+          "url": "https://aitrainer.work/news/google-pauses-work-with-mercor-2026",
+          "grade": "A",
+          "note": "新增点：Forbes称Google暂停与Mercor合作，双方未确认项目与时长；Mercor收缩中国业务。承包商项目暂停即工时上限归零、无恢复时间表，单平台收入中断实证。站方有求职引流与合作披露。"
+        },
+        {
+          "title": "Best AI training and data annotation platforms in 2026",
+          "author": "Humans Wanted",
+          "date": "2026-12-16更新",
+          "url": "https://humanswanted.io/projects",
+          "grade": "B",
+          "note": "新增点：实时索引8911个开放付费项目、48平台，标示起始价中位数如Mercor 69美元/时、AfterQuery 75美元/时、OneForma 10美元/时，含结算周期。标示价非到手价，地区资格未逐项核验。"
         }
       ],
       "notes": []
@@ -486,7 +662,56 @@ const catalog = {
         "summary-23",
         "summary-31"
       ],
-      "guides": [],
+      "guides": [
+        {
+          "title": "闲鱼封禁AI账号/Token/API中转/越狱/深度伪造交易",
+          "author": "闲鱼官方公告，IT之家转载",
+          "date": "2026-12-11",
+          "url": "https://m.ithome.com/html/1040761.htm",
+          "grade": "A",
+          "note": "事件：六类治理按实际交付认定，改名谐音暗语不豁免；处置删商品、限制发布、冻结账号。账号买卖与越狱/深度伪造交易渠道关闭信号。"
+        },
+        {
+          "title": "公安部网安局公布10起AI编造传播网络谣言案例",
+          "author": "公安部网安局/人民公安报",
+          "date": "2026-11-24",
+          "url": "https://www.mps.gov.cn/n2254098/n4904352/c10680966/content.html",
+          "grade": "A",
+          "note": "事件：净网2026典型案例，AI造谣引流3人被刑事强制措施，含冒用公众人物形象AI直播带货被行政处罚。吸粉引流型造假进入刑事梯度。"
+        },
+        {
+          "title": "小红书披露AI虚假刷量治理数据",
+          "author": "小红书信任与安全中心，长桥转述",
+          "date": "2026-11-27",
+          "url": "https://longbridge.com/zh-CN/news/306965756",
+          "grade": "A/B",
+          "note": "事件：今年处置AI仿冒名人10.7万篇、虚假人设3.6万篇、AI恶意刷量1.1万篇，移送换脸黑灰产线索配合抓捕6人。处置数为平台自报未审计；标识不等于免责。"
+        },
+        {
+          "title": "B站禁言2万个AI账号整治评论区刷屏",
+          "author": "哔哩哔哩社区小管家通报，ThinkAI报道",
+          "date": "2026-12-12通报",
+          "url": "https://thinkai.news/zh-CN/article/210931252556972032",
+          "grade": "B",
+          "note": "事件：约2.8万AI账号强制加注标识，累计处置约400万条评论，2万账号禁言。AI冒充真人账号矩阵转入规模化禁言。媒体转述平台通报。"
+        },
+        {
+          "title": "网信部门查处AI假冒公众人物，处置账号3961个",
+          "author": "网信部门通报，财联社",
+          "date": "2026-11-06",
+          "url": "https://api3.cls.cn/share/article/2527193?os=ios&sv=8.8.3&app=cailianpress",
+          "grade": "A/B",
+          "note": "事件：清理违法违规信息4.7万余条、处置账号3961个，针对AI假冒公众人物虚假带货吸粉引流。与小红书、公安部案例构成同一波执法链。"
+        },
+        {
+          "title": "三人被控AI冒充CEO诈骗1.29亿美元",
+          "author": "美国司法部纽约南区检察官办公室/FBI",
+          "date": "2026-11-05公布起诉",
+          "url": "https://www.justice.gov/usao-sdny/pr/three-foreign-nationals-arrested-and-charged-scheme-use-super-intelligence-defraud",
+          "grade": "A",
+          "note": "事件：被控AI冒充CEO与律师声音形象诱导电汇约1.29亿美元，含电汇欺诈、加重身份盗窃、洗钱，三人海外被捕待引渡。仅为指控未定罪；深度伪造跨境执法锚点。"
+        }
+      ],
       "notes": [
         "只收执法、封禁、诈骗拆解与平台政策，不收操作教程。固定源：锐报、深潮TechFlow、Siberaman、国家安全部/网信办公开提示、Anthropic/OpenAI/Google官方政策页。",
         "每条记录：事件、日期、涉及方向、处置结果、来源链接；不记录卖家联系方式与购买渠道。"
@@ -536,6 +761,38 @@ const catalog = {
           "url": "https://slash-digital.io/en/insights/uncensored-models/",
           "grade": "B",
           "note": "恶意应用与文件安全风险。"
+        },
+        {
+          "title": "Heretic creator archives the project",
+          "author": "Sulat AI & Tech News引GitHub issue #601",
+          "date": "2026-11-30报道，11-28归档",
+          "url": "https://news.sulat.com/2026/11/30/heretic-abliteration-tool/",
+          "grade": "B",
+          "note": "新增点：去拒绝工具Heretic作者将仓库只读归档不指定继任者，v2.1.0为最终版；既有模型不受影响，但新架构适配与修复停止，后续靠社区fork，托管部署维护风险上升。"
+        },
+        {
+          "title": "Hugging Face disables malware-laced uncensored GGUF models",
+          "author": "ExplicitList引Malspark技术报告",
+          "date": "2026-11-29",
+          "url": "https://ExplicitList.com/news/hugging-face-uncensored-gguf-malware/",
+          "grade": "B",
+          "note": "新增点：5个uncensored/abliterated名义GGUF仓库植入远控木马或Agent劫持chat template，合计下载2428次，复查均已disabled；开源扫描器gguf-radar。下载量不等于感染人数，非HF官方声明。"
+        },
+        {
+          "title": "App Store新增年龄分级描述：虚拟伴侣最低18+",
+          "author": "Apple Developer官方",
+          "date": "2026-11-02公布，2027-01-12前申报",
+          "url": "https://developer.apple.com/news/?id=yxkh08us",
+          "grade": "A",
+          "note": "新增点：Dating and Relationships描述项明确含与用户进行性或浪漫内容的虚拟伴侣，命中最低18+。非下架令，但陪伴类iOS分发与未成年触达制度性收紧，申报截止为硬节点。"
+        },
+        {
+          "title": "Talkie removed from the App Store",
+          "author": "CompanionHunt Research转述TBIJ/ABC News",
+          "date": "2026-11-18下架，11-27更新",
+          "url": "https://companionhunt.com/news/talkie-app-store/",
+          "grade": "B",
+          "note": "新增点：MiniMax旗下Talkie被Apple全球下架，Apple对TBIJ称原因为性内容；网站对英澳访客关闭，澳洲eSafety调查，Google Play仍在架。18+分级加年龄确认不足以抵御下架。站方有联盟佣金并推荐替代应用，事实以TBIJ/ABC为准。"
         }
       ],
       "notes": [

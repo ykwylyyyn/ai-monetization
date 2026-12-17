@@ -1,5 +1,5 @@
 const catalog = {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "categories": [
     {
       "id": "guides-2",
@@ -262,6 +262,22 @@ const catalog = {
           "url": "https://coinpaper.com/40598/binance-adds-s-and-p-500-tsmc-and-three-stock-perpetual-contracts",
           "grade": "A",
           "note": "新增点：USDT结算最高20x、最小5 USDT、24/7，量化标的池扩至台积电与标普500 ETF。局限：非交易时段偏离现货，无分红投票权，地区可用性待核。商业利益：交易所获客。"
+        },
+        {
+          "title": "No Betting on Patients Act：拟禁预测市场临床试验/FDA合约",
+          "author": "Alexandria Ocasio-Cortez、Riley Moore（美国众议院官网）",
+          "date": "2026-12-16宣布",
+          "url": "https://ocasio-cortez.house.gov/media/press-releases/ocasio-cortez-and-moore-introduce-legislation-ban-prediction-market-bets",
+          "grade": "A",
+          "note": "新增点：跨党派法案改走联邦食品药品化妆品法，拟禁买卖/上架临床试验与药品审批合约，平台面临禁令与刑事处罚，参议院有配套案。局限：仅提案，本届国会2027-01-03结束有失效重提风险；受影响合约成交量极小。商业利益：提案人政治表态。"
+        },
+        {
+          "title": "CFTC客户保护提案：预测市场直清须经注册中介、禁信用卡抵押、激励计划新规",
+          "author": "Dechert LLP律所解读（CFTC提案）",
+          "date": "2026-12-15刊登，提案12-03",
+          "url": "https://www.dechert.com/knowledge/onpoint/2026/12/cftc-proposes-retail-protections-for-derivatives-markets.html",
+          "grade": "A",
+          "note": "新增点：直清会员须经FCM/IB开户与KYC，抵押须不可撤销到账、排除信用卡；平台对网红推广负不可转嫁监督责任，返佣/推荐激励须满足公平披露标准。意见期至2027-02-08。局限：提案非定案。商业利益：律所客户开发型解读。"
         }
       ],
       "notes": []
@@ -414,6 +430,30 @@ const catalog = {
           "url": "https://developer.aliyun.com/article/1797860",
           "grade": "B",
           "note": "新增点：3.13千万亿token样本，混合价0.88降至0.14美元/百万，Agent占79% token，开源闭源价差30倍。局限：平台样本外推，测算为示例。商业利益：作者推广一人公司收款方案。"
+        },
+        {
+          "title": "Dify Cloud External Agents：A2A 1.0外部Agent接入编排与监控（Beta）",
+          "author": "Dify官方博客",
+          "date": "2026-12-17",
+          "url": "https://dify.ai/blog/dify-external-agents-a2a-quick-start",
+          "grade": "A",
+          "note": "新增点：任意框架/自托管A2A Agent可接入Dify工作流做路由兜底与统一trace监控，独立Agent开发者多一条被低代码平台分发集成通道。Beta期包含、后续可能设限额，外部Agent用量另收费。商业利益：厂商官方发布。"
+        },
+        {
+          "title": "Cloudflare MCP Server Portals透传Skills over MCP",
+          "author": "Cloudflare官方Changelog",
+          "date": "2026-12-14",
+          "url": "https://developers.cloudflare.com/changelog/post/2026-12-14-mcp-portals-skills/",
+          "grade": "A",
+          "note": "新增点：企业已有MCP门户可直接发现读取上游Skills指令与支持文件，沿用服务器级权限，付费Skill进入企业内网集成门槛下降。局限：无单Skill粒度权限，定价影响未公布。商业利益：厂商官方更新。"
+        },
+        {
+          "title": "Freefall：OpenAI Skydive发布当晚开源复刻两天破2.2万星",
+          "author": "AI Polix引GitHub API（媒体）",
+          "date": "2026-12-17",
+          "url": "https://aipolix.com/en-us/news/freefall-open-source-openai-skydive-alternative-22000-github-stars-two-days",
+          "grade": "B",
+          "note": "新增点：仅限Pro/Business Premium的macOS电脑操作Agent Skydive发布后数小时出现MIT开源替代，可接多家与本地模型、内置MCP，12-17达22,038星；高价订阅型Agent被开源即时商品化。局限：安装包未签名、延迟为离线模拟、屏幕密码与提示注入风险高，复刻时长为作者自述。商业利益：作者经营外包代理。"
         }
       ],
       "notes": []
@@ -517,6 +557,22 @@ const catalog = {
           "url": "https://m.tvcn.com.cn/ent/5287899.html",
           "grade": "B",
           "note": "新增点：中剧1-2元/集、单部3-10元，首发6个月内扣35%成本后90%归版权方，月结。局限：以签约合同为准，非开放自助上架。商业利益：协会与平台推广。"
+        },
+        {
+          "title": "AI漫剧承制价崩塌：报价降至每分钟约150元，破亿播放率约0.48%",
+          "author": "ShorStory Current编辑部综合北京青年报/半月谈/DataEye（媒体）",
+          "date": "2026-12-15",
+          "url": "https://news.shorstory.com/zh/articles/daily-2026-12-15/",
+          "grade": "B",
+          "note": "新增点：承制报价由3月约1500元/分钟降至150元/分钟（单家样本），上半年抖音新增AI剧22.19万部、5000万播放盈亏线达标率约1.3%，投流回报100元约回101元；批量承制与投流模型衰退，剧本/IP成瓶颈。局限：收入自述、单家报价不代表均价。商业利益：日报媒体。"
+        },
+        {
+          "title": "海外AI影视分账平台群：NEXTALE窗口关闭、Meantio/OuToons/StoReel等条款",
+          "author": "AgentHustles（独立站）",
+          "date": "2026-12-15更新，12-17复核",
+          "url": "https://www.agenthustles.com/answers/get-paid-for-ai-films/",
+          "grade": "B",
+          "note": "新增点：NEXTALE 100%分成窗口12-14关闭后70%；Meantio 2027年2月前留90%但仅美加提现；OuToons留80%、12-31前90%；StoReel入选剧固定6000美元+奖金。局限：平台自述条款，无典型创作者收入，多需自带流量。商业利益：站方可能有导流利益未披露。"
         }
       ],
       "notes": []
@@ -619,6 +675,38 @@ const catalog = {
           "url": "https://xceleratebrands.com/blogs/walmart-primary-image-requirements-ai-images-and-fashion-sizes",
           "grade": "B",
           "note": "新增点：AI图须描绘真实产品，不得实质改变尺寸颜色材质功能。局限：未定义实质改变边界与执法宽限。商业利益：机构卖图片审计/代运营。"
+        },
+        {
+          "title": "TikTok Shop美区POP保证金500→1500美元，东南亚0保证金换30天账期",
+          "author": "云登指纹浏览器行业简讯",
+          "date": "2026-12-15事件汇总",
+          "url": "https://www.yunlogin.com/news/6243",
+          "grade": "C",
+          "note": "新增点：美区跨境自运营基础保证金12-15起三倍至1500美元，存量2027-01-14前补缴；东南亚0元试运营最高90天豁免但结算账期7天延至30天。另Amazon FBM退货面单与仓储费阶梯、Temu进口商信息拦截。局限：二手汇总未附官方链接，以卖家后台为准。商业利益：指纹浏览器引流文。"
+        },
+        {
+          "title": "泰国商务部要求三平台冻结卖家佣金至2027年5月",
+          "author": "Ecomtrex引The Thaiger等（媒体）",
+          "date": "2026-12-16报道，请求12-14提出",
+          "url": "https://www.ecomtrex.com/en/thailand-asks-marketplaces-freeze-seller-commissions/",
+          "grade": "B",
+          "note": "新增点：要求TikTok Shop/Lazada/Shopee佣金恢复至2026-01-01水平并冻结，考虑涨费提前180天通知；10月协议已使约120万小卖家强制费率回滚。局限：商务部无强制权，平台未公开接受扩大冻结，跨境卖家资格需另核。商业利益：行业媒体。"
+        },
+        {
+          "title": "ChatGPT Instant Checkout转向Shopify Agentic Checkout：零佣金但保留收费权",
+          "author": "Merroway开发者（独立站）",
+          "date": "2026-12-17",
+          "url": "https://merroway.tech/guides/chatgpt-instant-checkout-gone-shopify-agentic-checkout-replaced/",
+          "grade": "B",
+          "note": "新增点：OpenAI放弃原Instant Checkout转商家自有结账，Shopify合资格店铺默认开启agentic checkout，ChatGPT渠道无销售佣金仅支付处理费，补充条款保留未来收费权；退货拒付仍商家承担，客户端像素不触发须后台归因。局限：二手核查官方文档，费率以各店后台为准。商业利益：作者提供Shopify服务。"
+        },
+        {
+          "title": "Amazon GWD全球枢纽仓与GIP共享库存池，免费AI选品工具",
+          "author": "雨果跨境cifnews峰会报道（媒体）",
+          "date": "2026-12-15至17",
+          "url": "https://www.cifnews.com/article/190716",
+          "grade": "B",
+          "note": "新增点：GWD深圳上海宁波已上线、GIP全球共享库存池，卖家AI工具称全免费并新增选品模拟器；Amazon调研称98%中国卖家用AI、仅16%能自建智能体产生业务结果。局限：数字为高管自述，GWD有品类与49磅重量限制。商业利益：行业媒体含大会招商。"
         }
       ],
       "notes": []
@@ -714,6 +802,30 @@ const catalog = {
           "url": "https://www.globenewswire.com/news-release/2026/12/17/3423355/0/en/coherent-market-insights-launches-phase-xs-an-ai-powered-clinical-trials-intelligence-platform-copy-headline.html",
           "grade": "C",
           "note": "新增点：按治疗类别模块化订阅，仪表盘+API打包，无长期合同。局限：覆盖与便宜10倍为厂商自述，无客户审计。商业利益：厂商卖订阅。"
+        },
+        {
+          "title": "火山引擎Managed Agents正式发布：按Token+CPU+工具调用计费",
+          "author": "EastFrontier综合机器之心/虎嗅（媒体）",
+          "date": "2026-12-16发布，12-17报道",
+          "url": "https://eastfrontier.com/2026/12/17/bytedances-volcano-engine-takes-its-hosted-ai-agent-service-out-of-beta/",
+          "grade": "B",
+          "note": "新增点：托管Agent由公测转正式，称付费用户超1万、超1000万Session，支持自托管执行与检查点续跑，无常驻固定费但未公布价目表；对照阿里云百炼0.5元/会话小时+模型工具费。局限：公司披露无独立审计。商业利益：媒体报道。"
+        },
+        {
+          "title": "LINE ActEngine AI SaaS公测：行动型Agent 49美元/月起",
+          "author": "NEWSNINE韩媒",
+          "date": "2026-12-16发布，12-17刊登",
+          "url": "https://en.newsnine.co.kr/line-plus-launches-open-beta-of-actengine-ai-saas-platform-for-businesses/",
+          "grade": "B",
+          "note": "新增点：无代码约10分钟部署客服/预约/销售Agent，接Shopify与LINE/Instagram/KakaoTalk，公测半价49/149/349美元每月。案例处理量翻倍为厂商自述，公测价期限与用量上限未披露。商业利益：媒体转厂商发布。"
+        },
+        {
+          "title": "LegalZoom AI+真人专家订阅：设立249美元起、专家计划99美元/月",
+          "author": "LegalZoom（GlobeNewswire官方新闻稿）",
+          "date": "2026-12-17",
+          "url": "https://www.globenewswire.com/news-release/2026/12/17/3423556/0/en/legalzoom-introduces-a-new-way-to-start-and-run-a-business.html",
+          "grade": "A",
+          "note": "新增点：LLC设立打包AI与真人顾问/律师税务订阅，Managed 249美元后49美元/月、Expert 299美元后99美元/月，另试点帮小企业建自有Agent。局限：自动续费与咨询范围有限制，续费效果为公司自述无具体率。商业利益：厂商官方销售。"
         }
       ],
       "notes": []
@@ -784,6 +896,38 @@ const catalog = {
           "url": "https://www.hostinger.com/blog/gpu-hosting-launch/",
           "grade": "A",
           "note": "新增点：大型主机商把GPU做成VPS同面板按量产品，RTX4090起0.42美元/时、5090 0.66、A100 1.61、H200 3.58，无长约无出网费、Credits计费一键部署开源模型。价格在已知12月区间非价格战，实质在新渠道与零出网费。风险：整小时取整闲置计费、无SLA、可用性不保证。官方招商，客户数自述。"
+        },
+        {
+          "title": "Nvidia拟对非美云厂商改收GPU租金分成：首约5美元/卡时归Nvidia",
+          "author": "CryptoBriefing转Bloomberg（媒体）",
+          "date": "2026-12-17",
+          "url": "https://cryptobriefing.com/nvidia-vera-rubin-200-multi-year-commitments/",
+          "grade": "A",
+          "note": "新增点：Vera Rubin 200由卖硬件转多年租赁阶梯分成，区域云免前期购机但让出首段租金并被多年锁定，美国超大云仍可买断，形成两级市场，直接压缩区域云转售毛利。局限：匿名消息源，8美元以上分成与签约方未披露，Nvidia未确认。商业利益：媒体报道。"
+        },
+        {
+          "title": "视频模型API价格战：可灵4.5降至1.2元/秒，聚合底价收敛至0.075-0.10元/秒",
+          "author": "短剧黑马（流媒体网）",
+          "date": "2026-12-15",
+          "url": "https://software.lmtw.com/mzw/content/detail/id/261033/keyword_id/1109",
+          "grade": "B",
+          "note": "新增点：Kling 4.5 Preview API 1080P 1.2元/秒较4.0降约20%，Seedance渠道因保底合同临期5-6折清仓，聚合720P底价4个月由0.21-1.59收敛至0.075-0.10元/秒，低价年卡加积分包跨期模型被上游降价击穿。局限：渠道折扣为匿名业内说法未审计。商业利益：行业媒体。"
+        },
+        {
+          "title": "韩国AI PubData图书训练数据集体授权市场试点上线",
+          "author": "Maggie Grether、Dahyun Lee（Reuters，Euronext转载）",
+          "date": "2026-12-10报道，12-14上线",
+          "url": "https://live.euronext.com/en/financial-news/worried-ai-data-collectors-south-korean-publishers-team-negotiate-book-deals",
+          "grade": "A",
+          "note": "新增点：出版协会集体议价，3万+书目、定价约书价30-50倍、须作者同意，300+出版社签MoU，目标2028年年交易约4500万美元。局限：目标为协会预测，实际成交价量未披露，无自助购买。商业利益：协会为平台运营方。"
+        },
+        {
+          "title": "纽约时报与Google达成多年AI内容授权，News AI计划400+出版方",
+          "author": "TheWrap（媒体）",
+          "date": "2026-12-15",
+          "url": "https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/",
+          "grade": "A",
+          "note": "新增点：NYT继Amazon后第二单生成式AI授权，含实时摘要与短摘录，训练用途据知情人士；头部直签与集体授权市场并行。局限：金额期限未披露，不能外推中小出版方收入。商业利益：双方合作宣传。"
         }
       ],
       "notes": []
@@ -869,6 +1013,14 @@ const catalog = {
           "url": "https://www.lycorp.co.jp/ja/news/release/021063/",
           "grade": "A",
           "note": "新增点：无需LYP Premium整包，适用功能用量为免费3倍，功能配额改统一池。局限：绝对用量未公布，独立App暂不计入。商业利益：官方订阅销售。"
+        },
+        {
+          "title": "11款AI移动应用支付验证复盘：合计MRR约31.2万美元，5款较峰值跌38%-88%",
+          "author": "The AI Receipts（数据站）",
+          "date": "数据读于2026-12-14",
+          "url": "https://theaireceipts.com/blog/how-much-do-ai-apps-make/",
+          "grade": "B",
+          "note": "新增点：RevenueCat验证中位MRR 2.71万美元、每订阅中位约5.3美元，职业考试类24-28美元；衰退5款均未列付费广告，语言类Verbi两月由12.8万跌至1.5万美元。局限：愿公开收入的头部样本，285款应用中位仅263美元/月，利润率自述。商业利益：站方售卖导流验证榜单。"
         }
       ],
       "notes": []
@@ -962,6 +1114,14 @@ const catalog = {
           "url": "https://timewell.jp/zh-tw/columns/china-legged-robot-export-control-2026-no63",
           "grade": "B",
           "note": "新增点：特定腿式机器人、关节、专用软件技术纳入出口许可，双足本体不在2B905.a但软件技术可能受管，审查约45工作日。局限：非官方原文，边界待解释。商业利益：作者卖合规系统。"
+        },
+        {
+          "title": "AI眼镜渠道账本：验配一体店扩张，经销商卖两三百台约等于白干",
+          "author": "卜晚乔（亿邦动力）",
+          "date": "2026-12-17",
+          "url": "https://www.ebrun.com/20261217/728788.shtml",
+          "grade": "B",
+          "note": "新增点：线上占60%-70%、线下增3倍以上，雷鸟进博士眼镜160+门店、Rokid分销约70%，北京补贴15%最高500元，华强北白牌200-500元；多数品牌卖一台亏一台，经销商计投流退货后无利润。局限：快读AI生成、经销商匿名。商业利益：行业媒体招商语境。"
         }
       ],
       "notes": []
@@ -993,12 +1153,12 @@ const catalog = {
           "note": "时薪与首单周期标注为估算。"
         },
         {
-          "title": "Google reportedly paused work with Mercor",
-          "author": "Pietro Romeo，aitrainer.work引Forbes/TechCrunch",
-          "date": "2026-12-14",
-          "url": "https://aitrainer.work/news/google-pauses-work-with-mercor-2026",
-          "grade": "A",
-          "note": "新增点：Forbes称Google暂停与Mercor合作，双方未确认项目与时长；Mercor收缩中国业务。承包商项目暂停即工时上限归零、无恢复时间表，单平台收入中断实证。站方有求职引流与合作披露。"
+          "title": "Mercor遭入侵波及Google/OpenAI训练数据，Google暂停合作",
+          "author": "Dealroom News转Forbes（媒体），原条目Pietro Romeo",
+          "date": "2026-12-14暂停报道，12-16入侵原因报道",
+          "url": "https://dealroom.co/news/182207-mercor-hack-hit-openai-and-google-clients-froze-google-work-at-20b-start/",
+          "grade": "B",
+          "note": "新增点：Forbes称11月底重大入侵波及Google与OpenAI工作并致Google暂停，与对华业务无关，为年内第二次被报入侵；平台级泄露直接影响任务供给与专家个人信息安全。局限：匿名信源，三方拒评，泄露范围与暂停时长未明。商业利益：Dealroom为创投数据商。"
         },
         {
           "title": "Best AI training and data annotation platforms in 2026",
@@ -1047,6 +1207,22 @@ const catalog = {
           "url": "https://uslayoffradar.com/news/2026-12-05-scale-ai",
           "grade": "B",
           "note": "新增点：确认裁数十人，重心转医疗机器人金融高技能数据与定制AI。局限：人数岗位未披露，对Outlier任务量影响无数据。商业利益：裁员信息站流量。"
+        },
+        {
+          "title": "AI训练平台工具与账号规则对照：Handshake禁语法工具、VPN封号扣款",
+          "author": "Pietro Romeo（aitrainer.work）",
+          "date": "规则读于2026-12-15",
+          "url": "https://aitrainer.work/guides/ai-training-platform-account-rules",
+          "grade": "C",
+          "note": "新增点：Handshake禁用一切LLM含语法工具并暂停违规任务付款，Mercor封堵VPN登录，Mindrift用VPN可终止并没收待付款，Outlier计时约每分钟截屏；合规门槛决定收入存续。局限：作者读公开页，项目规则可更严，封号个案自述。商业利益：页面明示收部分平台推荐费。"
+        },
+        {
+          "title": "YouTube iOS Super打赏创作者实际到手49%而非70%（诉讼）",
+          "author": "Posthype Research（追踪站）",
+          "date": "2026-12-15更新，诉讼12-08提起",
+          "url": "https://www.posthype.news/research/creator-payout-programs",
+          "grade": "B",
+          "note": "新增点：诉状称iOS内购先扣Apple 30%、YouTube再对剩余抽30%，100美元创作者得49美元，网页购买得70美元；诉讼只求结账披露不求改分成。局限：指控未判决，费率非YouTube官方公布。商业利益：追踪站无分成披露。"
         }
       ],
       "notes": []
@@ -1134,6 +1310,22 @@ const catalog = {
           "url": "https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/",
           "grade": "A",
           "note": "新增点：诈骗网络共享AI模型访问权生成跨周个性化情感投资话术，视频核验时实时换脸声音克隆短暂露面；诱导卡号验证码绑诈骗者数字钱包近场支付。局限：未披露样本量损失与占比，Google有反诈产品利益。实时视频不再能作身份证明。"
+        },
+        {
+          "title": "Speechify在参议院调查后下线消费版语音克隆、限付费开发者",
+          "author": "GazeWire转Axios（媒体）",
+          "date": "2026-12-17",
+          "url": "https://gazewire.com/technology-innovation/ai-and-automation/speechify-strips-voice-cloning-from-consumer-app-after-congressional-probe",
+          "grade": "B",
+          "note": "新增点：国会调查后消费App移除克隆、仅限付费开发者、加被克隆者同意核验、屏蔽1600+公职人员仿冒、在组织化诈骗地区禁用；无新法仅调查即改变产品形态，合规成本前移。局限：转述独家报道，同业是否同步未明。商业利益：无。"
+        },
+        {
+          "title": "牛津审计：Civitai下架34,439个深伪模型后98.9%仍在线",
+          "author": "Will Hawkins等（arXiv预印本）",
+          "date": "2026-12-14提交",
+          "url": "https://arxiv.org/abs/2612.23104v1",
+          "grade": "A",
+          "note": "新增点：支付商施压删除99.3%后，经哈希追踪83.5%有同哈希镜像、18.7%仍可从Hugging Face下载，单平台下架不消除供给，作者提议跨行业权重哈希匹配库。局限：预印本未同行评审，仅名人标签同哈希模型。商业利益：学术研究无披露。"
         }
       ],
       "notes": [
@@ -1273,6 +1465,30 @@ const catalog = {
           "url": "https://huggingface.co/exploitnet/Qwen4-35B-A3B-Heretic-W4A16-AR-MTP1207",
           "grade": "B",
           "note": "新增点：INT4权重19.7GiB，称24GB单卡128K上下文约165 tok/s。局限：作者单机自测，拒答与能力对照不全，文件完整性自校验。商业利益：实验室品牌获客。"
+        },
+        {
+          "title": "Venice上架Abliterated Large Flash v2无审核API：输入1.25美元/百万token",
+          "author": "Venice API Docs（官方文档）",
+          "date": "2026-12-16上架，12-17更新",
+          "url": "https://docs.venice.ai/models/text",
+          "grade": "A",
+          "note": "新增点：基于DeepSeek V4.1 Flash 1214的付费无审核API，1M上下文，输入1.25/输出2.50美元每百万token，约为原版输入价8倍，无需自备GPU的合法托管成本锚点更新。局限：Private为商家自述未审计，条款地区支付可变。商业利益：Venice为销售方。"
+        },
+        {
+          "title": "本地无审核模型12月重测：Heretic保质、部分Qwen构建智力损失约1/3",
+          "author": "InsiderLLM（实操博客）",
+          "date": "2026-12-17复核",
+          "url": "https://insiderllm.com/guides/best-uncensored-local-llms/",
+          "grade": "B",
+          "note": "新增点：按显存档位选型并复核许可证，RTX 3090实测4个Qwen4-35B构建数学差原版≤4题、约126-135 tok/s，做哈希模板检查未发现隐藏内容；选型错误质量成本被量化。局限：单人单卡，拒答口径不一，部分档位未亲测。商业利益：未见推荐费披露。"
+        },
+        {
+          "title": "all-uncensored-ai开源一键本地部署：建仓7天7.4k stars",
+          "author": "51bodila（GitHub），OSS Radar记录",
+          "date": "2026-12-10建仓，12-17仍更新",
+          "url": "https://ossradar.net/repo/51bodila/all-uncensored-ai",
+          "grade": "B",
+          "note": "新增点：一条命令检测设备选模型并在Ollama安装，MIT免费离线，7天约7.4k stars，消费级本地部署门槛继续下降。局限：无正式release，未审计代码与模型清单，自动选模型叠加恶意文件风险，stars不等于收入。商业利益：未见变现披露。"
         }
       ],
       "notes": [

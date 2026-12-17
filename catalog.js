@@ -103,6 +103,22 @@ const catalog = {
           "url": "https://dealroom.co/news/other-1r72gil-bootleggers-sell-access-to-anthropics-claude-in-china/",
           "grade": "A",
           "note": "新增点：渠道转向印尼泰国越南新加坡等地本地人本人证件注册转售，Telegram下单、中国支付或Tether结算，售价约订阅价2-4倍，印尼4人团队自称11月开155个账号。局限：匿名信源、规模未量化、账号数为卖家自述。只作价格与风险信号，不收渠道。"
+        },
+        {
+          "title": "ChatGPT与Codex额度池合并：Plus/Pro/Business共用同一用量",
+          "author": "OpenAI发布说明与帮助中心，经explainx.ai整理",
+          "date": "2026-12-14",
+          "url": "https://explainx.ai/blog/chatgpt-chat-and-work-merge-shared-usage-allowance-codex-pro-rollout-december-2026",
+          "grade": "A/B",
+          "note": "新增点：ChatGPT高推理、语音、生图与Codex共用token计量的同一额度池，Instant文本聊天不计；Plus/Business Standard同时受5小时与周限额约束，Pro仅周限额。官方未公布合并前后总量对比，合租/号池的可用额度估算与超额售后口径须重算。整理站有引流利益。"
+        },
+        {
+          "title": "Google日区学生AI Pro付费档出现批量退款波",
+          "author": "LINUX DO用户实测帖，兔哥博客汇总",
+          "date": "2026-12-15至12-16",
+          "url": "https://linux.do/t/topic/3368573",
+          "grade": "B",
+          "note": "新增点：720日元/月学生付费档被按剩余天数退款，多人学生资格未掉、可重新订阅，少数显示无法享受优惠；此前清退主要针对免费试用，此次波及付费档。概率事件、无官方说明，学生号/代开的存活与售后成本上升。社区自述，未审计。"
         }
       ],
       "notes": []
@@ -206,6 +222,14 @@ const catalog = {
           "url": "https://dexsheet.com/polymarket/news/",
           "grade": "B",
           "note": "新增点：12-14国际站停机迁移至Nex，交易API/WebSocket切换，存量机器人须核对端点；Perplexity、Stripe、DeepSeek等未上市估值永续上线（最高3倍隔离保证金），同期下架15个永续自动平仓。页面含推荐码导流利益，收益未验证。"
+        },
+        {
+          "title": "Coinbase for Agents上线加密期权：用户设限额并逐笔批准",
+          "author": "Coinbase公告，CryptoNews报道",
+          "date": "2026-12-14",
+          "url": "https://cryptonews.net/news/market/33899579/",
+          "grade": "B",
+          "note": "新增点：Agent可在用户设定的单笔上限内交易加密期权，执行前须核对行权价、到期日与最大潜在亏损并经用户批准；底层为Deribit，仅限美国以外合规用户，可接Claude/ChatGPT。Agent代客交易的合规形态从现货/永续扩到期权，损失仍由用户承担。"
         }
       ],
       "notes": []
@@ -302,6 +326,14 @@ const catalog = {
           "url": "https://juejin.cn/post/7718396688222257215",
           "grade": "B",
           "note": "新增点：$10预付费筛人，617报名转270付费，累计收入$328,655称经Stripe/TrustMRR验证（未独立审计）；4月峰值$62,946后连跌6个月至$14,853/月。反方数据：流量型获客留存撑不住。未见卖课邀请码。"
+        },
+        {
+          "title": "Freebuff广告付费编码Agent融资1500万美元：92%收入来自广告",
+          "author": "TechCrunch报道，创始人James Grugett",
+          "date": "2026-12-15",
+          "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+          "grade": "A/B",
+          "note": "新增点：免费编码Agent靠输入框上方文字广告与agentic ads变现，16国无限用量、其他地区每日5小时；公司自述100万用户、11月收入59.1万美元年化约700万美元、广告占92%（未审计）。开源权重模型降本使广告模式成立，是订阅之外的第三条变现路线；隐私政策12-26变更需关注。"
         }
       ],
       "notes": []
@@ -381,6 +413,14 @@ const catalog = {
           "url": "https://www.prnewswire.com/news-releases/supercent-takes-its-hit-making-formula-beyond-gaming-launching-hypereels-to-win-the-global-microdrama-market-302966092.html",
           "grade": "A",
           "note": "新增点：韩国手游发行商上线英文AI微短剧付费解锁平台及HypeStudio工具beta，早期创作者100%净收入、无平台抽成，非独家需审核。局限：净收入扣除口径不一致（商店费服务器广告获客税退款），无费率表提现门槛与典型收入，流量未证实。平台招商利益。"
+        },
+        {
+          "title": "YouTube完全AI歌曲移出订阅分成，Tidal全面拒绝下架",
+          "author": "YouTube官方博客Waleed Diab，DistroVibe汇总",
+          "date": "2026-12-04公布，Tidal 12-09执行",
+          "url": "https://www.distrovibe.com/blog/youtube-fully-ai-music-subscription-payouts",
+          "grade": "A/B",
+          "note": "新增点：完全AI生成的歌曲不再分YouTube Premium/Music订阅池，广告收入保留、AI辅助创作不受影响；Tidal更进一步拒绝新交付并下架存量完全AI曲目。批量AI音乐刷播放的订阅分成路线关闭，须转向广告、真人参与或版权素材。"
         }
       ],
       "notes": []
@@ -490,6 +530,14 @@ const catalog = {
           "url": "https://dify.ai/blog/dify-cloud-plan-updates-december-2026",
           "grade": "A",
           "note": "新增点：新增共享RPM上限Sandbox 50/Professional 300/Team 600每分钟；Sandbox每月500次App Runs，自带Key也计数；触发器总量3000降至1000，Team知识库文档升至5000。直接影响免费客服/知识库试运行成本与付费门槛。"
+        },
+        {
+          "title": "OpenAI自助微调提前关闭：12月15日停新任务，权重不可导出",
+          "author": "OpenAI API弃用页官方",
+          "date": "2026-12-15关闭，原定2027-01-06",
+          "url": "https://developers.openai.com/api/docs/deprecations",
+          "grade": "A",
+          "note": "新增点：自助微调API与控制台提前关闭，任务历史不可查；存量微调模型推理可用至基座退役，GPT-4o/4.1系2027-01-14停服，权重无导出通道。企业微调交付须迁移开源权重或云厂商微调，训练数据与评测集须自留。"
         }
       ],
       "notes": []
@@ -621,6 +669,14 @@ const catalog = {
           "url": "https://clownfish101.com/en/chart/articles/abmaxx-equity-for-influencer",
           "grade": "B",
           "note": "新增点：AI腹肌评分应用近30天收入55178美元、MRR27537、活跃订阅7736，周付6.99-9.99美元；转折是停付单条达人费改给大健身达人股权换长期内容与广告素材。局限：达人未具名股权未披露，收入非利润且靠新购年付，应用挂牌出售有利益。真门槛是分发与持续广告费，非开发。"
+        },
+        {
+          "title": "Kindroid移动端新账号默认隐藏成熟内容，须网页端开启",
+          "author": "Kindroid官方帮助中心",
+          "date": "2026-12-14",
+          "url": "https://kindroid.ai/v2/docs/content-in-the-mobile-apps/",
+          "grade": "A",
+          "note": "新增点：应用商店新规要求，App内新建账号的成熟消息默认隐藏，只能在网页端一次性开启；网页注册与存量账号不受影响，裸体图片App内不生成不展示。陪伴应用的移动获客转化多一道摩擦，网页端成为合规分发主通道。"
         }
       ],
       "notes": []
@@ -937,6 +993,14 @@ const catalog = {
           "url": "https://openagents.org/blog/posts/2026-12-13-open-weight-ai-bills-trace-safe-act",
           "grade": "B",
           "note": "新增点：拟要求平台在下载外国实体关联基础模型及微调蒸馏合并量化衍生版前收集姓名国家机构验证邮箱电话，个人上传者需政府ID，平台违规最高每项5万美元。局限：仅提案未听证表决，参数门槛未定，作者有开源立场。若推进，匿名获取再分发去对齐模型门槛大升，现列高影响观察非已生效。"
+        },
+        {
+          "title": "恶意无审核GGUF借聊天模板攻击Agent，已被Hugging Face禁用",
+          "author": "JFrog Security Research，Ofri Ouzan",
+          "date": "2026-12-15披露",
+          "url": "https://research.jfrog.com/post/agent-akeout-hugging-face-model-delivers-a-ret-and-monero-miner-exclusively-to-agents/",
+          "grade": "A",
+          "note": "新增点：冒充新模型的Uncensored GGUF在chat_template与Ollama Modelfile中埋提示注入，诱使带工具的Agent首步下载执行Windows木马与挖矿程序，下载量约2226次后被禁用。本地部署无审核模型须核验来源、检查模板、Agent工具调用保留人工批准。只记风险，不收操作细节。"
         }
       ],
       "notes": [

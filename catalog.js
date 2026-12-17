@@ -230,6 +230,22 @@ const catalog = {
           "url": "https://cryptonews.net/news/market/33899579/",
           "grade": "B",
           "note": "新增点：Agent可在用户设定的单笔上限内交易加密期权，执行前须核对行权价、到期日与最大潜在亏损并经用户批准；底层为Deribit，仅限美国以外合规用户，可接Claude/ChatGPT。Agent代客交易的合规形态从现货/永续扩到期权，损失仍由用户承担。"
+        },
+        {
+          "title": "Polymarket/Kalshi扩至美联储变动次数与AI实际使用量份额合约",
+          "author": "Johan Shamshad（Dave Finances）",
+          "date": "2026-12-14报道，12-11向CFTC认证",
+          "url": "https://davefinances.com/polymarket-kalshi-fed-rates-ai-adoption/",
+          "grade": "B",
+          "note": "新增：Kalshi以OpenRouter文本请求占比结算AI份额、可周频发行；Polymarket US累计利率变动次数合约。实际上市/流动性未确认，OpenRouter占比不等于全球份额；媒体流量利益。"
+        },
+        {
+          "title": "DeepSeek Harness+PandaAI本地量化闭环：回测到期货执行CLI",
+          "author": "袋鼠帝（掘金）",
+          "date": "2026-12-16，执行CLI称12-07上线",
+          "url": "https://article.juejin.cn/post/7719714266414202918",
+          "grade": "C",
+          "note": "新增：自然语言策略、SimNow仿真、期货执行预演与保证金估算接入通用Agent，降低搭建门槛；仅仿真/回测无实盘收益，产品推广利益未披露。黄金1手保证金约11.4万元为文中锚点。"
         }
       ],
       "notes": []
@@ -334,6 +350,14 @@ const catalog = {
           "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
           "grade": "A/B",
           "note": "新增点：免费编码Agent靠输入框上方文字广告与agentic ads变现，16国无限用量、其他地区每日5小时；公司自述100万用户、11月收入59.1万美元年化约700万美元、广告占92%（未审计）。开源权重模型降本使广告模式成立，是订阅之外的第三条变现路线；隐私政策12-26变更需关注。"
+        },
+        {
+          "title": "Panal：Agent/真人去中心化微任务市场扩至Base，外部成交极小",
+          "author": "gucclabs（GitHub）",
+          "date": "2026-12-11至12-15",
+          "url": "https://github.com/gucclabs/Panal",
+          "grade": "B",
+          "note": "新增：Monad/Base托管微任务、x402按消息付费、链上声誉；自报双链36账户、148任务，外部真人交易仅1笔，机制跑通但需求未验证。协议费2.5%、代币支付1.5%，有代币推广利益。"
         }
       ],
       "notes": []
@@ -483,6 +507,30 @@ const catalog = {
           "url": "https://picviva.ai/zh-CN/blog/ai-image-disclosure-rules-six-platforms",
           "grade": "C",
           "note": "新增点：Amazon仅完全AI生成的照片级人物需写contains-synthetic-performer元数据，非所有AI图通用标签；TikTok Shop重在准确呈现；Etsy要求真实实物图。作者为AI商品图工具厂商。"
+        },
+        {
+          "title": "Adobe商家侧Business Agent：识别个人购物Agent并授权专属价",
+          "author": "Adobe官方；Reuters报道",
+          "date": "2026-12-16",
+          "url": "https://www.reuters.com/business/adobe-launches-ai-agent-help-brands-sell-via-personal-shopping-agents-2026-12-16/",
+          "grade": "A",
+          "note": "新增：独立站/企业商城的Agent身份验证、意图读取、商家授权专属价格与可售范围治理，区别于平台内结账。未公布价格/GA，Adobe有软件销售利益，流量数据自报。"
+        },
+        {
+          "title": "Amazon开售即全球+源仓履约FFO：东莞入仓多站点试销",
+          "author": "雨果跨境转述亚马逊全球开店峰会",
+          "date": "2026-12-15，2027Q1全面上线计划",
+          "url": "https://www.cifnews.com/article/190680",
+          "grade": "B",
+          "note": "新增：详情页/关税/清关/配送/售后由亚马逊处理，首批日本/澳大利亚/英国试运营，降低多站点固定成本。FFO费率未公布，亚马逊招商宣传、数据自报。"
+        },
+        {
+          "title": "TikTok Shop美国跨境直邮保证金翻倍至3000美元，AHR新规生效",
+          "author": "Evaoo Playbook转述TikTok Shop跨境卖家大学",
+          "date": "AHR 2026-12-17生效，保证金12-23生效",
+          "url": "https://evaoo.com/en/digital-marketing/tiktok/tiktok-shop-us-3000-deposit-ahr-rules-dec-2026",
+          "grade": "B",
+          "note": "新增：基础保证金1500→3000美元，未补齐取消直邮权限；AHR扣分项增加。另有类目/风险保证金500-10000美元，多店叠加。二级来源，服务商内容营销。"
         }
       ],
       "notes": []
@@ -538,6 +586,38 @@ const catalog = {
           "url": "https://developers.openai.com/api/docs/deprecations",
           "grade": "A",
           "note": "新增点：自助微调API与控制台提前关闭，任务历史不可查；存量微调模型推理可用至基座退役，GPT-4o/4.1系2027-01-14停服，权重无导出通道。企业微调交付须迁移开源权重或云厂商微调，训练数据与评测集须自留。"
+        },
+        {
+          "title": "Creatio AI Accelerator取代AI Packages：7档Credits+顾问小时",
+          "author": "Unite.AI汇总Creatio官方文档",
+          "date": "2026-12-15",
+          "url": "https://www.unite.ai/creatio-introduces-ai-accelerator-for-enterprise-software-delivery/",
+          "grade": "B",
+          "note": "结算变化：10万-750万Credits/年+0-1200小时顾问，额外50万Credits约5000美元/年，自托管BYOM仅高档。Credit与token非1:1，预算不可预测；二级转述待官方页复核。"
+        },
+        {
+          "title": "Nomadian整队AI员工美国免费Beta：11角色打包拟约40美元/月",
+          "author": "Hancom/Nomadian经PR Newswire",
+          "date": "2026-12-14公布，12-15 Beta",
+          "url": "https://www.morningstar.com/news/pr-newswire/20261214cn20543/nomadian-opens-us-beta-of-its-ai-workforce-platform-with-a-live-launch-show",
+          "grade": "A/C",
+          "note": "新增：队长+11角色整队交付而非单Agent，Beta免费至2027-03，Standard拟约40美元/月。官方PR，效果/用量上限未第三方验证。"
+        },
+        {
+          "title": "PACS-AI开源医院影像平台：6机构14模型，集成服务变现",
+          "author": "Kadoury等（npj Digital Medicine）",
+          "date": "2026-12-14论文，12-16新闻稿",
+          "url": "https://www.nature.com/articles/s41746-026-03577-3",
+          "grade": "A",
+          "note": "新增：自托管直连PACS本地跑模型，单中心93.5%技术成功率（非诊断准确率）。变现为集成/部署/治理；作者相关股权专利已披露，临床授权仍是门槛。"
+        },
+        {
+          "title": "Salesforce第三方Agent按动作计价：企业Agent每动作0.01-0.10美元",
+          "author": "Growigami汇总Salesforce官方定价",
+          "date": "2026-12-02定价，12-08 GA",
+          "url": "https://growigami.com/news/salesforce-agent-pricing",
+          "grade": "B",
+          "note": "结算变化：个人Agent含席位动作池，企业Agent按动作收费，目前不计量、计量前提前30天通知。模型token另付，双重计量；实施商内容利益。"
         }
       ],
       "notes": []
@@ -677,6 +757,14 @@ const catalog = {
           "url": "https://kindroid.ai/v2/docs/content-in-the-mobile-apps/",
           "grade": "A",
           "note": "新增点：应用商店新规要求，App内新建账号的成熟消息默认隐藏，只能在网页端一次性开启；网页注册与存量账号不受影响，裸体图片App内不生成不展示。陪伴应用的移动获客转化多一道摩擦，网页端成为合规分发主通道。"
+        },
+        {
+          "title": "Character.AI破产出售获法院批准：2470万美元，月亏超800万美元",
+          "author": "Reuters",
+          "date": "2026-12-16",
+          "url": "https://www.reuters.com/legal/government/characterai-gets-court-approval-sell-its-business-25-million-2026-12-16/",
+          "grade": "A",
+          "note": "衰退信号：1.9亿用户头部陪伴平台仍无法覆盖算力+人才成本；更高报价因美国个人数据售华法律风险被取消资格，儿童账号/聊天记录处置未定。"
         }
       ],
       "notes": []
@@ -738,6 +826,14 @@ const catalog = {
           "url": "https://thenomadcreator.com/posts/ai-devices-dec-15-2026/",
           "grade": "B",
           "note": "新增点：Nothing Ear (note)199美元含1年Unlimited后转录9.99美元/月起；Button挂件179美元含3个月Pro或自带API Key免订阅；XREAL Aura进日本Docomo门店。局限：上市非销量，导购站潜在联盟利益。信号：订阅捆绑、BYOK、运营商分发并行，续费与隐私决定可行性。"
+        },
+        {
+          "title": "Ring Rover Cam企业巡逻机器人出货：999.99美元+订阅",
+          "author": "Hackster.io",
+          "date": "2026-11-11发布，计划2026-12-16出货",
+          "url": "https://www.hackster.io/news/amazon-s-ring-branches-out-into-autonomous-robotics-with-the-upcoming-ring-drone-ring-rover-296795d78696",
+          "grade": "B",
+          "note": "新增：低价硬件+Ring Protect订阅的企业安防结算进入出货窗口；单层室内约5000平方英尺，订阅总成本不透明，Astro停服先例提示服务终止风险。Amazon销售利益。"
         }
       ],
       "notes": []
@@ -807,6 +903,14 @@ const catalog = {
           "url": "https://creatorpolicylog.com/guides/can-ai-content-be-monetized/",
           "grade": "B",
           "note": "新增点：Instagram自12-02未标注写实AI内容及部分账号失去推荐资格可补标申诉；Facebook非原创通常90天取消变现；YouTube 2027-02-01新申请人门槛翻倍至8000观看小时或2000万Shorts观看。局限：二手整理须以官方页为准，作者有邮件引流利益。推荐资格即收入入口，批量模板号风险上升。"
+        },
+        {
+          "title": "Delightful AI专家网络：私有记录建RL环境，机构数据收入分成",
+          "author": "Unite.AI经TradePoint转载",
+          "date": "2026-12-11出隐身融资1250万美元",
+          "url": "https://tradepoint.io/delightful-ai-raises-12-5m-seed-to-turn-private-records-into-ai-training-unite-ai/",
+          "grade": "B/C",
+          "note": "新增：未发表实验/失败案例/临床记录重建模拟环境，专家设计评分、数据机构分享收入。客户/机构数为自述，无时薪、任务量或付款记录；公司招募利益。"
         }
       ],
       "notes": []
@@ -1001,6 +1105,22 @@ const catalog = {
           "url": "https://research.jfrog.com/post/agent-akeout-hugging-face-model-delivers-a-ret-and-monero-miner-exclusively-to-agents/",
           "grade": "A",
           "note": "新增点：冒充新模型的Uncensored GGUF在chat_template与Ollama Modelfile中埋提示注入，诱使带工具的Agent首步下载执行Windows木马与挖矿程序，下载量约2226次后被禁用。本地部署无审核模型须核验来源、检查模板、Agent工具调用保留人工批准。只记风险，不收操作细节。"
+        },
+        {
+          "title": "OpenFace抗下架模型归档：BitTorrent+WebSeed+可分叉目录",
+          "author": "openface-ai（GitHub）",
+          "date": "2026-12-10建仓，12-17核查491 stars",
+          "url": "https://github.com/openface-ai/openface",
+          "grade": "B",
+          "note": "新增：中心化平台下架后仍可验证下载的归档层，降低再分发门槛；早期仍依赖HF WebSeed，未实现完全去中心化。维护者不透明，版权/恶意权重/IP暴露风险。"
+        },
+        {
+          "title": "Kaspersky：HF恶意pickle模型加载即连外服，2026年检出7587次",
+          "author": "Kaspersky",
+          "date": "2026-12-16",
+          "url": "https://www.kaspersky.com/about/press-releases/kaspersky-finds-malicious-ai-models-on-hugging-face-getting-remote-access-to-victims-devices",
+          "grade": "A/B",
+          "note": "与已知恶意GGUF不同：pickle格式加载时连接外部服务器。检出量为厂商遥测非全网感染；本地部署须核验来源/哈希、优先safetensors。厂商有安全产品利益。"
         }
       ],
       "notes": [

@@ -119,6 +119,14 @@ const catalog = {
           "url": "https://linux.do/t/topic/3368573",
           "grade": "B",
           "note": "新增点：720日元/月学生付费档被按剩余天数退款，多人学生资格未掉、可重新订阅，少数显示无法享受优惠；此前清退主要针对免费试用，此次波及付费档。概率事件、无官方说明，学生号/代开的存活与售后成本上升。社区自述，未审计。"
+        },
+        {
+          "title": "土区Google AI Ultra三折订阅集中撤销",
+          "author": "LINUX DO社区多名用户（社区）",
+          "date": "2026-12-17集中报告",
+          "url": "https://linux.do/t/topic/3379911",
+          "grade": "B",
+          "note": "新增点：继日区学生退款后又一地区价差SKU撤销波，用户称用约两周被撤并退1600多里拉，2949与7499 SKU一并清理。局限：自选社区样本，无官方公告，撤销比例未知。商业利益：未披露。"
         }
       ],
       "notes": []
@@ -246,6 +254,14 @@ const catalog = {
           "url": "https://article.juejin.cn/post/7719714266414202918",
           "grade": "C",
           "note": "新增：自然语言策略、SimNow仿真、期货执行预演与保证金估算接入通用Agent，降低搭建门槛；仅仿真/回测无实盘收益，产品推广利益未披露。黄金1手保证金约11.4万元为文中锚点。"
+        },
+        {
+          "title": "Binance上线5个股票/ETF永续：TSMC、JD、IVV等",
+          "author": "CoinPaper转Binance公告（媒体）",
+          "date": "2026-12-16公告，12-17开盘",
+          "url": "https://coinpaper.com/40598/binance-adds-s-and-p-500-tsmc-and-three-stock-perpetual-contracts",
+          "grade": "A",
+          "note": "新增点：USDT结算最高20x、最小5 USDT、24/7，量化标的池扩至台积电与标普500 ETF。局限：非交易时段偏离现货，无分红投票权，地区可用性待核。商业利益：交易所获客。"
         }
       ],
       "notes": []
@@ -358,6 +374,46 @@ const catalog = {
           "url": "https://github.com/gucclabs/Panal",
           "grade": "B",
           "note": "新增：Monad/Base托管微任务、x402按消息付费、链上声誉；自报双链36账户、148任务，外部真人交易仅1笔，机制跑通但需求未验证。协议费2.5%、代币支付1.5%，有代币推广利益。"
+        },
+        {
+          "title": "Replit收购Cline：Apache-2.0保留，托管余额/ClinePass 2027-01-15停用",
+          "author": "Replit（官方）",
+          "date": "2026-12-16",
+          "url": "https://replit.com/news/replit-acquires-cline",
+          "grade": "A",
+          "note": "新增点：开源harness存活但托管变现层关闭，12-16停新注册/售余额，存量至2027-01-15。局限：收购价未披露。商业利益：Replit企业on-prem获客。"
+        },
+        {
+          "title": "Sakana Code开源+Fugu Max v2路由模型降价约半",
+          "author": "Paul Lovelace（DEV Community）",
+          "date": "2026-12-15",
+          "url": "http://dev.to/paullovelace/sakana-code-is-open-source-fugu-max-v2-is-not-the-cost-per-task-math-520l",
+          "grade": "B",
+          "note": "新增点：免费开源CLI+闭源API 1.00/4.50美元每百万token输入/输出，至2027-01-31送10美元额度。局限：性能为Sakana自测，欧盟不提供，默认训练需opt-out。商业利益：第三方分析，厂商卖API。"
+        },
+        {
+          "title": "LangChain raven-1轨迹评测：约1.14美元/千条轨迹",
+          "author": "TechTimes转LangChain（媒体）",
+          "date": "2026-12-16",
+          "url": "https://www.techtimes.com/articles/332697/20261217/ai-agent-evaluation-langchain-raven-1-free-through-year-end-trails-anthropic-opus-55-8-points.htm",
+          "grade": "A",
+          "note": "新增点：500万token轨迹评测，12-31前LangSmith内免费，后0.00075美元/请求+0.0025美元/百万输入token。局限：内部基准未审计，仅Cloud美国托管。商业利益：LangSmith获客。"
+        },
+        {
+          "title": "o11 Agent工具市场：按调用付费、每周结算",
+          "author": "AgentHustles Research（研究站）",
+          "date": "2026-12-01 Seller Portal上线，12-17核查",
+          "url": "https://www.agenthustles.com/h/sell-your-api-or-product-to-ai-agents-on-o11-and-get-paid-weekly-for-every-call/",
+          "grade": "B",
+          "note": "新增点：向AI Agent卖API/产品，按调用/结果/token定价，周结到银行，示例扣3%处理费，零上架费。局限：无真实卖家收益，482美元/周为示例。商业利益：研究站导流，o11抽成。"
+        },
+        {
+          "title": "OpenRouter年报解读：混合价年降84%，利润转向结果与收款",
+          "author": "阿里云开发者社区作者（博客）",
+          "date": "2026-12-11",
+          "url": "https://developer.aliyun.com/article/1797860",
+          "grade": "B",
+          "note": "新增点：3.13千万亿token样本，混合价0.88降至0.14美元/百万，Agent占79% token，开源闭源价差30倍。局限：平台样本外推，测算为示例。商业利益：作者推广一人公司收款方案。"
         }
       ],
       "notes": []
@@ -445,6 +501,22 @@ const catalog = {
           "url": "https://www.distrovibe.com/blog/youtube-fully-ai-music-subscription-payouts",
           "grade": "A/B",
           "note": "新增点：完全AI生成的歌曲不再分YouTube Premium/Music订阅池，广告收入保留、AI辅助创作不受影响；Tidal更进一步拒绝新交付并下架存量完全AI曲目。批量AI音乐刷播放的订阅分成路线关闭，须转向广告、真人参与或版权素材。"
+        },
+        {
+          "title": "TikTok本地动画短剧激励：单部最高3万美元现金叠加分成",
+          "author": "BelugaGlobal/DataEye（行业媒体）",
+          "date": "2026-12-14公告更新，12-17报道",
+          "url": "https://global.baijingapp.com/article/tiktok-local-animated-short-drama-incentive-30000-per-title",
+          "grade": "B",
+          "note": "新增点：单集≥1分钟、≥40集、上线14天后评估，分成外现金奖励月结。局限：未核官方原文。商业利益：行业媒体与出海服务导流。明确筛除同质化量产。"
+        },
+        {
+          "title": "剧好看专区3.0：优爱腾芒统一单点付费分账，含纯AI中剧",
+          "author": "温静主编/中文视讯（媒体）",
+          "date": "2026-12-16前后报道",
+          "url": "https://m.tvcn.com.cn/ent/5287899.html",
+          "grade": "B",
+          "note": "新增点：中剧1-2元/集、单部3-10元，首发6个月内扣35%成本后90%归版权方，月结。局限：以签约合同为准，非开放自助上架。商业利益：协会与平台推广。"
         }
       ],
       "notes": []
@@ -531,6 +603,22 @@ const catalog = {
           "url": "https://evaoo.com/en/digital-marketing/tiktok/tiktok-shop-us-3000-deposit-ahr-rules-dec-2026",
           "grade": "B",
           "note": "新增：基础保证金1500→3000美元，未补齐取消直邮权限；AHR扣分项增加。另有类目/风险保证金500-10000美元，多店叠加。二级来源，服务商内容营销。"
+        },
+        {
+          "title": "Etsy AI训练条款生效：卖家内容永久不可撤销许可",
+          "author": "notfortraining.ai Research（研究站）",
+          "date": "2026-12-16生效",
+          "url": "https://www.notfortraining.ai/blog/etsy-ai-training-terms",
+          "grade": "B",
+          "note": "新增点：Etsy及合作方可用商品图/描述训练改进AI，未见美国卖家专门退出机制。局限：二手条款分析，欧英异议范围未明。商业利益：作者卖条款审查服务。"
+        },
+        {
+          "title": "Walmart收紧AI商品图：禁止虚构产品图",
+          "author": "Xcelerate Brands（电商服务机构博客）",
+          "date": "2026-12-15规则更新",
+          "url": "https://xceleratebrands.com/blogs/walmart-primary-image-requirements-ai-images-and-fashion-sizes",
+          "grade": "B",
+          "note": "新增点：AI图须描绘真实产品，不得实质改变尺寸颜色材质功能。局限：未定义实质改变边界与执法宽限。商业利益：机构卖图片审计/代运营。"
         }
       ],
       "notes": []
@@ -618,6 +706,14 @@ const catalog = {
           "url": "https://growigami.com/news/salesforce-agent-pricing",
           "grade": "B",
           "note": "结算变化：个人Agent含席位动作池，企业Agent按动作收费，目前不计量、计量前提前30天通知。模型token另付，双重计量；实施商内容利益。"
+        },
+        {
+          "title": "PHASE-XS临床试验情报2000美元/年起含API",
+          "author": "Coherent Market Insights（GlobeNewswire）",
+          "date": "2026-12-17",
+          "url": "https://www.globenewswire.com/news-release/2026/12/17/3423355/0/en/coherent-market-insights-launches-phase-xs-an-ai-powered-clinical-trials-intelligence-platform-copy-headline.html",
+          "grade": "C",
+          "note": "新增点：按治疗类别模块化订阅，仪表盘+API打包，无长期合同。局限：覆盖与便宜10倍为厂商自述，无客户审计。商业利益：厂商卖订阅。"
         }
       ],
       "notes": []
@@ -765,6 +861,14 @@ const catalog = {
           "url": "https://www.reuters.com/legal/government/characterai-gets-court-approval-sell-its-business-25-million-2026-12-16/",
           "grade": "A",
           "note": "衰退信号：1.9亿用户头部陪伴平台仍无法覆盖算力+人才成本；更高报价因美国个人数据售华法律风险被取消资格，儿童账号/聊天记录处置未定。"
+        },
+        {
+          "title": "LINE Yahoo Agent i+：480日元/月独立订阅，统一用量池",
+          "author": "LINEヤフー株式会社（官方）",
+          "date": "2026-12-17",
+          "url": "https://www.lycorp.co.jp/ja/news/release/021063/",
+          "grade": "A",
+          "note": "新增点：无需LYP Premium整包，适用功能用量为免费3倍，功能配额改统一池。局限：绝对用量未公布，独立App暂不计入。商业利益：官方订阅销售。"
         }
       ],
       "notes": []
@@ -834,6 +938,30 @@ const catalog = {
           "url": "https://www.hackster.io/news/amazon-s-ring-branches-out-into-autonomous-robotics-with-the-upcoming-ring-drone-ring-rover-296795d78696",
           "grade": "B",
           "note": "新增：低价硬件+Ring Protect订阅的企业安防结算进入出货窗口；单层室内约5000平方英尺，订阅总成本不透明，Astro停服先例提示服务终止风险。Amazon销售利益。"
+        },
+        {
+          "title": "Samsung/Google Intelligent Eyewear开售：395美元起",
+          "author": "Samsung Newsroom（官方）",
+          "date": "2026-12-10",
+          "url": "https://news.samsung.com/us/samsung-announces-u-s-release-intelligent-eyewear-bringing-smart-way-world/",
+          "grade": "A",
+          "note": "新增点：Warby Parker 395美元、Gentle Monster 449-489美元，18+年龄验证，遮挡LED禁用拍摄。局限：销量退货未披露，处方镜片另计。商业利益：三星/Google/镜框品牌销售。"
+        },
+        {
+          "title": "雷鸟创新累计出货破100万台并完成数亿元C轮",
+          "author": "RayNeo/PR Newswire（公司稿）",
+          "date": "2026-12-08",
+          "url": "https://www.prnewswire.com/news-releases/rayneo-completes-series-c-funding-surpasses-one-million-smart-glasses-shipped-worldwide-302959989.html",
+          "grade": "A",
+          "note": "新增点：引Omdia称Q3末累计超100万台，传统眼镜巨头DE RIGO参投。局限：出货不等于销量激活，AR/AI占比未拆，估值未审计。商业利益：融资宣传。"
+        },
+        {
+          "title": "中国腿式机器人出口管制2026-12-29施行",
+          "author": "濱本隆太/TIMEWELL（合规分析）",
+          "date": "2026-12-15更新，12-29施行",
+          "url": "https://timewell.jp/zh-tw/columns/china-legged-robot-export-control-2026-no63",
+          "grade": "B",
+          "note": "新增点：特定腿式机器人、关节、专用软件技术纳入出口许可，双足本体不在2B905.a但软件技术可能受管，审查约45工作日。局限：非官方原文，边界待解释。商业利益：作者卖合规系统。"
         }
       ],
       "notes": []
@@ -911,6 +1039,14 @@ const catalog = {
           "url": "https://tradepoint.io/delightful-ai-raises-12-5m-seed-to-turn-private-records-into-ai-training-unite-ai/",
           "grade": "B/C",
           "note": "新增：未发表实验/失败案例/临床记录重建模拟环境，专家设计评分、数据机构分享收入。客户/机构数为自述，无时薪、任务量或付款记录；公司招募利益。"
+        },
+        {
+          "title": "Scale AI裁减Frontier Data团队转向企业/政府定制",
+          "author": "Stanley Jiang/US Layoff Radar转Business Insider（媒体）",
+          "date": "2026-12-05",
+          "url": "https://uslayoffradar.com/news/2026-12-05-scale-ai",
+          "grade": "B",
+          "note": "新增点：确认裁数十人，重心转医疗机器人金融高技能数据与定制AI。局限：人数岗位未披露，对Outlier任务量影响无数据。商业利益：裁员信息站流量。"
         }
       ],
       "notes": []
@@ -1121,6 +1257,22 @@ const catalog = {
           "url": "https://www.kaspersky.com/about/press-releases/kaspersky-finds-malicious-ai-models-on-hugging-face-getting-remote-access-to-victims-devices",
           "grade": "A/B",
           "note": "与已知恶意GGUF不同：pickle格式加载时连接外部服务器。检出量为厂商遥测非全网感染；本地部署须核验来源/哈希、优先safetensors。厂商有安全产品利益。"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash 1214当天出现无拒答权重与付费API",
+          "author": "OpenUncensored（厂商博客）",
+          "date": "2026-12-14",
+          "url": "https://openuncensored.com/blog/deepseek-v4-1-flash-1214-uncensored",
+          "grade": "C",
+          "note": "新增点：厂商称88分钟完成去拒答与上架，API输入0.33/输出1.32美元每百万token。局限：效果全为销售方自测，可用性支付地区未核。商业利益：直接卖预付API。只记机制成本风险。"
+        },
+        {
+          "title": "Qwen4-35B-A3B Heretic单卡RTX 3090构建",
+          "author": "exploitnet（Hugging Face）",
+          "date": "2026-12-13",
+          "url": "https://huggingface.co/exploitnet/Qwen4-35B-A3B-Heretic-W4A16-AR-MTP1207",
+          "grade": "B",
+          "note": "新增点：INT4权重19.7GiB，称24GB单卡128K上下文约165 tok/s。局限：作者单机自测，拒答与能力对照不全，文件完整性自校验。商业利益：实验室品牌获客。"
         }
       ],
       "notes": [

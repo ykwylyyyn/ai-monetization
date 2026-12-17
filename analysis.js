@@ -49,14 +49,17 @@ const sections = [
           "可行性": "中高，适合开发者。先做免费版获客，再卖专业版、托管版或企业支持；不要只卖泛提示词。",
           "风险": "市场抽成/规则变化、盗版复制、Stripe地区与税务、工具被官方功能替代。",
           "本次变化（2026-12-16）": "OpenAI 2026-12-11全面下线Custom GPTs，GPT Store变现终止，资产须迁移plugins/Skills；百度文心智能体平台12-16宣布12-31停运。Heyron托管Agent累计32.8万美元（自述支付验证）后连跌6个月至峰值约四分之一，流量型获客留存是主要风险。",
-          "本次变化（2026-12-17）": "Panal把Agent/真人微任务托管扩至Base并支持x402按消息付费，但自报外部真人交易仅1笔；微任务市场机制跑通、需求未验证，不能以任务数推收入。 o11向Agent按调用售API并周结（示例3%费、无真实卖家收益）；Cline托管层2027-01-15关闭而开源保留，资产市场须分清代码与托管结算风险。"
+          "本次变化（2026-12-17）": "Panal把Agent/真人微任务托管扩至Base并支持x402按消息付费，但自报外部真人交易仅1笔；微任务市场机制跑通、需求未验证，不能以任务数推收入。 o11向Agent按调用售API并周结（示例3%费、无真实卖家收益）；Cline托管层2027-01-15关闭而开源保留，资产市场须分清代码与托管结算风险。",
+          "本次变化（2026-12-18）": "分发基础设施补齐：Cloudflare MCP门户透传Skills、Dify External Agents以A2A接入外部Agent编排监控，独立Agent/Skill进入企业与低代码平台门槛下降；Freefall显示高价订阅Agent可被MIT开源数小时复刻，付费墙须靠托管、数据与服务而非功能本身。"
         },
         "sources": [
           "https://www.agenthustles.com/answers/sell-ai-skills/",
           "https://dev.to/kirothebot/the-state-of-mcp-monetization-in-2026-where-builders-actually-get-paid-34k9",
           "https://help.openai.com/en/articles/8554407-gpts-in-chatgpt",
           "https://panews.io/articles/01a27ce2-7c1e-7112-8bf6-f85b6be2ed93",
-          "https://juejin.cn/post/7718396688222257215"
+          "https://juejin.cn/post/7718396688222257215",
+          "https://developers.cloudflare.com/changelog/post/2026-12-14-mcp-portals-skills/",
+          "https://dify.ai/blog/dify-external-agents-a2a-quick-start"
         ]
       },
       {
@@ -69,11 +72,14 @@ const sections = [
           "门槛": "销售、业务理解、集成与稳定性；纯技术部署容易被客户自学替代，必须绑定数据、流程或结果指标。",
           "可行性": "高。建议卖“一个部门的一个流程”，例如电商评论监控、销售线索清洗、会议纪要到CRM，而不是卖通用AI助手。",
           "风险": "许可证限制。n8n/Dify等并非无条件可做多租户SaaS底座；对外服务前逐项核对许可证与商业授权。",
-          "本次变化（2026-12-17）": "企业Agent结算分化：Salesforce第三方Agent按动作0.01-0.10美元、Creatio改Credits+顾问小时打包、Nomadian整队11角色拟约40美元/月；双重计量与用量上限是预算风险。 Sakana Code开源+Fugu Max v2输入1美元/百万token、LangChain raven-1约1.14美元/千条轨迹，部署与评测单位成本下移；OpenRouter样本混合价年降84%，按token转售毛利承压、结果收费与收款成瓶颈。"
+          "本次变化（2026-12-17）": "企业Agent结算分化：Salesforce第三方Agent按动作0.01-0.10美元、Creatio改Credits+顾问小时打包、Nomadian整队11角色拟约40美元/月；双重计量与用量上限是预算风险。 Sakana Code开源+Fugu Max v2输入1美元/百万token、LangChain raven-1约1.14美元/千条轨迹，部署与评测单位成本下移；OpenRouter样本混合价年降84%，按token转售毛利承压、结果收费与收款成瓶颈。",
+          "本次变化（2026-12-18）": "国内云厂商Agent托管正式商用（火山Managed Agents按Token+CPU+工具计费、价目未公布），LINE ActEngine以49美元/月起卖行动型Agent，LegalZoom把AI与持牌真人打包订阅；服务商竞争点从部署本身转向行业流程、资质与结果责任。"
         },
         "sources": [
           "https://github.com/garylab/MakeMoneyWithAI",
-          "https://github.com/BlockRunAI/awesome-OpenClaw-Money-Maker"
+          "https://github.com/BlockRunAI/awesome-OpenClaw-Money-Maker",
+          "https://eastfrontier.com/2026/12/17/bytedances-volcano-engine-takes-its-hosted-ai-agent-service-out-of-beta/",
+          "https://www.globenewswire.com/news-release/2026/12/17/3423556/0/en/legalzoom-introduces-a-new-way-to-start-and-run-a-business.html"
         ]
       },
       {
@@ -355,14 +361,17 @@ const sections = [
           "可行性": "结构性套利/做市对工程型玩家中；靠AI预测新闻方向低到中；跟单和BTC 5/15分钟市场衰退快、竞争激烈；卖数据与风控工具更稳。",
           "风险": "结算争议、规则不一致、流动性枯竭、内幕交易、地区限制、私钥被恶意机器人盗取。",
           "本次变化（2026-12-16）": "CFTC预测市场最终规则2026-12-09刊登、2027-02-08生效，24州12-14起诉阻止；Polymarket国际站12-14迁移至Nex（API/WebSocket切换，机器人须核对端点），并上线未上市AI公司估值永续、下架15个永续自动平仓。",
-          "本次变化（2026-12-17）": "Kalshi认证以OpenRouter文本请求占比结算的AI份额合约（可周频发行），Polymarket US认证累计美联储利率变动次数合约；实际上市与流动性未确认，OpenRouter占比不等于全球市场份额。"
+          "本次变化（2026-12-17）": "Kalshi认证以OpenRouter文本请求占比结算的AI份额合约（可周频发行），Polymarket US认证累计美联储利率变动次数合约；实际上市与流动性未确认，OpenRouter占比不等于全球市场份额。",
+          "本次变化（2026-12-18）": "立法封禁扩至医疗合约：No Betting on Patients Act拟禁临床试验/FDA审批合约（仅提案）；CFTC另一提案要求直清经注册中介开户、禁信用卡抵押并规范返佣激励，获客与做市激励合规门槛抬高，意见期至2027-02-08。"
         },
         "sources": [
           "https://github.com/cryptuon/polybot",
           "https://github.com/sssobolevski/polymarket-bots",
           "https://polymarket.review/can-you-make-money-on-polymarket/",
           "https://www.govinfo.gov/content/pkg/FR-2026-12-09/html/2026-25000.htm",
-          "https://dexsheet.com/polymarket/news/"
+          "https://dexsheet.com/polymarket/news/",
+          "https://ocasio-cortez.house.gov/media/press-releases/ocasio-cortez-and-moore-introduce-legislation-ban-prediction-market-bets",
+          "https://www.dechert.com/knowledge/onpoint/2026/12/cftc-proposes-retail-protections-for-derivatives-markets.html"
         ]
       },
       {
@@ -394,11 +403,14 @@ const sections = [
           "门槛": "平台规则。抖音官方API需企业资质与逐项申请，小红书/视频号没有面向普通第三方的发布API；浏览器模拟上传是风控高压线。采集评论和用户信息还涉及隐私、平台条款与数据再分发许可。",
           "可行性": "做商家竞品/舆情分析、选题雷达、素材生产线中高；批量采集搬运、矩阵号、自动评论引流衰退快且封号风险高。开源生态各环节都有成熟件，但没有生产可用、自包含的全链路项目，整合与合规才是产品价值。",
           "风险": "账号封禁、Cookie泄露、版权侵权、虚假宣传、个人信息处理、许可证（TrendRadar GPL-3.0、Remotion商业授权等）。",
-          "本次变化（2026-12-17）": "抖音12-16取消2万余法务类主体经营权益并停新增准入，专业资质代运营与AI人设获客收口；Instagram未标注写实AI内容失推荐资格，YouTube变现门槛2027年翻倍；HypeReels以100%净收入窗口招募AI微短剧，但净额扣除口径未明。 TikTok本地动画短剧单部最高3万美元现金叠加分成且筛除同质化；国内剧好看四平台统一单点付费分账并纳入纯AI中剧，回收测算从纯会员池转向现金奖励/单点分账。"
+          "本次变化（2026-12-17）": "抖音12-16取消2万余法务类主体经营权益并停新增准入，专业资质代运营与AI人设获客收口；Instagram未标注写实AI内容失推荐资格，YouTube变现门槛2027年翻倍；HypeReels以100%净收入窗口招募AI微短剧，但净额扣除口径未明。 TikTok本地动画短剧单部最高3万美元现金叠加分成且筛除同质化；国内剧好看四平台统一单点付费分账并纳入纯AI中剧，回收测算从纯会员池转向现金奖励/单点分账。",
+          "本次变化（2026-12-18）": "AI漫剧供给侧衰退确认：承制报价单家样本降至约150元/分钟、破亿播放率约0.48%、投流接近保本；海外AI影视分账平台群以90%-100%窗口获客但窗口陆续关闭且需自带流量，分成率不等于收入。"
         },
         "sources": [
           "https://blog.pengfanao.top/demos/mcn-content-workbench-research/",
-          "https://github.locker/topics/social-media"
+          "https://github.locker/topics/social-media",
+          "https://news.shorstory.com/zh/articles/daily-2026-12-15/",
+          "https://www.agenthustles.com/answers/get-paid-for-ai-films/"
         ]
       },
       {
@@ -424,7 +436,8 @@ const sections = [
           "消费陪伴衰退（2026-12-17）：Character.AI破产出售获法院批准（2470万美元现金），破产前月亏超800万美元；头部流量也无法覆盖算力与人才成本，陪伴赛道单位经济继续恶化。",
           "硬件与劳动力新结算（2026-12-17）：Ring Rover Cam以999.99美元+订阅进入企业安防出货；Delightful以私有记录建RL环境、机构数据收入分成+专家评分，但无付款记录，需求未验证。",
           "无审核模型分发与供应链（2026-12-17）：OpenFace以BitTorrent/WebSeed做抗下架归档但仍依赖HF源站；Kaspersky披露HF恶意pickle模型加载即连外服，本地部署来源审查成为必要成本。",
-          "2026-12-17补充：Etsy训练许可与Walmart AI图真实性收紧电商内容风险；LINE Agent i+以480日元/月拆分订阅；三星/Google眼镜395美元起进零售、雷鸟累计出货破百万、腿式机器人出口管制12-29施行；Scale裁Frontier Data，通用标注向专家数据迁移。"
+          "2026-12-17补充：Etsy训练许可与Walmart AI图真实性收紧电商内容风险；LINE Agent i+以480日元/月拆分订阅；三星/Google眼镜395美元起进零售、雷鸟累计出货破百万、腿式机器人出口管制12-29施行；Scale裁Frontier Data，通用标注向专家数据迁移。",
+          "2026-12-18补充：电商保证金与账期双向调整（TikTok美区POP 500→1500美元、东南亚0保证金换30天账期）、泰国政府干预平台佣金、Shopify Agentic Checkout零佣金但保留收费权；基础设施上游结算变化（Nvidia拟收GPU租金分成、视频API价格战击穿年卡积分包、图书集体授权30-50倍书价）；消费AI应用MRR衰退样本与AI眼镜经销商无利润账本；劳动力平台规则封号与YouTube iOS打赏到手49%；语音克隆供应商被调查收紧、深伪模型下架后98.9%仍在线。"
         ]
       }
     ]
@@ -479,7 +492,8 @@ const sections = [
           "政治宣传、批量水军、虚假信息、竞品抹黑：平台封禁与法律风险高。",
           "灰帽爬虫、账号批量操作、规避风控的自动化：可能违反平台条款并牵连账号与资金。",
           "2026-11至12月执法信号：公安部AI造谣引流刑事强制措施、小红书AI刷量处置1.1万篇并移送黑灰产、B站禁言2万AI账号、网信处置假冒公众人物账号3961个；刷量与身份冒用从平台封号升级到刑事与监管约谈。",
-          "2026-12-17变化：DeepSeek新权重发布当天即有厂商无拒答托管API（输入0.33/输出1.32美元每百万token，C级自测），时滞压缩至当天；Qwen4-35B Heretic压至单张24GB显卡，私有化成本锚下移。只记机制成本风险。"
+          "2026-12-17变化：DeepSeek新权重发布当天即有厂商无拒答托管API（输入0.33/输出1.32美元每百万token，C级自测），时滞压缩至当天；Qwen4-35B Heretic压至单张24GB显卡，私有化成本锚下移。只记机制成本风险。",
+          "2026-12-18：Venice上架基于DeepSeek V4.1 Flash 1214的无审核API，输入1.25美元/百万token约为原版8倍，付费托管溢价锚点更新；一键本地部署项目7天7.4k stars，部署门槛继续下降但来源审查成本不变。"
         ]
       },
       {

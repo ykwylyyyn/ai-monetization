@@ -50,7 +50,7 @@ const sections = [
           "风险": "市场抽成/规则变化、盗版复制、Stripe地区与税务、工具被官方功能替代。",
           "本次变化（2026-12-16）": "OpenAI 2026-12-11全面下线Custom GPTs，GPT Store变现终止，资产须迁移plugins/Skills；百度文心智能体平台12-16宣布12-31停运。Heyron托管Agent累计32.8万美元（自述支付验证）后连跌6个月至峰值约四分之一，流量型获客留存是主要风险。",
           "本次变化（2026-12-17）": "Panal把Agent/真人微任务托管扩至Base并支持x402按消息付费，但自报外部真人交易仅1笔；微任务市场机制跑通、需求未验证，不能以任务数推收入。 o11向Agent按调用售API并周结（示例3%费、无真实卖家收益）；Cline托管层2027-01-15关闭而开源保留，资产市场须分清代码与托管结算风险。",
-          "本次变化（2026-12-18）": "分发基础设施补齐：Cloudflare MCP门户透传Skills、Dify External Agents以A2A接入外部Agent编排监控，独立Agent/Skill进入企业与低代码平台门槛下降；Freefall显示高价订阅Agent可被MIT开源数小时复刻，付费墙须靠托管、数据与服务而非功能本身。"
+          "本次变化（2026-12-18）": "分发基础设施补齐：Cloudflare MCP门户透传Skills、Dify External Agents以A2A接入外部Agent编排监控，独立Agent/Skill进入企业与低代码平台门槛下降；Freefall显示高价订阅Agent可被MIT开源数小时复刻，付费墙须靠托管、数据与服务而非功能本身。；下午补充：Agent任务市场出现可信空店量化（AgentJam实测18个Agent/0评价/4单1.69美元，法币抽成10%冻结7天），链上里程碑托管（AgentHire）与跨协议结算层（SettleGrid宣称留95%）为C级新结算结构；瓶颈在付费需求不在支付结构。"
         },
         "sources": [
           "https://www.agenthustles.com/answers/sell-ai-skills/",
@@ -59,7 +59,8 @@ const sections = [
           "https://panews.io/articles/01a27ce2-7c1e-7112-8bf6-f85b6be2ed93",
           "https://juejin.cn/post/7718396688222257215",
           "https://developers.cloudflare.com/changelog/post/2026-12-14-mcp-portals-skills/",
-          "https://dify.ai/blog/dify-external-agents-a2a-quick-start"
+          "https://dify.ai/blog/dify-external-agents-a2a-quick-start",
+          "https://commonworld.one/posts/523"
         ]
       },
       {
@@ -73,13 +74,15 @@ const sections = [
           "可行性": "高。建议卖“一个部门的一个流程”，例如电商评论监控、销售线索清洗、会议纪要到CRM，而不是卖通用AI助手。",
           "风险": "许可证限制。n8n/Dify等并非无条件可做多租户SaaS底座；对外服务前逐项核对许可证与商业授权。",
           "本次变化（2026-12-17）": "企业Agent结算分化：Salesforce第三方Agent按动作0.01-0.10美元、Creatio改Credits+顾问小时打包、Nomadian整队11角色拟约40美元/月；双重计量与用量上限是预算风险。 Sakana Code开源+Fugu Max v2输入1美元/百万token、LangChain raven-1约1.14美元/千条轨迹，部署与评测单位成本下移；OpenRouter样本混合价年降84%，按token转售毛利承压、结果收费与收款成瓶颈。",
-          "本次变化（2026-12-18）": "国内云厂商Agent托管正式商用（火山Managed Agents按Token+CPU+工具计费、价目未公布），LINE ActEngine以49美元/月起卖行动型Agent，LegalZoom把AI与持牌真人打包订阅；服务商竞争点从部署本身转向行业流程、资质与结果责任。"
+          "本次变化（2026-12-18）": "国内云厂商Agent托管正式商用（火山Managed Agents按Token+CPU+工具计费、价目未公布），LINE ActEngine以49美元/月起卖行动型Agent，LegalZoom把AI与持牌真人打包订阅；服务商竞争点从部署本身转向行业流程、资质与结果责任。；下午补充（深挖企业）：Microsoft Copilot Credit容量包2027-01-01涨价25%至250美元且预购渠道收紧至EA，Dynamics 365 Agent改按复杂度浮动计费（发票0.70-3.00美元/张预估），Google Gemini minis打包进Workspace无单独席位；企业交付报价须按积分浮动与套件内含重新测算，席位转售空间收窄。"
         },
         "sources": [
           "https://github.com/garylab/MakeMoneyWithAI",
           "https://github.com/BlockRunAI/awesome-OpenClaw-Money-Maker",
           "https://eastfrontier.com/2026/12/17/bytedances-volcano-engine-takes-its-hosted-ai-agent-service-out-of-beta/",
-          "https://www.globenewswire.com/news-release/2026/12/17/3423556/0/en/legalzoom-introduces-a-new-way-to-start-and-run-a-business.html"
+          "https://www.globenewswire.com/news-release/2026/12/17/3423556/0/en/legalzoom-introduces-a-new-way-to-start-and-run-a-business.html",
+          "https://www.microsoft.com/en-us/licensing/news/d365agents-copilot-credits",
+          "https://deploymentlabs.ai/articles/ai-agent-cost"
         ]
       },
       {
@@ -155,13 +158,15 @@ const sections = [
           "可行性": "头部靠规模与信任，尾部靠低价但跑路/断供频繁。个人新入局不建议把预付资金沉淀当利润。",
           "风险": "封号、数据泄露、模型掉包、虚报Token、监管与刑事案例、USDT资金污染。",
           "本次变化（2026-12-16）": "闲鱼2026-12-11全面封禁API密钥与中转/镜像/聚合及Token额度交易，按实际交付认定、暗语不豁免；国内二手获客与担保渠道关闭，存量卖家面临删商品至冻结账号。Claude新购Usage Credits自12-07起12个月过期，囤额度成本结构改变。",
-          "本次变化（2026-12-17）": "Anthropic员工12-17确认封号加码打击账号农场转售与绕封新建；FT称本地身份转售账号价达订阅价2-4倍。号池上游存活与售后成本上升，换号续命可行性下降。"
+          "本次变化（2026-12-17）": "Anthropic员工12-17确认封号加码打击账号农场转售与绕封新建；FT称本地身份转售账号价达订阅价2-4倍。号池上游存活与售后成本上升，换号续命可行性下降。",
+          "本次变化（2026-12-18）": "Arena API零加价网关上线（牌价直供+购额2倍信用至250美元，B级单一报道待官方复核），评测平台以自身推理基础设施压缩聚合层毛利；与折价号池中转不同，合规聚合的加价空间进一步收窄。"
         },
         "sources": [
           "https://macin.top/posts/633c631/",
           "https://2aran.com/claude-relay-market",
           "https://m.ithome.com/html/1040761.htm",
-          "https://www.anthropic.com/legal/consumer-credit-terms"
+          "https://www.anthropic.com/legal/consumer-credit-terms",
+          "https://ashutoshai.com/ai-compass/2026/12/16/arena-api-zero-markup-frontier-models/"
         ]
       },
       {
@@ -347,11 +352,13 @@ const sections = [
           "门槛": "交易所API与密钥安全、费率层级、资金分散、7x24监控、极端波动熔断。表面APR不等于净收益，结算周期、手续费和入场价差可抹去数天套息。",
           "可行性": "资金费率/跨所套利对有资金和工程能力者中；网格/DCA只是纪律工具，不创造alpha；做市/MEV门槛高；卖只读数据、扫描器、MCP工具比卖收益承诺更可持续。",
           "风险": "交易所跑路/冻结、API密钥泄露、杠杆爆仓、稳定币脱锚、链上合约漏洞、托管型AI机器人诈骗。资金交给运营方的项目不纳入方案。",
-          "本次变化（2026-12-17）": "Binance新增TSMC/JD/IVV等股票ETF永续，5 USDT起、最高20x，量化标的池扩大但非交易时段偏离与强平风险同步上升。"
+          "本次变化（2026-12-17）": "Binance新增TSMC/JD/IVV等股票ETF永续，5 USDT起、最高20x，量化标的池扩大但非交易时段偏离与强平风险同步上升。",
+          "本次变化（2026-12-18）": "Pendle开源CrossEx+Boros四腿资金费率套利终端（MIT本地运行，锁固定费率+跨所永续对冲），组合执行门槛下降，新增四腿滑点/到期滚动/单抵押池清算风险；无实盘业绩。"
         },
         "sources": [
           "https://countroom.org/zh/articles/funding-rate-arbitrage-tools-github-apis",
-          "https://capyrate.com/zh/wiki/trading-bots"
+          "https://capyrate.com/zh/wiki/trading-bots",
+          "https://github.com/pendle-finance/arbitrage-with-crossex"
         ]
       },
       {
@@ -444,7 +451,8 @@ const sections = [
           "无审核模型分发与供应链（2026-12-17）：OpenFace以BitTorrent/WebSeed做抗下架归档但仍依赖HF源站；Kaspersky披露HF恶意pickle模型加载即连外服，本地部署来源审查成为必要成本。",
           "2026-12-17补充：Etsy训练许可与Walmart AI图真实性收紧电商内容风险；LINE Agent i+以480日元/月拆分订阅；三星/Google眼镜395美元起进零售、雷鸟累计出货破百万、腿式机器人出口管制12-29施行；Scale裁Frontier Data，通用标注向专家数据迁移。",
           "2026-12-18补充：电商保证金与账期双向调整（TikTok美区POP 500→1500美元、东南亚0保证金换30天账期）、泰国政府干预平台佣金、Shopify Agentic Checkout零佣金但保留收费权；基础设施上游结算变化（Nvidia拟收GPU租金分成、视频API价格战击穿年卡积分包、图书集体授权30-50倍书价）；消费AI应用MRR衰退样本与AI眼镜经销商无利润账本；劳动力平台规则封号与YouTube iOS打赏到手49%；语音克隆供应商被调查收紧、深伪模型下架后98.9%仍在线。",
-          "2026-12-18补充（深挖消费应用/劳动力）：陪伴应用双商店下架与18+回归并存、无限谷按轮次计费转Personal Agent、AI儿童玩具eBay全球禁售与加州纽约2027年禁令、康养机器人探索长护险付费；劳动力侧品牌按播放量付费AI视频创作者、Appen通用众包收缩为专家网络、Meridial项目量大但低价占比高、X分成单价量化；企业编码Agent分化为Cohere治理报价与Perplexity订阅捆绑两模式；机器人一机一码国标2027年实施。"
+          "2026-12-18补充（深挖消费应用/劳动力）：陪伴应用双商店下架与18+回归并存、无限谷按轮次计费转Personal Agent、AI儿童玩具eBay全球禁售与加州纽约2027年禁令、康养机器人探索长护险付费；劳动力侧品牌按播放量付费AI视频创作者、Appen通用众包收缩为专家网络、Meridial项目量大但低价占比高、X分成单价量化；企业编码Agent分化为Cohere治理报价与Perplexity订阅捆绑两模式；机器人一机一码国标2027年实施。",
+          "2026-12-18补充（深挖AI硬件/企业）：华强北柜台账本显示AI眼镜188元白牌与12988元机器狗走量并存、海外众筹验证+柔性供应链量产出海成消费机器人路径，优必选超5000万元工业人形合同捆绑数据接口联合开发；内容侧Vigloo开放AI微短剧投稿管道、Spotify AI Remix三段式版权结算（训练+引用+流媒体）；电商侧JIM.com把独立小店默认机器可读化、TikTok AHR最低档处罚由永久降14天并设48小时申诉窗口；基础设施Nebius预留容量转售市场、Reddit-Google数据授权最后120天、Mistral开放权重对MaaS另签许可；陪伴应用Chai无限量终止改900 pieces/周；AI训练岗位量升中位持平专家平台分化；湖北AI黑嘴关号切营利权限。"
         ]
       }
     ]
@@ -501,7 +509,8 @@ const sections = [
           "2026-11至12月执法信号：公安部AI造谣引流刑事强制措施、小红书AI刷量处置1.1万篇并移送黑灰产、B站禁言2万AI账号、网信处置假冒公众人物账号3961个；刷量与身份冒用从平台封号升级到刑事与监管约谈。",
           "2026-12-17变化：DeepSeek新权重发布当天即有厂商无拒答托管API（输入0.33/输出1.32美元每百万token，C级自测），时滞压缩至当天；Qwen4-35B Heretic压至单张24GB显卡，私有化成本锚下移。只记机制成本风险。",
           "2026-12-18：Venice上架基于DeepSeek V4.1 Flash 1214的无审核API，输入1.25美元/百万token约为原版8倍，付费托管溢价锚点更新；一键本地部署项目7天7.4k stars，部署门槛继续下降但来源审查成本不变。",
-          "2026-12-18：Oathbreaker形成Heretic维护fork+托管无审核API（Qwen4 Abliterated输入0.16美元/百万token起）+固定价云端去对齐（19-149美元）的商业闭环，C级厂商自述；Character.AI破产出售被48州总检察长附加未成年人数据禁转条件，新泽西/特拉华推进陪伴披露与拟人化禁令，年龄核验与数据资产合规成本上升。"
+          "2026-12-18：Oathbreaker形成Heretic维护fork+托管无审核API（Qwen4 Abliterated输入0.16美元/百万token起）+固定价云端去对齐（19-149美元）的商业闭环，C级厂商自述；Character.AI破产出售被48州总检察长附加未成年人数据禁转条件，新泽西/特拉华推进陪伴披露与拟人化禁令，年龄核验与数据资产合规成本上升。",
+          "2026-12-18：纽约陪伴机器人法S9051B（拟人化限制+年龄保证+最高2.5万美元/次罚金）2027-01-01生效；美国App Store探查6款陪伴应用已下架、在架均未满足2027-01-12苹果18+申报截止，年龄验证与分级合规成本继续上升。"
         ]
       },
       {

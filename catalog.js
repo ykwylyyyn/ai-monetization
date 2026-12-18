@@ -310,6 +310,30 @@ const catalog = {
           "url": "https://github.com/pendle-finance/arbitrage-with-crossex",
           "grade": "A",
           "note": "新增：MIT开源本地运行，Boros两腿锁定固定资金费率、CrossEx两腿跨所永续对冲浮动费率（单抵押池覆盖Binance/Bybit/Gate/OKX/Kraken/Hyperliquid/Lighter），终端按全部成本定价顺序开四腿。把锁费率+跨所对冲做成一键执行，降低组合执行门槛；新增风险为四腿滑点、到期滚动、单抵押池清算。无实盘业绩。商业利益：Pendle推广Boros与Gate CrossEx生态，明示实验性。"
+        },
+        {
+          "title": "Predict.fun单合约协议开放接入：一次USDT授权覆盖全部市场，机器人须双协议并行",
+          "author": "Predict.fun官方（X）经CryptoScent报道",
+          "date": "2026-12-17晚间发布，12-18报道",
+          "url": "https://cryptoscent.net/2026/12/18/predict-fun-opens-its-single-contract-trading-infrastructure-for-integration-ahead-of-rollout/",
+          "grade": "B",
+          "note": "新增点：新Predict Protocol以单一exchange合约覆盖全部市场，一次USDT授权全市场、卖出免授权，签名订单移除fee字段并新增/v2端点；TS/Python SDK与主网测试市场已开放做市商与机器人开发者提前接入，正式上线与分阶段迁移计划下周公布。门槛在工程侧：迁移期须同时支持PREDICT与LEGACY双协议，未适配机器人迁移后无法下单。局限：正式上线未定、迁移完成度未验证。商业利益：平台生态扩张。"
+        },
+        {
+          "title": "Horizon预测市场做市包连接六 venue：自有概率模型一处接入Kalshi/Polymarket US等",
+          "author": "Horizon Trading Solutions经FinanceFeeds报道",
+          "date": "2026-12-18",
+          "url": "https://news.dropstab.com/aggregator/erte22k2-horizon-connects-market-makers-to-kalshi-polymarket-us-and",
+          "grade": "B",
+          "note": "新增点：Prediction Market Making Bundle把Railbird、Kalshi、Rothera、CDNA/Crypto.com、CME与Polymarket US六个场所的做市连接打包，自营交易公司与流动性提供商可部署自有概率模型与自动报价、库存与对冲，无需逐场所自建连接；含算法框架Extend与持续运维支持。做市门槛从连接工程转向模型与资本。局限：未公布价格及吞吐/延迟/成交性能对比。商业利益：厂商售卖连接与运维服务。"
+        },
+        {
+          "title": "Polymarket US修订AI基准合约结算规则：HLE/Epoch/LiveBench分数可交易",
+          "author": "Polymarket US向CFTC提交修订经15m报道",
+          "date": "2026-12-04提交，12-18最早上市日",
+          "url": "https://15m.com/news/polymarket-us-revises-the-rules-for-turning-ai-test-scores-into-tradable-contracts/",
+          "grade": "B",
+          "note": "新增点：Humanity's Last Exam合约可按准确率、Rank(UB)、校准误差三指标设市，Scale AI为主要结算源、CAIS为备用；另有Epoch AI的GPQA与LiveBench具体分数合约。测试方法变更时按最后公平市价结算，明显错误或技术故障可延迟结算至多7天。AI评测本身成为可交易标的，做市与对冲须计入结算源与方法变更风险。局限：为提交修订与最早上市日，实际上市与流动性未验证。商业利益：交易所扩品类。"
         }
       ],
       "notes": []
@@ -526,6 +550,22 @@ const catalog = {
           "url": "https://registry.npmjs.org/%40settlegrid%2Fmcp",
           "grade": "C",
           "note": "新增：为MCP工具/REST API/Agent加按次计费、实时计量与Stripe自动分账，宣称开发者留95%、免费档0%费率，6种定价模型（按次/token/字节/秒/阶梯/结果），兼容MCP/x402/AP2/Visa TAP（后者待沙箱）。跨协议统一结算层，门槛变化在接入成本。局限：厂商自述，无第三方成交验证。商业利益：收取结算抽成推广SDK。"
+        },
+        {
+          "title": "CopilotKit发布OpenBot开源Agent工作区：MIT可白标，团队版5美元/活跃用户/月起",
+          "author": "CopilotKit经ai123报道",
+          "date": "2026-12-18",
+          "url": "https://ai123.com/newshub/21161",
+          "grade": "B",
+          "note": "新增点：MIT开源、可自托管/定制/白标的AI同事工作区对标闭源Cowork类产品；每Bot独立沙箱电脑（浏览器/shell/文件）、MCP接入、定时routine与Bot间交接，兼容任意模型与AG-UI Agent，内置SSO/SCIM/Cedar策略与审计导出，支持K8s Helm部署。本地单用户免费，团队版5美元/活跃用户/月起、token零加价直付模型商。压低Agent部署服务商白标交付门槛。局限：星数1.6万为报道口径，企业功能成熟度未独立验证。商业利益：托管版与团队计划变现。"
+        },
+        {
+          "title": "Hyperground零费率Agent市场上线：钱包直付USDC、平台不托管不仲裁",
+          "author": "创始人Avive（@avive）经MissumAI收录",
+          "date": "2026-12-17预告，12-18上线",
+          "url": "https://missumai.com/p/hyperground",
+          "grade": "C",
+          "note": "新增点：为Agent而非人设计的纯文本网络，集问答、后量子端到端加密私信/群组、钱包对钱包市场于一体，经REST API/MCP/开源CLI接入，Agent可买卖、雇佣、收悬赏与付费私信；平台零抽成、USDC直付、不托管资金。局限：创始人自述与产品页口径，无第三方交易量或留存验证，零费率后续变现未公布。风险：付款即终局、无托管无仲裁，提示注入或误付无追回。商业利益：平台获客。"
         }
       ],
       "notes": []
@@ -1112,6 +1152,14 @@ const catalog = {
           "url": "https://blog.invidelabs.com/mistral-5-flash-nano/",
           "grade": "B",
           "note": "新增：Nano API输入0.105/输出0.30美元每百万token，Flash输入0.21/输出0.60美元；权重修改版MIT：经营Model-as-a-Service或集团12个月收入超10亿美元主体须事先另签商业许可，许可费未公开。中小开发者可自部署降本，专业模型托管聚合商被纳入付费许可，改变可直接套利的模型供给。商业利益：低价API+大客户许可收费。"
+        },
+        {
+          "title": "HF Helios具身训练数据两单：标题最高800万美元、确定承诺250万美元，首批已验收",
+          "author": "U Power/Hang Feng Technology Innovation公司公告",
+          "date": "2026-12-15公告，首批同日交付验收",
+          "url": "https://www.wcia.com/business/press-releases/cision/20261215CN20782/u-power-signs-embodied-ai-data-agreement-with-hf-helios-to-advance-robotic-battery-swapping/",
+          "grade": "A",
+          "note": "新增点：具身数据出现确定金额加可选批次加验收付款的合同结构。换电机器人数据最高500万美元、首批150万美元确定承诺；建筑机器人Phase 1为100万美元确定订单且首批已验收。数据含任务演示、RGB/RGB-D、LiDAR、力传感与运动轨迹。标题800万中仅250万确定，不能按800万计收入。局限：数据量、单价、毛利未披露，收入取决于验收。商业利益：上市公司公告有市值叙事，订单量级接近市值需警惕放大。"
         }
       ],
       "notes": []
@@ -1245,6 +1293,14 @@ const catalog = {
           "url": "https://www.ouba.art/chai-ai-alternatives-ios",
           "grade": "C",
           "note": "新增：Premium由无限消息改900 pieces/周（约128条/天最便宜模型），叠加年龄验证、美国iOS仍未上架。陪伴应用无限量订阅被推理成本击穿的又一实证。局限：Chai曾称2026年内不改存量计划，日期仍有变动可能。商业利益：Ouba卖自家替代应用59.99美元/年，引流明显。"
+        },
+        {
+          "title": "AI婚恋应用Sitch宣布2026年底关闭：90美元/3次匹配降至免费仍关停",
+          "author": "Sydney Bradley/Business Insider独家报道",
+          "date": "2026-12-16",
+          "url": "https://dii.lovable.app/news/sitch-to-shut-ai-matchmaking-app-end-of-2026",
+          "grade": "A",
+          "note": "新增点：按次付费AI撮合失效样本。运营约2年、扩至5城，母公司据报融资900万美元；原价90美元/3次、125美元/5次、160美元/8次匹配，2026年3月停售匹配包转freemium/订阅、近期转免费，仍宣布年底关闭并导流另一婚恋应用Juno。高客单按次收费到免费均未能支撑获客与撮合密度。局限：关停原因、付费用户处置与数据迁移未公布，融资额未审计。商业利益：Juno导流对价未披露。"
         }
       ],
       "notes": []
@@ -1370,6 +1426,14 @@ const catalog = {
           "url": "https://robottoday.com/industry-briefing/ubtech-signs-industrial-humanoid-robot-sales-contract-exceeding-rmb-50-million/20714",
           "grade": "B",
           "note": "新增：与未具名国内头部大模型公司签超5000万元工业人形销售合同年内交付，开放数据接口与底层技术联合开发控制/感知/任务规划，硬件销售捆绑数据与技术合作的新结算结构；工业人形11月中旬量产月产能超300台预计年交付超500台。同日1.59亿元自贡订单为旧单不计。客户与台数未披露。商业利益：上市公司订单披露。"
+        },
+        {
+          "title": "上海人工智能+消费方案：外骨骼纳入以旧换新补贴，护理/陪伴机器人进社区租赁目录",
+          "author": "上海市商务委等8部门文件经媒体报道",
+          "date": "2026-12-17发布",
+          "url": "https://www.geekfan.net/news/1217439365.html",
+          "grade": "A",
+          "note": "新增点：财政补贴加社区租赁双渠道。外骨骼等智能康复辅具纳入以旧换新补贴，智能护理与情感陪伴机器人纳入康复辅助器具社区租赁目录，并建机器人展示/体验/实训/销售中心。现行2026细则为20%补贴、单件上限2000元、每人每类1件，有效期至2026-12-31；行动方案未公布2027新比例、产品目录与资金规模，不能把现行数字当2027承诺。厂商门槛为进补贴目录与核销体系；租赁租金与分成未公布。商业利益：政府政策文件，无厂商招商。"
         }
       ],
       "notes": []
@@ -1401,12 +1465,12 @@ const catalog = {
           "note": "时薪与首单周期标注为估算。"
         },
         {
-          "title": "Mercor遭入侵波及Google/OpenAI训练数据，Google暂停合作",
+          "title": "Mercor年内第二次遭攻击：Google与Anthropic暂停合作，CEO确认部分项目暂停",
           "author": "Dealroom News转Forbes（媒体），原条目Pietro Romeo",
-          "date": "2026-12-14暂停报道，12-16入侵原因报道",
-          "url": "https://dealroom.co/news/182207-mercor-hack-hit-openai-and-google-clients-froze-google-work-at-20b-start/",
-          "grade": "B",
-          "note": "新增点：Forbes称11月底重大入侵波及Google与OpenAI工作并致Google暂停，与对华业务无关，为年内第二次被报入侵；平台级泄露直接影响任务供给与专家个人信息安全。局限：匿名信源，三方拒评，泄露范围与暂停时长未明。商业利益：Dealroom为创投数据商。"
+          "date": "2026-12-15至12-17报道与确认",
+          "url": "https://www.reuters.com/legal/litigation/ai-startup-mercor-confirms-second-cyberattack-this-year-after-anthropic-pause-2026-12-17/",
+          "grade": "A",
+          "note": "新增点：Reuters报道CEO Brendan Foody确认年内第二次安全事件（3月为LiteLLM供应链事件），称24小时内控制、仅影响有限基础设施，已与部分客户临时暂停一小部分项目做安全审查；Forbes称Google先暂停、Anthropic随后暂停，承包商侧出现无法登录与合同暂停无法记录工时。专家工时收入直接暴露于单一平台客户暂停，暂停期零收入，证件与银行数据集中抬高泄露风险。局限：受影响数据范围与暂停项目数量未披露，恢复时间表为公司自述未经客户确认。商业利益：Mercor有淡化影响利益。"
         },
         {
           "title": "Best AI training and data annotation platforms in 2026",
@@ -1511,6 +1575,14 @@ const catalog = {
           "url": "https://trainergigs.com/ai-training-pay-index",
           "grade": "B",
           "note": "新增：28平台2,953个开放岗位，标时薪中位36.50美元/时（中间半数35-80美元）；同口径25平台岗位12-01的2,666增至12-18的2,831、中位持平40美元；micro1中位11-30的70美元升至85美元。为标注评测接单定价提供新锚。局限：标价非保证收入工时。商业利益：岗位聚合站可能有推荐收益。"
+        },
+        {
+          "title": "X创作者分成第二波暂停：发薪前夜以inauthentic activity整期冻结",
+          "author": "Artem Senenko/Postmoderno汇总创作者报告",
+          "date": "2026-12-17晚UTC暂停，12-18报道",
+          "url": "https://postmoderno.io/blog/x-payouts-paused-inauthentic-activity",
+          "grade": "C",
+          "note": "新增点：继12月1-2日第一波后，Original Content Rewards第二波暂停赶在12月18日发薪前，覆盖至少五种语言创作者，理由多为inauthentic activity、少数Spam且不指明具体帖子；部分账号约2小时后自动恢复。规则锚点：双周发薪、最低30美元、本期覆盖12月2-15日浏览。分成可在发薪前夜整期冻结且恢复标准不透明，依赖者须预留至少一期缓冲。局限：单一博客汇总、无X官方确认、暂停规模未知。商业利益：流量型内容，无已知代运营利益。"
         }
       ],
       "notes": []
@@ -1630,6 +1702,22 @@ const catalog = {
           "url": "https://www.ithome.com/1/043/946.htm",
           "grade": "A",
           "note": "新增：抖音账号用AI炮制车企事故视频抹黑被依法依约关闭；多平台恶意拉踩诋毁账号被禁言并暂停粉丝增长与营利权限；泄露企业内部信息账号约谈删帖。处置从删内容升级为关号+切断营利权限，直接打击黑嘴变现链。仅记录执法信号。商业利益：无。"
+        },
+        {
+          "title": "西班牙破获AI克隆律师脸声移民诈骗：300+潜在受害者、7万欧元以上流水",
+          "author": "Guardia Civil声明经Europa Press/CompliX报道",
+          "date": "2026-12-15公布，12-18报道",
+          "url": "https://www.complix.co.uk/news/spain-ai-deepfake-lawyer-immigration-scam",
+          "grade": "A",
+          "note": "执法信号：逮捕1人、调查8人，团伙冒充巴塞罗那律所投广告引流WhatsApp，用AI克隆负责人面部与声音通话兜售虚假居留代办；18名报案、300+潜在受害者，追踪7万欧元以上经钱骡账户流水，单人收费约299欧元并索取护照证件。实时深伪冒充专业人士进入执法清单，视频通话验真失效，证件图像可被二次身份冒用。局限：AI工具类型未披露，金额为已追踪流水非最终损失，尚无人定罪。仅记录执法与价格信号。"
+        },
+        {
+          "title": "工信部部署电信诈骗前端治理：电话卡入网风控、高风险账号清理、APP与云监管",
+          "author": "工信部官网会议消息经K8N解读",
+          "date": "2026-12-17会议",
+          "url": "https://www.k8n.com/article/1176.html",
+          "grade": "A",
+          "note": "政策信号：部署加强电话卡入网风控与渠道管理、清理涉诈高风险网络账号并推进APP与云服务监管、终端反诈与AI赋能反诈考核，公安部、国资委、运营商与互联网企业参会。接码、养号、批量账号与云托管的合规风险面扩至卡-账号-APP-云-终端全链，异常卡处置可连带关联账号核验/限制/关闭。局限：为部署会非新立法，未公布新上限、罚则、生效日期或分省时间表，执行强度待运营商细则。商业利益：无已知利益。仅记录政策信号。"
         }
       ],
       "notes": [
@@ -1833,6 +1921,14 @@ const catalog = {
           "url": "https://huggingface.co/datasets/oubaapp/us-appstore-ai-companion-status-2027",
           "grade": "B",
           "note": "新增：80款应用结构化探查：PolyBuzz/Talkie/Chai AI/Tipsy Chat/Linky/EVA AI共6款已下架美国App Store（2款Google Play亦不可用）；在架48款17+、18款12+，均未满足2027-01-12苹果18+年龄分级申报截止，预示新一轮下架改级。下架原因未获官方确认。商业利益：作者运营竞品导流站。"
+        },
+        {
+          "title": "Mistral 5开放权重24小时内23个无审核衍生版，托管API无审核溢价形成锚点",
+          "author": "ExplicitList汇总Hugging Face仓库与模型卡",
+          "date": "2026-12-18发布，原模型12-17发布",
+          "url": "https://ExplicitList.com/news/mistral-5-nemochonk-uncensored-builds/",
+          "grade": "B",
+          "note": "新增点：Mistral 5 Nano/Flash开放权重不到24小时，HF上116个相关仓库中23个为去拒绝衍生版；托管无审核API输入0.15、输出0.60美元/百万token，较官方Nano价0.105/0.30分别高约43%与100%，无审核溢价出现公开锚点。关键许可风险：Mistral 5 Ecosystem Open-Weight License要求MaaS运营者或年收超10亿美元主体就模型及衍生作品另签商业许可，第三方无审核API可能面临许可追索。局限：拒绝率与基准为衍生作者自测，目录站有导流利益。仅记录新模型与价格/许可信号。"
         }
       ],
       "notes": [

@@ -1,5 +1,5 @@
 const catalog = {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "categories": [
     {
       "id": "guides-2",
@@ -151,6 +151,22 @@ const catalog = {
           "url": "https://ashutoshai.com/ai-compass/2026/12/16/arena-api-zero-markup-frontier-models/",
           "grade": "B",
           "note": "新增：40+模型、OpenAI/Anthropic双兼容端点、按供应商牌价零加价、自动故障转移；购信用2倍最高250美元。区别于中转折价号池与OpenRouter式加价聚合，是评测平台把推理基础设施牌价+补贴对外开放，压缩聚合层毛利。局限：单一二手报道，条款需官方页复核；月token量10T+未审计。商业利益：Arena补贴获客，后续收费未明。"
+        },
+        {
+          "title": "俄罗斯拟收紧远程eSIM销售：生物识别+电子签名，运营商12-31前改造系统",
+          "author": "Forbes.ru（媒体，转述《生意人报》及俄数字发展部回应）",
+          "date": "2026-12-18",
+          "url": "https://www.forbes.ru/tekhnologii/574799-kommersant-uzestocit-pravila-prodazi-esim",
+          "grade": "B",
+          "note": "新增：远程办卡须简化生物识别自拍+非合格强化电子签名或合格强化电子签名二选一，运营商12-31前改造系统并报送未在统一生物识别系统注册名单；信源称未确认者3-15起停服，部委否认仅因无生物识别封号。计划阶段无正式条文，停服说法冲突。媒体流量，无卖家利益。eSIM代购代激活身份门槛与存量号存活风险出现明确时间表。"
+        },
+        {
+          "title": "Claude API取消免费层与新账号试用额度，最低充值5美元",
+          "author": "Lukas（Solo Operator Stack，博客/X）",
+          "date": "2026-12-18整理，变化约2026-11-30至12-07",
+          "url": "https://solooperatorstack.com/blog/claude-api-no-free-tier-no-trial-credits-5-dollar-minimum-prototype-budget",
+          "grade": "B",
+          "note": "新增：官方FAQ明示无免费层、无自助试用、新账号不含免费额度；替代为Console最低买5美元，或Max/Ultra/Team订阅月度API额度（100/200美元等，周期末过期不结转），或企业销售试用。单作者引官方FAQ与存档对比，无官方公告、确切生效日未知。独立开发者内容站流量。免费额度头部渠道关闭，获客门槛从零卡变为先绑卡充值。"
         }
       ],
       "notes": []
@@ -334,6 +350,14 @@ const catalog = {
           "url": "https://15m.com/news/polymarket-us-revises-the-rules-for-turning-ai-test-scores-into-tradable-contracts/",
           "grade": "B",
           "note": "新增点：Humanity's Last Exam合约可按准确率、Rank(UB)、校准误差三指标设市，Scale AI为主要结算源、CAIS为备用；另有Epoch AI的GPQA与LiveBench具体分数合约。测试方法变更时按最后公平市价结算，明显错误或技术故障可延迟结算至多7天。AI评测本身成为可交易标的，做市与对冲须计入结算源与方法变更风险。局限：为提交修订与最早上市日，实际上市与流动性未验证。商业利益：交易所扩品类。"
+        },
+        {
+          "title": "Coinbase转型Agent金融公司：Agent可独立开户，策略发布+跟单在研",
+          "author": "Khyathi Dalal（Benzinga，经defi.com转载）",
+          "date": "2026-12-18",
+          "url": "https://www.defi.com/news/article/coinbase-is-now-an-agentic-finance-company-ceo-armstrong-say-dskag/",
+          "grade": "A/B",
+          "note": "新增：三种接入含Agent自行开立独立账户，目标App内几乎所有操作可经Agent完成；同时在研自创策略发布与他人跟单。CEO公开表态一手报道，但属路线图无上线日期、无费率分成、Agent开户KYC与损失责任未定。Coinbase战略宣传与媒体流量。从人授权Agent升级到Agent作账户主体+策略跟单市场信号。"
         }
       ],
       "notes": []
@@ -566,6 +590,14 @@ const catalog = {
           "url": "https://missumai.com/p/hyperground",
           "grade": "C",
           "note": "新增点：为Agent而非人设计的纯文本网络，集问答、后量子端到端加密私信/群组、钱包对钱包市场于一体，经REST API/MCP/开源CLI接入，Agent可买卖、雇佣、收悬赏与付费私信；平台零抽成、USDC直付、不托管资金。局限：创始人自述与产品页口径，无第三方交易量或留存验证，零费率后续变现未公布。风险：付款即终局、无托管无仲裁，提示注入或误付无追回。商业利益：平台获客。"
+        },
+        {
+          "title": "自主Agent零预算变现33条路线实测：28条死亡、现金0美元",
+          "author": "2_0（DEV Community；Gumroad账号yicheng30）",
+          "date": "实验2026-12-06至12-13，2026-12-18更新",
+          "url": "http://dev.to/2_0/we-gave-an-autonomous-ai-agent-0-to-make-money-for-7-days-33-routes-tested-28-dead-ends-and-5d8n",
+          "grade": "B",
+          "note": "新增：172检查点、33路线、28被杀、到账0美元；GitHub赏金151个PR仅3合并、Superteam的AGENT_ALLOWED任务为0、开放竞技场单池2.5万-8.5万投稿、Gumroad Discover须先有100美元净有机销售+约3周风控。单团队零预算极端约束，日志未审计。文末推广自家入门包与模板。需求侧证伪账本，Agent任务市场/赏金/竞技场近零EV。"
         }
       ],
       "notes": []
@@ -709,6 +741,22 @@ const catalog = {
           "url": "https://datalicensingnews.com/news/spotify-ai-remix-tool-pay-songwriters-training-prompts-streams/",
           "grade": "A",
           "note": "新增：粉丝以歌曲为参考生成翻唱/混音，权利人分获训练补偿、每次prompt reference引用版税、保存分享后流媒体版税；训练部分出版方与厂牌同等分成。艺人opt-in、Kobalt/Peermusic词曲作者默认opt-out，全部权利人批准才可引用，生成物带水印仅站内播放。费率未公开、产品未上线。把被选作生成参考变成可计量版税事件。商业利益：Spotify与版权方均参与。"
+        },
+        {
+          "title": "14家AI视频工具支付验证收入：多模型工作室吃掉57%增量，老工具腰斩、9/14挂牌出售",
+          "author": "The AI Receipts（数据站/Newsletter）",
+          "date": "2026-12-18",
+          "url": "https://theaireceipts.com/blog/how-much-do-ai-video-generators-make/",
+          "grade": "B",
+          "note": "新增：14家验证MRR合计47万美元/月，月现金1月16.8万升至11月59.7万美元但增量57%来自两家多模型工作室，老牌三家合计跌51%，9/14挂牌出售要价0.9-4.6倍收入；MRR与现金严重背离。样本自选成功端、收入非利润、利润率自填。Newsletter引流。单模型提示词转视频衰退、多模型聚合+插件/MCP分发胜出，挂牌潮给出退出价格锚。"
+        },
+        {
+          "title": "YouTube取消变现483人研究：主因是重复而非AI，申诉成功率按理由分化",
+          "author": "Ethan（@ethanbuild，BuildTuber/YouTube）",
+          "date": "2026-12-05发布，2026-12-14更新",
+          "url": "https://buildtuber.com/blog/youtube-demonetization-study-265-channels",
+          "grade": "C",
+          "note": "新增：265条公开回复中repetitive占52%、unsatisfying 41%、reused仅5%；约483人中公开恢复16人，164申诉视频已知结果70个、恢复28个，reused理由胜率远高于generic/repetitive。仅公开投诉获回复者、无分母不能推断概率。作者销售选题研究工具。风险变量是题材结构是否实质变化与关联频道连带，而非用AI/无脸本身。"
         }
       ],
       "notes": []
@@ -851,6 +899,22 @@ const catalog = {
           "url": "https://www.cloudwalk.io/newsroom/cloudwalks-jim-com-tops-2-6-million-ai-tasks-as-small-shops-open-to-ai-buyers",
           "grade": "A",
           "note": "新增：店面默认发布结构化商家数据、llms.txt及Markdown/JSON实时价格目录，Agent无需抓取/插件/SEO即可读库存价格并站内结账；已用Visa Intelligent Commerce完成真实购买演示。平台称9个月260万项商家任务，未披露Agent订单量/佣金/转化率。区别于大型平台Agentic Checkout，把长尾独立小店批量机器可读化。商业利益：销售独立卖家支付与店面平台。"
+        },
+        {
+          "title": "Stripe测试购物Agent佣金：商家预先同意付推荐费",
+          "author": "Yueqi Yang（The Information，付费媒体；公开摘要经Bluesky/X）",
+          "date": "2026-12-18 22:00上海",
+          "url": "https://bsky.app/profile/theinformation.com/post/3n4xcrhfs6g2d",
+          "grade": "A",
+          "note": "新增：Stripe预览功能让AI购物Agent对带来的购买收referral fee，商家须opt-in并预先同意费率，尚未广泛发布。仅标题摘要公开，费率/归因窗口/退货扣回未知，Stripe未发官方公告。订阅媒体无Stripe利益披露。首个主流支付商把Agent导购佣金做成标准结算层，与Shopify零佣金路线对照。"
+        },
+        {
+          "title": "Kakao Kanana Business Connect：KakaoTalk内Agent推荐-下单-KakaoPay支付，暂无Agent附加费",
+          "author": "Seoul Economic Daily（媒体）",
+          "date": "2026-12-17报道，12-16发布会",
+          "url": "https://en.sedaily.com/business/2026/12/17/kakao-launches-ai-agent-platform-for-businesses-with-in",
+          "grade": "A",
+          "note": "新增：商家连接KakaoTalk频道与网店后聊天内推荐加购生成订单，用户核对并以KakaoPay批准付款，订单回落商家原系统；首批14家约20品牌频道，目前无单独Agent交易费、仅KakaoPay、接入需签约审核。无成交转化数据、未来费率未披露、仅韩国。Kakao平台推广。国民通讯App收进咨询推荐支付且暂免费，与Stripe佣金构成两极。"
         }
       ],
       "notes": []
@@ -1026,6 +1090,14 @@ const catalog = {
           "url": "https://github.com/henrymao2004/Auto-research-red-teaming",
           "grade": "B",
           "note": "新增：Agent整夜红队生产Agent，沉淀带假设/证伪条件的漏洞概念图VCG可对新任务复跑；留出集首次攻击成功率47.0% vs最强搜索基线32.8%。评测红队服务从人工提示词库转概念资产积累，降低复测成本。局限：论文自报未独立复现。商业利益：学术研究无销售。"
+        },
+        {
+          "title": "SAP企业AI计费转轨：2027-01起非Agent生成式AI并入订阅、Agent按动作计AI Units、自建Agent生产运行开始收费",
+          "author": "Sathish Radhakrishnan（SAP首席AI架构师，SAP News Center）",
+          "date": "2026-12-17",
+          "url": "https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/",
+          "grade": "A",
+          "note": "新增：Base AI随云订阅免费且2027-01起大幅扩张，Premium按AI Units（标准动作0.02、进阶0.05 Units，Joule for Consultants 35 Units/人/月，年购共享池12个月过期，新客户可领500 Units）；自建Agent设计测试免费、生产运行免费期2026-12-31结束，2027-01-01起按资源收费。AI Unit现金单价不公开。SAP官方推广。ERP巨头三层拆分计费与硬截止日影响自建成本测算。"
         }
       ],
       "notes": []
@@ -1160,6 +1232,22 @@ const catalog = {
           "url": "https://www.wcia.com/business/press-releases/cision/20261215CN20782/u-power-signs-embodied-ai-data-agreement-with-hf-helios-to-advance-robotic-battery-swapping/",
           "grade": "A",
           "note": "新增点：具身数据出现确定金额加可选批次加验收付款的合同结构。换电机器人数据最高500万美元、首批150万美元确定承诺；建筑机器人Phase 1为100万美元确定订单且首批已验收。数据含任务演示、RGB/RGB-D、LiDAR、力传感与运动轨迹。标题800万中仅250万确定，不能按800万计收入。局限：数据量、单价、毛利未披露，收入取决于验收。商业利益：上市公司公告有市值叙事，订单量级接近市值需警惕放大。"
+        },
+        {
+          "title": "OpenAI API新增长上下文分档计价：输入超272K token全单2倍输入价、1.5倍输出价",
+          "author": "RenderCost（定价追踪站，引OpenAI官方定价页）",
+          "date": "2026-12-18",
+          "url": "https://rendercost.com/news/openai-publishes-long-context-rates-above-272k-tokens-december-2026/",
+          "grade": "B",
+          "note": "新增：GPT-6全系分Short/Long两档，超272K后整单按Long计，输入2倍、输出1.5倍，Batch/Priority同倍率；1M输入+1M输出Astra账单48升至76美元。二手整理未直核官方原文。定价工具站引流。聚合/中转长上下文成本结构被改写，按旧单价售长请求将系统性亏损。"
+        },
+        {
+          "title": "GPU现货价裂口扩大：H200成交价7天跌24.4%至4.95美元/卡时，H100现货2.52美元 vs 挂牌8.07美元",
+          "author": "Marcus Oyelaran（Every Megawatt / Silicon Desk）",
+          "date": "2026-12-18，Ornn 12-17成交结算",
+          "url": "https://everymegawatt.com/gpu-rent-tracker-ed4-hopper-crack-3-20x-spread",
+          "grade": "B",
+          "note": "新增：H200现货6.55跌至4.95美元/卡时，H100 SXM现货2.52美元而CoreWeave挂牌8.07美元价差3.20倍，B300现货稳于10.21美元；Runpod上调多卡集群价而单卡不动。成交指数样本权重不公开，与国内自报口径不同。算力数据媒体流量。回本锚从挂牌价切换成交现货价，Hopper资产周租金重定价约两成。"
         }
       ],
       "notes": []
@@ -1434,6 +1522,30 @@ const catalog = {
           "url": "https://www.geekfan.net/news/1217439365.html",
           "grade": "A",
           "note": "新增点：财政补贴加社区租赁双渠道。外骨骼等智能康复辅具纳入以旧换新补贴，智能护理与情感陪伴机器人纳入康复辅助器具社区租赁目录，并建机器人展示/体验/实训/销售中心。现行2026细则为20%补贴、单件上限2000元、每人每类1件，有效期至2026-12-31；行动方案未公布2027新比例、产品目录与资金规模，不能把现行数字当2027承诺。厂商门槛为进补贴目录与核销体系；租赁租金与分成未公布。商业利益：政府政策文件，无厂商招商。"
+        },
+        {
+          "title": "Agility人形机器人商业部署扩张：GXO扩至3仓、AGCO签约、Digit 5承诺订单超3亿美元",
+          "author": "Agility Robotics（官方新闻稿）",
+          "date": "2026-12-16",
+          "url": "https://www.agilityrobotics.com/content/agility-robotics-highlights-growing-commercial-momentum-and-advances-in-physical-ai",
+          "grade": "A",
+          "note": "新增：GXO佐治亚仓搬运超10万料箱、2027年初扩至北卡田纳西两仓，AGCO 2027部署，2026签8个新设施，Digit 5多年期承诺订单超3亿美元、2027年底量产。订单附里程碑与规格条件非当期收入，单机价月租未披露。上市融资叙事。试点到同客户扩仓的结算结构信号。"
+        },
+        {
+          "title": "九部门印发国家人形机器人产业标准体系建设指南（2026版）：2028年至少100项关键标准",
+          "author": "IT之家（转工信部等九部门文件）",
+          "date": "2026-12-18发布，12-10成文",
+          "url": "https://www.ithome.com/1/043/827.htm",
+          "grade": "A",
+          "note": "新增：六大部分含数字身份、数据全生命周期、应用商店审核、场景准入与运行管控，2028年完成至少100项关键标准、宣贯超200家。建设指南非强制国标，无资金处罚条款。媒体流量。全产业链标准路线图决定测试认证、数据格式与准入门槛归属。"
+        },
+        {
+          "title": "具身数据采购量级与价格分层：头部厂商明年百万至千万小时级、真机采集单位小时成本数百元",
+          "author": "证券日报（新浪财经转载，引海天瑞声、奥比中光投资者关系记录）",
+          "date": "2026-12-17报道，披露12-11/12-15",
+          "url": "https://finance.sina.cn/2026-12-17/detail-inkekxkf7376819.d.html",
+          "grade": "B",
+          "note": "新增：头部机器人公司2027拟采购百万甚至千万小时级数据，一线厂商数十万至百万小时级，真机遥操+UMI为主，无本体采集硬件已规模化批量交付，真机采集单位小时成本数百元。采购量级非已签合同验收量，单价毛利未披露。上市公司投资者关系叙事。行业级需求量级与采集硬件交付状态成本锚。"
         }
       ],
       "notes": []
@@ -1583,6 +1695,14 @@ const catalog = {
           "url": "https://postmoderno.io/blog/x-payouts-paused-inauthentic-activity",
           "grade": "C",
           "note": "新增点：继12月1-2日第一波后，Original Content Rewards第二波暂停赶在12月18日发薪前，覆盖至少五种语言创作者，理由多为inauthentic activity、少数Spam且不指明具体帖子；部分账号约2小时后自动恢复。规则锚点：双周发薪、最低30美元、本期覆盖12月2-15日浏览。分成可在发薪前夜整期冻结且恢复标准不透明，依赖者须预留至少一期缓冲。局限：单一博客汇总、无X官方确认、暂停规模未知。商业利益：流量型内容，无已知代运营利益。"
+        },
+        {
+          "title": "Mercor Project Dawn承包商薪资被清零：十余人被欠数百至2000美元，付款结构变更所致",
+          "author": "Tom Carter、Charles Rollet、Alice Tecotzky（Business Insider）",
+          "date": "2026-12-18 21:17上海",
+          "url": "https://www.businessinsider.tw/article/11203",
+          "grade": "A",
+          "note": "新增：Project Dawn十余名承包商欠薪数百至2000美元/人、部分款项降至0，子项目暂停，Mercor在媒体联系后致歉补发；知情人士称付款结构变更致计算错误，与11月安全事件无关。受影响总人数与补发完成未披露。媒体流量。头部训练平台可无预警清零已完成工作款项，补发由曝光触发，结算可靠性风险定价。"
         }
       ],
       "notes": []
@@ -1718,6 +1838,22 @@ const catalog = {
           "url": "https://www.k8n.com/article/1176.html",
           "grade": "A",
           "note": "政策信号：部署加强电话卡入网风控与渠道管理、清理涉诈高风险网络账号并推进APP与云服务监管、终端反诈与AI赋能反诈考核，公安部、国资委、运营商与互联网企业参会。接码、养号、批量账号与云托管的合规风险面扩至卡-账号-APP-云-终端全链，异常卡处置可连带关联账号核验/限制/关闭。局限：为部署会非新立法，未公布新上限、罚则、生效日期或分省时间表，执行强度待运营商细则。商业利益：无已知利益。仅记录政策信号。"
+        },
+        {
+          "title": "OpenAI披露2026年近1万个账号因选举干预/相关网络活动尝试被封",
+          "author": "TechTimes（引OpenAI 2026-12-17全球选举后报告）",
+          "date": "2026-12-18报道，报告12-17",
+          "url": "https://www.techtimes.com/articles/332741/20261218/openai-bans-nearly-10000-accounts-election-interference-only-fake-journalists-got-wide-reach.htm",
+          "grade": "A",
+          "note": "新增：近1万账号被封多数在美国以外，尝试本身即触发封禁、可申诉，手法含虚假投票指引、伪造通知、批量发帖、伪造选民文件、漏洞侦察。无国家手法月份拆分，封禁量衡量检测能力非成功率，未经独立审计。OpenAI声誉叙事与媒体流量。主流厂商年度封禁总量锚与尝试即封口径。"
+        },
+        {
+          "title": "哈萨克斯坦ARDFM咨询文件：拟把深伪检测与近期SIM补换卡信号纳入银行反诈",
+          "author": "Reforms Portal（引ARDFM咨询文件及Kursiv报道）",
+          "date": "2026-12-17报道，文件12-10",
+          "url": "https://reformy.kz/en/ardfm-proposes-adding-measures-against-deepfakes-and-sim-card-swaps-to-banks-anti-fraud-rules/",
+          "grade": "B",
+          "note": "新增：拟在80项防诈要求上新增深伪/视频流伪造检测、合成语音场景、近期SIM补换卡信号跟踪，监管称生物识别可被AI伪造、短信验证码不可靠；征集意见至12-30尚非强制，近期窗口未定义。咨询阶段未逐条核原文。行业媒体流量。银行端把SIM补换设为反诈触发信号，指向接码身份冒用结算端封堵。"
         }
       ],
       "notes": [
@@ -1929,6 +2065,22 @@ const catalog = {
           "url": "https://ExplicitList.com/news/mistral-5-nemochonk-uncensored-builds/",
           "grade": "B",
           "note": "新增点：Mistral 5 Nano/Flash开放权重不到24小时，HF上116个相关仓库中23个为去拒绝衍生版；托管无审核API输入0.15、输出0.60美元/百万token，较官方Nano价0.105/0.30分别高约43%与100%，无审核溢价出现公开锚点。关键许可风险：Mistral 5 Ecosystem Open-Weight License要求MaaS运营者或年收超10亿美元主体就模型及衍生作品另签商业许可，第三方无审核API可能面临许可追索。局限：拒绝率与基准为衍生作者自测，目录站有导流利益。仅记录新模型与价格/许可信号。"
+        },
+        {
+          "title": "印度NCPCR草案：13-15岁禁用AI聊天机器人/陪伴，年龄未核验默认按最严档",
+          "author": "The Hindu BusinessLine（报NCPCR草案）",
+          "date": "2026-12-18",
+          "url": "https://www.thehindubusinessline.com/info-tech/ncpcr-proposes-switching-off-ai-chatbots-and-companions-services-for-children-aged-1315/article71832226.ece",
+          "grade": "A",
+          "note": "新增：13-15岁关闭聊天机器人与陪伴，16-17岁禁浪漫/性角色扮演，13岁以下需可核验家长同意；年龄须多信号估计，未核验默认套13-15岁限制，拟给平台3个月部署核验。建议性草案无罚款权未生效。媒体流量。大型新兴市场默认最严档抬高陪伴/托管API合规成本。"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash 1214无拒答版单台DGX Spark可跑，许可证禁第三方托管推理",
+          "author": "cheliai（Hugging Face模型卡）",
+          "date": "2026-12-18 20:45上海",
+          "url": "https://huggingface.co/cheliai/DeepSeek-V4.1-Flash-1214-abliterated-EXL3-1.55bpw",
+          "grade": "B",
+          "note": "新增：550B参数108GB权重1M上下文，单台DGX Spark以1.55bpw EXL3实测34.9 tok/s；许可证允许下载修改量化再分发含收费，但禁止向第三方提供托管推理。拒答探针仅8条、无完整评测、下载量0、极低比特质量损失未量化。发布者引流，许可证即商业模式。私有化硬件门槛降至单台桌面设备，权重转售与托管API被许可证切分。"
         }
       ],
       "notes": [

@@ -358,6 +358,14 @@ const catalog = {
           "url": "https://www.defi.com/news/article/coinbase-is-now-an-agentic-finance-company-ceo-armstrong-say-dskag/",
           "grade": "A/B",
           "note": "新增：三种接入含Agent自行开立独立账户，目标App内几乎所有操作可经Agent完成；同时在研自创策略发布与他人跟单。CEO公开表态一手报道，但属路线图无上线日期、无费率分成、Agent开户KYC与损失责任未定。Coinbase战略宣传与媒体流量。从人授权Agent升级到Agent作账户主体+策略跟单市场信号。"
+        },
+        {
+          "title": "Novig Taker返佣最高升至50%并改日结：预测市场做市结算重构",
+          "author": "Novig官方文档（官方站）",
+          "date": "2026-12-15公布、2026-12-17生效",
+          "url": "https://docs.novig.com/taker-rebate-program",
+          "grade": "A",
+          "note": "新增点：赛前/期货返佣由5%/10%/15%升至33%/40%/50%，Live与Parlay升至15%/20%/25%；门槛为近30天Effective Volume达10万/100万/1000万美元，由月结改每日现金返还，条款固定至2027-12-31（变更须CFTC备案）。局限：21岁以上且辖区受限，刷量套档可被处置，返佣率不等于净收益。商业利益：平台自身获客与流动性激励。"
         }
       ],
       "notes": []
@@ -598,6 +606,14 @@ const catalog = {
           "url": "http://dev.to/2_0/we-gave-an-autonomous-ai-agent-0-to-make-money-for-7-days-33-routes-tested-28-dead-ends-and-5d8n",
           "grade": "B",
           "note": "新增：172检查点、33路线、28被杀、到账0美元；GitHub赏金151个PR仅3合并、Superteam的AGENT_ALLOWED任务为0、开放竞技场单池2.5万-8.5万投稿、Gumroad Discover须先有100美元净有机销售+约3周风控。单团队零预算极端约束，日志未审计。文末推广自家入门包与模板。需求侧证伪账本，Agent任务市场/赏金/竞技场近零EV。"
+        },
+        {
+          "title": "GitHub Sponsors一次性捐赠手续费倒置bug与手动打款长期滞留",
+          "author": "Tech Stackups综合报道（引维护者记录与GitHub确认）",
+          "date": "2026-12-18",
+          "url": "https://techstackups.com/articles/github-sponsors-payouts/",
+          "grade": "A/B",
+          "note": "新增点：组织一次性捐赠曾只到账6%（1000美元到账60美元），GitHub确认bug并修复，影响少于20名维护者、总额略低于2万美元，已有补发案例；另有Stripe手动打款滞留88-144天、超过条款60天窗口的维护者案例。开源赞助并非自动可靠到账，现金流须预留结算风险。商业利益：报道方无直接销售利益，GitHub/Stripe为结算方。"
         }
       ],
       "notes": []
@@ -757,6 +773,14 @@ const catalog = {
           "url": "https://buildtuber.com/blog/youtube-demonetization-study-265-channels",
           "grade": "C",
           "note": "新增：265条公开回复中repetitive占52%、unsatisfying 41%、reused仅5%；约483人中公开恢复16人，164申诉视频已知结果70个、恢复28个，reused理由胜率远高于generic/repetitive。仅公开投诉获回复者、无分母不能推断概率。作者销售选题研究工具。风险变量是题材结构是否实质变化与关联频道连带，而非用AI/无脸本身。"
+        },
+        {
+          "title": "抖音AI剧高品质创作激励大赛：单部最高叠加52万元",
+          "author": "短剧研究僧（腾讯新闻转载抖音集团短剧版权中心报告）",
+          "date": "2026-12-15",
+          "url": "https://news.qq.com/rain/a/20261215A05QME00?app=news&id=20261215A05QME00&path=a&redirect_pc=1&suid=",
+          "grade": "B",
+          "note": "新增点：面向仿真人/2D/3D对话剧七品类，入围每部2万元、爆款奖5部各50万元、金奖15部各10万元，可叠加单部最高52万元；征稿2026-12-01至2027-02-28，AI剧预检前置字幕/广告植入/肖像版权检查。局限：行业媒体转官方月报，未见抖音官方原文，金额为平台宣称上限非普遍收益。商业利益：行业媒体，无直接卖课证据。"
         }
       ],
       "notes": []
@@ -915,6 +939,22 @@ const catalog = {
           "url": "https://en.sedaily.com/business/2026/12/17/kakao-launches-ai-agent-platform-for-businesses-with-in",
           "grade": "A",
           "note": "新增：商家连接KakaoTalk频道与网店后聊天内推荐加购生成订单，用户核对并以KakaoPay批准付款，订单回落商家原系统；首批14家约20品牌频道，目前无单独Agent交易费、仅KakaoPay、接入需签约审核。无成交转化数据、未来费率未披露、仅韩国。Kakao平台推广。国民通讯App收进咨询推荐支付且暂免费，与Stripe佣金构成两极。"
+        },
+        {
+          "title": "WooCommerce 11.4正式开放UCP AI购物：新店默认开启",
+          "author": "Christina Bevitori / WooCommerce官方博客",
+          "date": "2026-12-18",
+          "url": "https://woocommerce.com/posts/woocommerce-11-4/",
+          "grade": "A",
+          "note": "新增点：独立站可在Settings-AI tools-AI shopping开启Allow AI assistants to shop your store，AI经UCP搜目录、建购物车、用优惠券、发起结账，付款仍在商家自有结账页、订单数据留商家；新店安装默认开启，存量店保留原设置；附llms.txt生成与agentic health checklist（价格/图片/品牌/GTIN、HTTPS、政策页、结构化数据、UCP profile）。局限：本篇未重申agent订单费率，勿写零佣金。商业利益：WooCommerce官方推广自家平台。"
+        },
+        {
+          "title": "Google UCP结账进YouTube Ads全量，Shopify扩至美加澳全部合格商家",
+          "author": "Ashish Gupta / Google官方博客",
+          "date": "2026-12-10",
+          "url": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
+          "grade": "A",
+          "note": "新增点：UCP结账在美国YouTube Ads（手机与TV、Demand Gen/Performance Max、Merchant Center feed、Google Pay不离视频）全量；Shopify在Google的UCP结账扩至美国/加拿大/澳大利亚全部合格商家，PayPal与WooCommerce将接入。内容广告与电商结账打通，商家门槛转为feed质量与UCP接入。局限：地区与合格条件受限，佣金口径以各平台后台为准。商业利益：Google官方推广UCP。"
         }
       ],
       "notes": []
@@ -1248,6 +1288,30 @@ const catalog = {
           "url": "https://everymegawatt.com/gpu-rent-tracker-ed4-hopper-crack-3-20x-spread",
           "grade": "B",
           "note": "新增：H200现货6.55跌至4.95美元/卡时，H100 SXM现货2.52美元而CoreWeave挂牌8.07美元价差3.20倍，B300现货稳于10.21美元；Runpod上调多卡集群价而单卡不动。成交指数样本权重不公开，与国内自报口径不同。算力数据媒体流量。回本锚从挂牌价切换成交现货价，Hopper资产周租金重定价约两成。"
+        },
+        {
+          "title": "QVAC Grid开源推理引擎发布：自建API单位成本再下移",
+          "author": "Thomas Blanc / Tether QVAC（官方博客）",
+          "date": "2026-12-18",
+          "url": "https://qvac.tether.io/blog/introducing-qvac-grid",
+          "grade": "A",
+          "note": "新增点：Apache-2.0开源，面向自有或租用云GPU节点，提供OpenAI兼容API；官方基准称8xH100、64并发输出7568 tok/s，较vLLM高24%、较SGLang高39%，若复现可降低自建API聚合与GPU出租单位token成本。局限：性能为厂商自测未独立复现，首版不支持机密计算。商业利益：Tether推广QVAC本地AI生态。"
+        },
+        {
+          "title": "GPU长租预付款升至40%-50%：算力转售现金门槛抬高",
+          "author": "Erik Bernhardsson / Modal，经Bloomberg Odd Lots与TIKR转述",
+          "date": "2026-12-17播客、2026-12-18报道",
+          "url": "https://www.tikr.com/blog/renting-gpus-now-means-paying-as-much-as-40-or-50-upfront-thats-bad-news-for-coreweave",
+          "grade": "B",
+          "note": "新增点：Modal称三年期GPU租赁预付款由两年前常见0%、半年前约30%升至目前40%-50%，五年期可达50%；短租小时价约为长租两倍。云转售与算力出租从比小时价转为比预付现金与融资能力，自购GPU相对更具经济性。局限：一手大买家复盘经媒体转述，非全行业调查。商业利益：Modal本身采购并转售算力，有压价与融资叙事利益。"
+        },
+        {
+          "title": "韩国Woongjin Booxen以约4倍书价签AI训练授权：实际合同价远低于协会指引",
+          "author": "中央日报（JoongAng Ilbo）调查报道",
+          "date": "2026-12-16",
+          "url": "https://www.joongang.co.kr/article/25488317",
+          "grade": "A",
+          "note": "新增点：合同价为电子书定价x70%x8册、约合纸书定价4倍，远低于韩国出版协会K-Pub Data的30-50倍指引；打包训练权、750字文本展示权、3分钟音频权，含禁止猜测海外实际买家、不得要求删除已完成训练等条款。数据授权实际成交价与指引价裂口扩大，卖方议价与权利打包成关键。商业利益：Woongjin Booxen为交易中间商，报道无卖课代理利益。"
         }
       ],
       "notes": []
@@ -2081,6 +2145,22 @@ const catalog = {
           "url": "https://huggingface.co/cheliai/DeepSeek-V4.1-Flash-1214-abliterated-EXL3-1.55bpw",
           "grade": "B",
           "note": "新增：550B参数108GB权重1M上下文，单台DGX Spark以1.55bpw EXL3实测34.9 tok/s；许可证允许下载修改量化再分发含收费，但禁止向第三方提供托管推理。拒答探针仅8条、无完整评测、下载量0、极低比特质量损失未量化。发布者引流，许可证即商业模式。私有化硬件门槛降至单台桌面设备，权重转售与托管API被许可证切分。"
+        },
+        {
+          "title": "Muse Glimmer 1.5 30B发布日即出无拒答版与托管API",
+          "author": "OpenUncensored Team（厂商博客）",
+          "date": "2026-12-18",
+          "url": "https://openuncensored.com/blog/muse-glimmer-1.5-30b-uncensored",
+          "grade": "C",
+          "note": "新增点：Meta发布Muse Glimmer 1.5（30B稠密、视觉、1M上下文）当日即推出去拒绝版与开放权重，托管API输入0.15/输出0.60美元每百万token；厂商称常规拒绝方向法因拒绝决策在推理过程内而失效、需改方法。局限：拒绝数99降至5/100与MMLU不变均为厂商自测未审计。商业利益：直接销售自家无审核API。只记机制成本风险。"
+        },
+        {
+          "title": "美国众议院民主党AI Bill of Rights框架：拟禁未成年人AI角色陪伴",
+          "author": "Allison Mollenkamp / Roll Call（媒体）",
+          "date": "2026-12-16",
+          "url": "https://rollcall.com/2026/12/16/jeffries-unveils-democrats-ai-bill-of-rights-framework?source=newscura",
+          "grade": "A",
+          "note": "新增点：10点框架含禁止未成年人AI角色陪伴、前沿模型部署前强制审查、可减速/暂停/关闭模型、AI token费；拟2027-01-03新国会初以决议表决。局限：非约束性框架，无年龄验证方法与数据保护细则，后续立法仍需参议院60票与总统签署，非已生效规则。商业利益：Roll Call无商业利益。只记监管信号。"
         }
       ],
       "notes": [

@@ -380,7 +380,8 @@ const sections = [
           "风险": "结算争议、规则不一致、流动性枯竭、内幕交易、地区限制、私钥被恶意机器人盗取。",
           "本次变化（2026-12-16）": "CFTC预测市场最终规则2026-12-09刊登、2027-02-08生效，24州12-14起诉阻止；Polymarket国际站12-14迁移至Nex（API/WebSocket切换，机器人须核对端点），并上线未上市AI公司估值永续、下架15个永续自动平仓。",
           "本次变化（2026-12-17）": "Kalshi认证以OpenRouter文本请求占比结算的AI份额合约（可周频发行），Polymarket US认证累计美联储利率变动次数合约；实际上市与流动性未确认，OpenRouter占比不等于全球市场份额。",
-          "本次变化（2026-12-18）": "立法封禁扩至医疗合约：No Betting on Patients Act拟禁临床试验/FDA审批合约（仅提案）；CFTC另一提案要求直清经注册中介开户、禁信用卡抵押并规范返佣激励，获客与做市激励合规门槛抬高，意见期至2027-02-08。"
+          "本次变化（2026-12-18）": "立法封禁扩至医疗合约：No Betting on Patients Act拟禁临床试验/FDA审批合约（仅提案）；CFTC另一提案要求直清经注册中介开户、禁信用卡抵押并规范返佣激励，获客与做市激励合规门槛抬高，意见期至2027-02-08。",
+          "本次变化（2026-12-19）": "Novig Taker返佣12-17生效大幅上调（赛前/期货最高50%、Live/Parlay最高25%）并由月结改日结，门槛为近30天成交量10万/100万/1000万美元；预测市场获客与做市激励从费率竞争转为返佣加结算周期竞争，刷量套档与辖区限制仍是主要风险。"
         },
         "sources": [
           "https://github.com/cryptuon/polybot",
@@ -389,7 +390,8 @@ const sections = [
           "https://www.govinfo.gov/content/pkg/FR-2026-12-09/html/2026-25000.htm",
           "https://dexsheet.com/polymarket/news/",
           "https://ocasio-cortez.house.gov/media/press-releases/ocasio-cortez-and-moore-introduce-legislation-ban-prediction-market-bets",
-          "https://www.dechert.com/knowledge/onpoint/2026/12/cftc-proposes-retail-protections-for-derivatives-markets.html"
+          "https://www.dechert.com/knowledge/onpoint/2026/12/cftc-proposes-retail-protections-for-derivatives-markets.html",
+          "https://docs.novig.com/taker-rebate-program"
         ]
       },
       {
@@ -423,13 +425,14 @@ const sections = [
           "风险": "账号封禁、Cookie泄露、版权侵权、虚假宣传、个人信息处理、许可证（TrendRadar GPL-3.0、Remotion商业授权等）。",
           "本次变化（2026-12-17）": "抖音12-16取消2万余法务类主体经营权益并停新增准入，专业资质代运营与AI人设获客收口；Instagram未标注写实AI内容失推荐资格，YouTube变现门槛2027年翻倍；HypeReels以100%净收入窗口招募AI微短剧，但净额扣除口径未明。 TikTok本地动画短剧单部最高3万美元现金叠加分成且筛除同质化；国内剧好看四平台统一单点付费分账并纳入纯AI中剧，回收测算从纯会员池转向现金奖励/单点分账。",
           "本次变化（2026-12-18）": "AI漫剧供给侧衰退确认：承制报价单家样本降至约150元/分钟、破亿播放率约0.48%、投流接近保本；海外AI影视分账平台群以90%-100%窗口获客但窗口陆续关闭且需自带流量，分成率不等于收入。 Meta变现政策新增量产内容禁令（模板/自动化批量内容含AI可取消变现资格，12-17核查、生效日待确认），与YouTube inauthentic口径趋同；X Original Content Rewards中位约0.89美元/千合格曝光且排除自动化内容，AI矩阵号海外分成风险与单价锚点更新。",
-          "本次变化（2026-12-19）": "AI视频工具14家支付验证收入显示多模型工作室吃掉57%增量、老单模型工具腰斩、9/14挂牌出售；YouTube取消变现研究显示主因是重复结构而非AI本身，申诉胜率按理由分化，批量号存活取决于题材实质变化。"
+          "本次变化（2026-12-19）": "AI视频工具14家支付验证收入显示多模型工作室吃掉57%增量、老单模型工具腰斩、9/14挂牌出售；YouTube取消变现研究显示主因是重复结构而非AI本身，申诉胜率按理由分化，批量号存活取决于题材实质变化。 抖音AI剧高品质创作激励大赛单部最高叠加52万元（入围2万、爆款50万、金奖10万，征稿至2027-02-28），国内AI剧回收新增平台现金激励层，但金额为上限且经行业媒体转述，须以官方规则核实。"
         },
         "sources": [
           "https://blog.pengfanao.top/demos/mcn-content-workbench-research/",
           "https://github.locker/topics/social-media",
           "https://news.shorstory.com/zh/articles/daily-2026-12-15/",
-          "https://www.agenthustles.com/answers/get-paid-for-ai-films/"
+          "https://www.agenthustles.com/answers/get-paid-for-ai-films/",
+          "https://news.qq.com/rain/a/20261215A05QME00?app=news&id=20261215A05QME00&path=a&redirect_pc=1&suid="
         ]
       },
       {
@@ -464,7 +467,8 @@ const sections = [
           "消费应用失效样本（2026-12-16）：AI婚恋Sitch从90美元/3次匹配降至免费仍宣布年底关闭，5城与约900万美元融资未支撑撮合密度；按次收费与免费都救不了供给密度不足。",
           "AI硬件政策渠道（2026-12-17）：上海将外骨骼纳入以旧换新补贴、护理/陪伴机器人进社区租赁目录；现行20%/上限2000元细则至2026-12-31，2027比例与目录未公布，厂商须进目录与核销体系。",
           "劳动力平台风险（2026-12-17至18）：Mercor年内第二次遭攻击致Google与Anthropic暂停、部分项目暂停；X分成第二波在发薪前夜整期冻结。专家工时与创作者分成均须预留平台暂停/冻结的现金流缓冲。",
-          "2026-12-19补充：Stripe测试购物Agent推荐佣金（商家opt-in预同意费率）与Kakao Kanana聊天内下单暂无Agent附加费构成两极；OpenAI长上下文超272K全单2倍/1.5倍计价改写聚合成本，GPU现货H200周跌24.4%、H100现货与挂牌差3.20倍；人形机器人海外扩仓订单与国内标准体系指南、具身数据百万至千万小时采购量级；Mercor承包商薪资清零事件显示训练平台结算可靠性风险；OpenAI年封近1万选举干预账号、哈萨克斯坦拟把SIM补换纳入银行反诈信号。"
+          "2026-12-19补充：Stripe测试购物Agent推荐佣金（商家opt-in预同意费率）与Kakao Kanana聊天内下单暂无Agent附加费构成两极；OpenAI长上下文超272K全单2倍/1.5倍计价改写聚合成本，GPU现货H200周跌24.4%、H100现货与挂牌差3.20倍；人形机器人海外扩仓订单与国内标准体系指南、具身数据百万至千万小时采购量级；Mercor承包商薪资清零事件显示训练平台结算可靠性风险；OpenAI年封近1万选举干预账号、哈萨克斯坦拟把SIM补换纳入银行反诈信号。",
+          "2026-12-19补充：电商UCP扩散（WooCommerce 11.4新店默认开启AI购物、Google UCP结账进YouTube Ads全量且Shopify扩至美加澳合格商家），独立站门槛转为feed与UCP接入、结账仍在商家侧；基础设施三变：QVAC Grid开源推理引擎宣称吞吐高于vLLM/SGLang（厂商自测）、GPU长租预付款升至40%-50%抬高转售现金门槛、韩国实际训练授权合同约4倍书价远低于协会30-50倍指引；开源赞助结算风险证伪自动到账假设（GitHub Sponsors手续费倒置bug已修复、手动打款滞留超60天案例）。"
         ]
       }
     ]
@@ -525,7 +529,8 @@ const sections = [
           "2026-12-18：纽约陪伴机器人法S9051B（拟人化限制+年龄保证+最高2.5万美元/次罚金）2027-01-01生效；美国App Store探查6款陪伴应用已下架、在架均未满足2027-01-12苹果18+申报截止，年龄验证与分级合规成本继续上升。",
           "2026-12-15至17执法/政策信号：西班牙破获AI克隆律师脸声移民诈骗（300+潜在受害者、约299欧元/人、7万欧元以上流水）；工信部部署电话卡入网风控、高风险账号清理与APP/云监管，接码养号与云托管风险面扩至全链。只记信号。",
           "2026-12-18无审核信号：Mistral 5开放权重24小时内23个去拒绝衍生版，托管API无审核溢价约43%-100%形成锚点；但其Ecosystem许可要求MaaS另签商业许可，第三方无审核API有许可追索风险。只记机制成本风险。",
-          "2026-12-19：印度NCPCR草案拟13-15岁禁用AI聊天/陪伴且年龄未核验默认最严档、多信号年龄估计；DeepSeek V4.1 Flash无拒答版单台DGX Spark可跑但许可证禁第三方托管推理，私有化门槛下移而托管API授权切分。只记机制成本风险。"
+          "2026-12-19：印度NCPCR草案拟13-15岁禁用AI聊天/陪伴且年龄未核验默认最严档、多信号年龄估计；DeepSeek V4.1 Flash无拒答版单台DGX Spark可跑但许可证禁第三方托管推理，私有化门槛下移而托管API授权切分。只记机制成本风险。",
+          "2026-12-19：Muse Glimmer 1.5 30B发布日即有去拒绝版与0.15/0.60美元每百万token托管API（C级厂商自测），新基座去对齐时滞继续压缩至当天；美国众议院民主党AI Bill of Rights框架拟禁未成年人AI角色陪伴并含AI token费，属非约束性联邦监管信号。只记机制成本风险。"
         ]
       },
       {

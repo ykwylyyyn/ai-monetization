@@ -1,5 +1,5 @@
 const catalog = {
-  "updated": "2026-12-19",
+  "updated": "2026-12-22",
   "categories": [
     {
       "id": "guides-2",
@@ -167,6 +167,30 @@ const catalog = {
           "url": "https://solooperatorstack.com/blog/claude-api-no-free-tier-no-trial-credits-5-dollar-minimum-prototype-budget",
           "grade": "B",
           "note": "新增：官方FAQ明示无免费层、无自助试用、新账号不含免费额度；替代为Console最低买5美元，或Max/Ultra/Team订阅月度API额度（100/200美元等，周期末过期不结转），或企业销售试用。单作者引官方FAQ与存档对比，无官方公告、确切生效日未知。独立开发者内容站流量。免费额度头部渠道关闭，获客门槛从零卡变为先绑卡充值。"
+        },
+        {
+          "title": "跑付结算价上调0.4元与美国BLADE蒸馏黑名单法案：量序云自述15万请求/分钟",
+          "author": "TokenHeart（媒体调查）",
+          "date": "2026-12-21",
+          "url": "https://www.tokenheart.ai/article/us-model-distillation-blacklist-ai-paofu-account-trade",
+          "grade": "A/B",
+          "note": "新增：量序云12-20起新接入账号各档结算价上调0.4元，自述任务规模15万请求/分钟、70亿token/分钟、账号平均存活约11小时并警告勿囤号，规模与结算未独立验证；美国参议院通过S.6088含BLADE条款，拟将大规模恶意蒸馏及假账号网络供应方纳入实体清单/资产冻结评估，截至12-21未成法。结算价短期上行与执法风险同步升级。商业利益：未披露与平台利益关系。"
+        },
+        {
+          "title": "Claude假期用量上限最高翻倍（12-21至1-03），Sonnet 5.6成Free默认",
+          "author": "Anthropic（官方）",
+          "date": "2026-12-21",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "grade": "A",
+          "note": "新增：符合条件的付费套餐12-21至2027-01-03用量上限最高2倍，临时抬高订阅额度单位价值、期满回落；Sonnet 5.6同价并成为Free默认模型，免费层价值上移。商业利益：官方发布。"
+        },
+        {
+          "title": "Codex全员额度重置至100%，Skydive扩至Plus每周免费60分钟",
+          "author": "All Agent百科（资讯汇总）",
+          "date": "2026-12-20",
+          "url": "https://www.allagent.wiki/blog/ai-freebies-20261220/",
+          "grade": "B",
+          "note": "新增：Codex额度12-20 06:21（北京）全员重置；Skydive扩至Plus/Business Standard，每周免费60分钟不计常规额度，至2027-01-03，不含欧洲经济区/英国/瑞士。二手汇总引OpenAI负责人发帖。商业利益：资讯站，未披露推广利益。"
         }
       ],
       "notes": []
@@ -366,6 +390,22 @@ const catalog = {
           "url": "https://docs.novig.com/taker-rebate-program",
           "grade": "A",
           "note": "新增点：赛前/期货返佣由5%/10%/15%升至33%/40%/50%，Live与Parlay升至15%/20%/25%；门槛为近30天Effective Volume达10万/100万/1000万美元，由月结改每日现金返还，条款固定至2027-12-31（变更须CFTC备案）。局限：21岁以上且辖区受限，刷量套档可被处置，返佣率不等于净收益。商业利益：平台自身获客与流动性激励。"
+        },
+        {
+          "title": "Polymarket US非体育合约扩容：FDA批准/干旱/国会投票最早12-21上市",
+          "author": "CFTC备案，CoinStats报道",
+          "date": "2026-12-17备案，2026-12-21最早上市",
+          "url": "https://www.cftc.gov/IndustryOversight/IndustryFilings/TradingOrganizationProducts/70383",
+          "grade": "A",
+          "note": "新增：非体育类别扩容进入上市窗口，与12-16提出的临床试验/FDA合约禁令法案（未成法）对冲，医疗类预测市场渠道短期打开、立法风险并存。商业利益：备案为官方文件。"
+        },
+        {
+          "title": "Kalshi组合险式退款与Klear接受USDC保证金：combo期望值与做市资金门槛变化",
+          "author": "PredictionMarketPulse（行业通讯）",
+          "date": "2026-12-21报道",
+          "url": "https://predictionmarketpulse.substack.com/p/pmp-weekly-december-21-2026",
+          "grade": "A/B",
+          "note": "新增：5腿以上体育combo恰错1腿退还买入价（不含费），每日上限25美元、限1次、仅自清算会员、须赛前买入持有至结算，运行至2027-06-01，生效不早于12-24；Klear拟接受USDC作初始保证金（2.5%折扣、最多覆盖50%、全会员上限5亿美元，变动保证金仍须美元）。媒体摘要CFTC备案与清算所规则。商业利益：通讯订阅。"
         }
       ],
       "notes": []
@@ -781,6 +821,14 @@ const catalog = {
           "url": "https://news.qq.com/rain/a/20261215A05QME00?app=news&id=20261215A05QME00&path=a&redirect_pc=1&suid=",
           "grade": "B",
           "note": "新增点：面向仿真人/2D/3D对话剧七品类，入围每部2万元、爆款奖5部各50万元、金奖15部各10万元，可叠加单部最高52万元；征稿2026-12-01至2027-02-28，AI剧预检前置字幕/广告植入/肖像版权检查。局限：行业媒体转官方月报，未见抖音官方原文，金额为平台宣称上限非普遍收益。商业利益：行业媒体，无直接卖课证据。"
+        },
+        {
+          "title": "纽约FAIR News Act被否决：AI新闻强制标识与罚款未生效",
+          "author": "纽约州立法记录，New York Focus/Bloomberg Law报道",
+          "date": "2026-12-19否决",
+          "url": "https://nysfocus.com/interactives/2026-veto-watch/bills/S8451/",
+          "grade": "A",
+          "note": "新增：原法案要求AI实质创作新闻顶部显著标识、音频口头标识，罚款首次1000美元后续5000美元；州长以定义过宽否决，该州级义务未新增，平台自身AI标识规则不变。商业利益：出版商团体曾反对。"
         }
       ],
       "notes": []
@@ -955,6 +1003,38 @@ const catalog = {
           "url": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
           "grade": "A",
           "note": "新增点：UCP结账在美国YouTube Ads（手机与TV、Demand Gen/Performance Max、Merchant Center feed、Google Pay不离视频）全量；Shopify在Google的UCP结账扩至美国/加拿大/澳大利亚全部合格商家，PayPal与WooCommerce将接入。内容广告与电商结账打通，商家门槛转为feed质量与UCP接入。局限：地区与合格条件受限，佣金口径以各平台后台为准。商业利益：Google官方推广UCP。"
+        },
+        {
+          "title": "Amazon首次向外部AI购物Agent开放目录：Instinct推荐、结账留Amazon",
+          "author": "Reuters（报Amazon/Instinct公告）",
+          "date": "2026-12-21",
+          "url": "https://www.reuters.com/legal/litigation/amazon-partners-with-ai-assistant-instinct-rare-opening-outside-agents-2026-12-21/",
+          "grade": "A",
+          "note": "新增：此前封禁Meta Muse、起诉Perplexity代购物，本次经Shopping MCP让Instinct在iMessage/RCS内推荐美国站商品、无需绑定账号，点击回Amazon结账；形成外部Agent获客加平台保留结账会员广告的新模板。财务条款未披露，推荐可含赞助商品。商业利益：双方均为交易方。"
+        },
+        {
+          "title": "Razorpay ACE聚合5000+印度品牌一键接入ChatGPT/Claude/Grok",
+          "author": "Razorpay（官方文档）",
+          "date": "2026-12-21发布",
+          "url": "https://merchants.agent.razorpay.com/",
+          "grade": "A/B",
+          "note": "新增：单一MCP集成目录/实时价/库存/结账/支付，覆盖5000+品牌（公司自述未审计），多品牌合并购物车一次UPI付款但每笔仍需输PIN；中小品牌不必逐个谈接入，支付服务商成Agent购物聚合层，佣金未公开。商业利益：Razorpay收取支付/平台费用。"
+        },
+        {
+          "title": "Meta在以色列恢复WhatsApp第三方Agent Instinct约一年",
+          "author": "Annan​im News转述以色列竞争管理局/Geektime",
+          "date": "2026-12-20达成，12-21恢复",
+          "url": "https://news.annanim.ai/en/news/2026-12-20-meta-restores-instinct-whatsapp-israel/",
+          "grade": "B",
+          "note": "新增：Meta 12-14封禁第三方通用Agent后经临时禁令同意恢复约一年，监管调查继续；WhatsApp Agent渠道可被监管辖区迫使开放，客服/购物Agent须按辖区评估封禁与恢复风险。未见Meta官方声明。商业利益：Meta自有Muse与第三方直接竞争。"
+        },
+        {
+          "title": "印度Agentic Commerce公司Flash AI关停：1300万用户仍无法变现",
+          "author": "Inc42（报创始人公告）",
+          "date": "2026-12-21报道",
+          "url": "https://inc42.com/buzz/blume-backed-flash-ai-to-shut-down-after-failing-to-raise-fresh-capital/",
+          "grade": "B",
+          "note": "新增：累计融资1250万美元、自述1300万用户后因无法融资/变现关停，创始人判断印度Agentic Commerce距主流至少2年；与Razorpay聚合扩张对照，独立导购Agent单位经济仍脆弱。用户数未审计。商业利益：创始人复盘。"
         }
       ],
       "notes": []
@@ -1138,6 +1218,22 @@ const catalog = {
           "url": "https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/",
           "grade": "A",
           "note": "新增：Base AI随云订阅免费且2027-01起大幅扩张，Premium按AI Units（标准动作0.02、进阶0.05 Units，Joule for Consultants 35 Units/人/月，年购共享池12个月过期，新客户可领500 Units）；自建Agent设计测试免费、生产运行免费期2026-12-31结束，2027-01-01起按资源收费。AI Unit现金单价不公开。SAP官方推广。ERP巨头三层拆分计费与硬截止日影响自建成本测算。"
+        },
+        {
+          "title": "Kaiser约2.5万名护士因AI合同保护罢工：医疗AI部署新增劳工门槛",
+          "author": "Becker's Hospital Review（引CNA/NNU公告）",
+          "date": "2026-12-21开始",
+          "url": "https://www.beckershospitalreview.com/hr/25000-kaiser-nurses-begin-strike-over-ai-6-things-to-know/",
+          "grade": "A",
+          "note": "新增：加州22家机构护士要求合同写入可拒绝不安全AI、限制AI致害责任、数据保护与使用告知；医疗AI销售门槛从技术合规扩到劳工合同、责任分配与一线否决权。商业利益：工会与雇主立场对立。"
+        },
+        {
+          "title": "纽约企业AI用工年度报告法案被否决",
+          "author": "纽约州立法记录，New York Focus/Bloomberg Law报道",
+          "date": "2026-12-19否决",
+          "url": "https://nysfocus.com/interactives/2026-veto-watch/bills/A9581/",
+          "grade": "A",
+          "note": "新增：原法案要求50人以上企业每年报告AI致裁员/工时变化，违规最高500美元/天；以自报数据不可靠否决，纽约暂无此披露成本，加州2027-01-01起Cal-WARN仍需说明AI因素。商业利益：企业团体反对。"
         }
       ],
       "notes": []
@@ -1312,6 +1408,38 @@ const catalog = {
           "url": "https://www.joongang.co.kr/article/25488317",
           "grade": "A",
           "note": "新增点：合同价为电子书定价x70%x8册、约合纸书定价4倍，远低于韩国出版协会K-Pub Data的30-50倍指引；打包训练权、750字文本展示权、3分钟音频权，含禁止猜测海外实际买家、不得要求删除已完成训练等条款。数据授权实际成交价与指引价裂口扩大，卖方议价与权利打包成关键。商业利益：Woongjin Booxen为交易中间商，报道无卖课代理利益。"
+        },
+        {
+          "title": "micro1逾1亿美元收购OpenHands：开发者以交互数据换额度",
+          "author": "micro1官方公告，Inc.报道",
+          "date": "2026-12-21",
+          "url": "https://www.micro1.ai/blog/micro1-acquires-openhands",
+          "grade": "A",
+          "note": "新增：训练数据供应商收购开源编码Agent平台，交易逾1亿美元含留任包；开发者/企业自愿贡献编码交互数据换额度或补贴（报道称获批者100美元额度），数据供给门槛由雇专家转向掌握工具入口加opt-in授权。交割日未披露。商业利益：双方为交易方。"
+        },
+        {
+          "title": "Attain消费交易数据进Exa Connect：数据集按查询向Agent出售",
+          "author": "Attain/GlobeNewswire（官方公告）",
+          "date": "2026-12-21",
+          "url": "https://www.globenewswire.com/news-release/2026/12/21/3425195/0/en/attain-brings-real-time-consumer-purchase-data-to-exa-putting-what-people-actually-buy-inside-the-search-ai-agents-already-use.html",
+          "grade": "A",
+          "note": "新增：逾1500万美国消费者授权面板日更购买数据经MCP接入Exa，Agent同次查询得网页结果与消费趋势；数据集销售由整库授权转向API/MCP按查询分发，单价分成未披露。面板规模为自述。商业利益：双方为合作方。"
+        },
+        {
+          "title": "Exascale伙伴持有硬件模式：SUNON出资820万美元B300集群、运营商转售算力",
+          "author": "Exascale/GlobeNewswire（上市公司公告）",
+          "date": "2026-12-21宣布",
+          "url": "https://www.morningstar.com/news/globe-newswire/9899803/exascale-and-sunon-establish-partner-owned-model-with-82-million-nvidia-b300-cluster-contract",
+          "grade": "A",
+          "note": "新增：SUNON全额出资持有96张B300 GPU，Exascale部署运维36个月并反向购买算力使用权经GPU Cloud转售；云厂商把硬件资本开支转移给伙伴、保留运营与渠道。集群待安装，利用率分成未披露。商业利益：双方为交易方。"
+        },
+        {
+          "title": "OpenRouter开源模型默认价宿主轮换剧烈波动：默认路由账单可漂移数倍",
+          "author": "Christopher Ort/i10X News（数据审计）",
+          "date": "2026-12-19核查",
+          "url": "https://i10x.ai/news/openrouter-api-pricing-143-swings-open-weight-models-15-days",
+          "grade": "B",
+          "note": "新增：12-04至19日516模型快照中开源/多宿主模型143次单日波动≥20%、闭源前沿0次；DeepSeek V4.1 Flash默认输入价0.034跳至0.15美元/百万token而最便宜宿主仍0.02，属默认宿主轮换非厂商调价。聚合成本须锁宿主或设价格上限。商业利益：开发者工具读者站。"
         }
       ],
       "notes": []
@@ -1453,6 +1581,14 @@ const catalog = {
           "url": "https://dii.lovable.app/news/sitch-to-shut-ai-matchmaking-app-end-of-2026",
           "grade": "A",
           "note": "新增点：按次付费AI撮合失效样本。运营约2年、扩至5城，母公司据报融资900万美元；原价90美元/3次、125美元/5次、160美元/8次匹配，2026年3月停售匹配包转freemium/订阅、近期转免费，仍宣布年底关闭并导流另一婚恋应用Juno。高客单按次收费到免费均未能支撑获客与撮合密度。局限：关停原因、付费用户处置与数据迁移未公布，融资额未审计。商业利益：Juno导流对价未披露。"
+        },
+        {
+          "title": "Character.AI破产出售47州协议：成人聊天默认隔离、三年不确认即删除",
+          "author": "北卡罗来纳州总检察长办公室/EIN Presswire",
+          "date": "2026-12-21",
+          "url": "https://www.einpresswire.com/article/964131798/attorney-general-jeff-jackson-secures-major-protections-for-kids-data-in-character-ai-bankruptcy",
+          "grade": "A",
+          "note": "新增（深挖）：收购方除禁转未成年数据外，成人聊天单独存储、明确opt-in才可继续、拒绝或三年不回应永久删除；不得转移自称治疗师/医生/律师/财务顾问记录并下架冒充机器人，禁售敏感数据与画像广告。待破产法院最终批准。商业利益：执法机关发布。"
         }
       ],
       "notes": []
@@ -1610,6 +1746,22 @@ const catalog = {
           "url": "https://finance.sina.cn/2026-12-17/detail-inkekxkf7376819.d.html",
           "grade": "B",
           "note": "新增：头部机器人公司2027拟采购百万甚至千万小时级数据，一线厂商数十万至百万小时级，真机遥操+UMI为主，无本体采集硬件已规模化批量交付，真机采集单位小时成本数百元。采购量级非已签合同验收量，单价毛利未披露。上市公司投资者关系叙事。行业级需求量级与采集硬件交付状态成本锚。"
+        },
+        {
+          "title": "儿童手表强标GB 46859-2025临近实施：AI问答限人工审核固定知识库",
+          "author": "信息时报报道，国家标准平台核对",
+          "date": "2026-12-20报道，2027-01-01实施",
+          "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=BE01E81598A96AF64B885B0FED3B2DFB&refer=outter",
+          "grade": "A/B",
+          "note": "新增：具备语音问答的儿童手表须基于人工审核固定知识库作答、网络内容逐条审核、超范围拒答，禁利用儿童个人信息自动化营销；开放式大模型直连儿童硬件合规空间收窄，审核与家长控制成准入成本。AI条款细节为媒体转述。商业利益：报道涉厂商现状。"
+        },
+        {
+          "title": "AI硬件24个月订阅成本审计：平均标价318美元、两年Pro总成本404美元",
+          "author": "AIHardwareDB（价格审计）",
+          "date": "2026-12-21复核",
+          "url": "https://aihardwaredb.com/reports/ai-hardware-cost-index/",
+          "grade": "B",
+          "note": "新增：审计38款中33款在售，云转写/遥测会员使两年成本增加50%至550%以上，录音设备订阅暴露最高、眼镜与桌面陪伴机器人多一次性收费。样本与Pro档定义由站点自定。商业利益：站点有导购入口。"
         }
       ],
       "notes": []
@@ -2161,6 +2313,14 @@ const catalog = {
           "url": "https://rollcall.com/2026/12/16/jeffries-unveils-democrats-ai-bill-of-rights-framework?source=newscura",
           "grade": "A",
           "note": "新增点：10点框架含禁止未成年人AI角色陪伴、前沿模型部署前强制审查、可减速/暂停/关闭模型、AI token费；拟2027-01-03新国会初以决议表决。局限：非约束性框架，无年龄验证方法与数据保护细则，后续立法仍需参议院60票与总统签署，非已生效规则。商业利益：Roll Call无商业利益。只记监管信号。"
+        },
+        {
+          "title": "Tuuf LLM Scanner v0.2.0：不下载扫模板注入，9例恶意模型3例仍在线",
+          "author": "OrhanOztas/Hugging Face（工具仓库）",
+          "date": "2026-12-20发布v0.2.0",
+          "url": "https://huggingface.co/OrhanOztas/tuuf-llm-scanner",
+          "grade": "B",
+          "note": "新增：扫chat template注入/隐藏字符/默认system prompt/pickle/trust_remote_code；作者称12月扫约8.69万HF仓库与1.83万Ollama模型，确认9例真实恶意（含加载窃凭据、挖矿），3例12-20仍在线且HF曾标部分为safe。供应链风险面扩到模板/config。结论未经独立审计。商业利益：开源无付费，个人声誉。"
         }
       ],
       "notes": [

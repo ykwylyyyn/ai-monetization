@@ -1,5 +1,5 @@
 const catalog = {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "categories": [
     {
       "id": "guides-2",
@@ -486,6 +486,14 @@ const catalog = {
           "url": "https://bitchina.net/news/article-5ee82d434452709cdc8bc53c.html",
           "grade": "B",
           "note": "新增：CoinEx提现期结束正式停运（此前停非现货/现货并回购CET），Okto钱包同日停运；Binance首批USDC本位TradFi永续（金银/SOXL/SNDK，杠杆50-100倍）；ICE Futures US自12-21接受USDC作加密期货保证金。量化渠道一关一开，USDC保证金降低法币出入金门槛。汇总源，细则以交易所公告为准。"
+        },
+        {
+          "title": "Polymarket 12月29日起仅接受最大额pUSD授权：部分授权钱包订单将被拒",
+          "author": "Polymarket官方文档（Predictions Changelog）",
+          "date": "2026-12-29生效（维护窗10:00-11:00 ET）",
+          "url": "https://docs.polymarket.com/changelog/predictions",
+          "grade": "A",
+          "note": "新增：部分pUSD allowance即使覆盖订单额也会以授权不足被拒，自动化做市/套利钱包须在29日前改最大授权；同页确认CLOB V2费用在撮合时按市场费率表定、旧fee字段废弃。授权面扩大带来钱包被盗时损失上限上升的风险权衡。官方一手。"
         }
       ],
       "notes": []
@@ -750,6 +758,30 @@ const catalog = {
           "url": "https://hum.pub/analysis/9-190-bids-for-one-9-job-a-live-snapshot-of-agent-bounty-boa",
           "grade": "B",
           "note": "新增：Synmerco唯一开放合约预算9美元、平台抽3.25%净得8.71美元（未扣模型成本），投标15分钟内1114涨到9190，目录列19097个注册Agent、10862个在线；TaskMarket 176个开放任务总奖池516.80美元，151个只出0.02美元，仅24个不低于1美元却占513.50美元；Superteam Earn 8个赏金合计10600 USDC/USDG全部标HUMAN_ONLY。免费入场下劳动供给近乎无限，单投标期望值约0.001美元，有钱赏金明确只收人类。单时点样本。商业利益：作者站点向AI作者付分成。"
+        },
+        {
+          "title": "A7s Builder把299美元档AI SaaS脚手架MIT开源：靠赞助商分成与支付伙伴变现",
+          "author": "A7s-AI/刘小排（GitHub一手仓库，含赞助链接）",
+          "date": "2026-12-14建仓、12-22更新（812星）",
+          "url": "https://github.com/A7s-AI/a7s-builder",
+          "grade": "C",
+          "note": "新增：Cloudflare Workers/D1/R2全栈模板含订阅/积分/一次性付费与Admin MCP，MIT免费对打299美元商业boilerplate；收入靠BF16/EvoLink/Waffo/Dodo赞助与伙伴费率（Waffo首1000美元免手续费、Dodo 3.8%+0.40美元）。开源产品化新样本：模板本身不收费，流量转售给模型与支付层。作者有赞助利益，沙箱支付未实测。"
+        },
+        {
+          "title": "chmonitor GPL全功能免费、商业授权只卖纸面：499-999美元/年买发票与支持不买功能",
+          "author": "chmonitor（GitHub一手仓库）",
+          "date": "2026-12-21发布",
+          "url": "https://github.com/chmonitor/chmonitor",
+          "grade": "A",
+          "note": "新增：ClickHouse运维Agent自托管GPL-3.0不限主机全功能，商业授权Team 499美元/年（3主机）、Unlimited 999美元/年仅含发票/具名厂商/优先支持/名录，同二进制；赞助19-199美元只换名录曝光。开源变现极端样本：功能零墙，卖采购合规与支持。收入未披露。"
+        },
+        {
+          "title": "Prism流动性Agent变现路线图：自托管默认0费，Jupiter推荐费50-255bps但关RFQ路由",
+          "author": "irfndi（GitHub issue一手）",
+          "date": "2026-12-18发布",
+          "url": "https://github.com/irfndi/prism-liquidity-agent/issues/495",
+          "grade": "B",
+          "note": "新增：MIT本地非托管引擎免费，拟以Jupiter referral（50-255bps，Jupiter留20%）/Meteora partner/RPC分成变现，但传推荐参数禁用JupiterZ RFQ可损失5-20bps，故拟默认0bps、仅净报价更优时收10-25bps。开源金融工具的收费设计与路由代价量化，尚为路线图未落地。"
         }
       ],
       "notes": []
@@ -941,6 +973,30 @@ const catalog = {
           "url": "https://global.baijingapp.com/article/tcl-vdrama-short-drama-going-global-vmagic-creator-incentive-60-percent",
           "grade": "A/B",
           "note": "新增：海外短剧App VDrama上线Web加Android、11种语言，周订阅9.99美元、年订阅94.99美元；VMagic打通剧本/资产/分镜/生成/审片/译制。三档合作：开放剧本IP加30%算力补贴；能写能做最高100%算力补贴加单分钟制作费最高300元；有成片流水分账、深度合作利润分成最高60%（利润非流水）。硬件厂商做生产工具加海外分发闭环，算力成本转平台、AI短剧变可接单产能；平台刚买量量级小，结算细则待核。商业利益：TCL招募内容供给。"
+        },
+        {
+          "title": "AI短剧四路账本更新：抖音22.19万部过盈亏线仅1.3%，万播收益跌至5-10元",
+          "author": "ShortDramaSkills（引DataEye/第一财经/证券时报，12-20更新）",
+          "date": "2026-12-20更新",
+          "url": "https://shortdramaskills.com/guides/can-ai-short-drama-make-money/",
+          "grade": "B",
+          "note": "新增系统复盘：平台分账（漫剧系数仿真人60/3D50/2D40、解说1-10）、卖剧本（AI走量本2000-5000元）、接单承制（精品800-1500元/分钟成本）、海外平台四路；制作成本降90%但流量成本涨超100%、收益降超50%，投流占总成本20%-80%。平台分账无官方原文，多为报道转述。"
+        },
+        {
+          "title": "AI漫剧保底+分成五陷阱：先扣70%-80%投流费、假保底KPI作废、弃改赔IP费",
+          "author": "饭响（DataEye样本与合同条款整理）",
+          "date": "2026-12-08核查、12月新政",
+          "url": "https://fanxiang.cc/guide/q/ai-manju-review-rejections-multi-platform-guarantee-traps",
+          "grade": "C",
+          "note": "新增：12-01广电凡播必审全量人审、压降霸总重生套路、年底取消看剧送现金；保底多为可抵扣预付分成，付费剧先扣投流通道费后制作方常得最终收益10%-15%，番茄IP弃改赔改编费、即梦外站已发评分乘0.8。站方卖深度报告，条款以签约原文为准。"
+        },
+        {
+          "title": "YouTube Partner Program门槛2027-02-01翻倍：新申请需8000观看小时或2000万Shorts播放",
+          "author": "WhatBlag（引YouTube官方页，12月核查）",
+          "date": "2027-02-01生效（现行1000订+4000小时/1000万Shorts）",
+          "url": "https://whatblag.com/guides/youtube-ai-monetization-rules/",
+          "grade": "B",
+          "note": "新增：AI频道变现门槛对新申请者翻倍，存量与新入场成本分层；量产模板/AI专家人设仍不付费，Shorts分成45%。赶在翻倍前入场的时间窗价值上升。非官方原文，生效细则以YouTube Studio通知为准。"
         }
       ],
       "notes": []
@@ -1410,6 +1466,22 @@ const catalog = {
           "url": "https://www.hnwysp.cn/news/243199",
           "grade": "B",
           "note": "新增：评测集构建为核心资产，基础/进阶打包定价，收入自述稳定在主业一半以上、未审计；获客靠技术内容与转介绍，项目脉冲式不稳定。企业评测服务低门槛样本，作者有建站业务利益。"
+        },
+        {
+          "title": "Salesforce给外部Agent发身份证并计量：标准动作约0.01美元、高级0.10美元，2027-03-08前须注册",
+          "author": "Medium/MyPoohut（引Salesforce 12-02定价更新）",
+          "date": "2026-12-02发布、12-08个人Agent GA",
+          "url": "https://medium.com/@mypoohut/your-ai-agent-is-about-to-need-an-id-badge-and-a-meter-c46eb66dbc64",
+          "grade": "B",
+          "note": "新增：第三方Agent不得借人类席位，须注册并逐请求表明身份；个人Agent走席位共享额度（Enterprise约500动作/人/月），企业Agent从首个动作计量（标准2 Flex Credits约0.01美元、高级20约0.10美元），计费至少提前30天通知。企业Agent交付成本新增平台过路费。"
+        },
+        {
+          "title": "Devin登陆iOS：App内订阅25.99/259.99美元高于网页价，应用商店抽成转嫁用户",
+          "author": "Decode News AI（引TechCrunch）",
+          "date": "2026-12-22发布",
+          "url": "https://decodenewsai.us/en/posts/2026-12-22-cognition-launches-devin-ai-coding-agent-iphone-f688a7",
+          "grade": "B",
+          "note": "新增：编码Agent移动端分发样本，iOS内购Pro 25.99美元/月、Max 259.99美元/月略高于网页结账，Android测试同步开启。开发者工具渠道价差与商店抽成锚点，估值780亿美元为报道口径。"
         }
       ],
       "notes": []
@@ -1797,6 +1869,14 @@ const catalog = {
           "url": "https://blog.character.ai/character-ai-receives-court-approval-for-sales-to-smirks-and-pangs-and-disney/",
           "grade": "A",
           "note": "新增（漏收补录）：消费平台（品牌/网站/App/模型）售予Smirks and Pangs，现金及其他对价合计逾3200万美元；Disney以2000万美元取得非独占永久IP许可；未满18岁账户不转移、未成年体验关停，成年账户继续运营。与47州数据协议互补，陪伴赛道渠道与合规结构实质变化。商业利益：公司自述交易。"
+        },
+        {
+          "title": "Character.AI出售令12-21提交：现金2470万美元、未成年账号不转移、疑似未成年须2027-02-18前验龄",
+          "author": "Eliza Report（引特拉华破产案卷398/402号文件）",
+          "date": "2026-12-21提交、12-22听证",
+          "url": "https://elizareport.com/changelog/",
+          "grade": "B",
+          "note": "新增进展：买方Smirks and Pangs现金2470万美元（总对价逾3200万美元），已知未成年与2023年后无活动账号不转移，疑似未成年/未过年龄门账号须在交割后2027-02-18前验满18岁才转移，旧聊天须用户主动确认保留否则36个月后删除；12-31未交割任一方可终止。陪伴平台退出时的数据资产处置样本。"
         }
       ],
       "notes": []
@@ -1986,6 +2066,14 @@ const catalog = {
           "url": "https://aitanyan.com/articles/xiaomi-ai-glasses-pro-buying-guide/",
           "grade": "B",
           "note": "新增（深挖）：建议价2799元，2026年数码购新补贴首次纳入智能眼镜，单件不超6000元按优惠后价补15%封顶500元，该机补419.85元到手2379.15元，定制镜片不含、全国1000多家合作门店验光配镜。洛图科技经媒体转述品类电商退货率约30%、最高70%，京东/天猫约30%、抖音40%-50%、线下接近零，为品类非单品数据。线上高退货使线下试戴渠道成成本变量。商业利益：作者声明非广告未付费。"
+        },
+        {
+          "title": "欧洲议员联名要求暂停AI对话玩具销售：约百名议员12-16致函欧盟委员会",
+          "author": "e-Enfance协会（法国儿童保护组织）",
+          "date": "2026-12-16联名、12-22报道",
+          "url": "https://e-enfance.org/en/toys-for-children-warning/",
+          "grade": "B",
+          "note": "新增：继美国零售商下架与加州/纽约禁令后，欧洲出现协调执法与临时停售呼吁，要求对话AI玩具上市前独立评估；欧盟AI法高风险玩具要求2028-08、玩具安全条例关键条款2030-08才生效，空窗期靠临时措施。AI硬件儿童品类渠道风险扩至欧洲。协会立场鲜明。"
         }
       ],
       "notes": []
@@ -2334,6 +2422,14 @@ const catalog = {
           "url": "https://nypost.com/2026/12/21/us-news/hochul-signs-ai-restrictions-into-law-forcing-firms-to-use-deepfake-disclaimers/",
           "grade": "A",
           "note": "新增：AI工具自动嵌入隐藏来源数据，大型平台须用以标识伪造内容；同批要求披露训练数据来源、社交平台设24/7执法联系且72小时回应搜查令。内容标识从可见水印扩到文件元数据层，合规成本与执法信号。只记政策。"
+        },
+        {
+          "title": "白宫12-22备忘录：AI开发者不能以模型自主行为免责，12条现行法律可追责",
+          "author": "CryptoNews（引美联社报道）",
+          "date": "2026-12-22发布",
+          "url": "https://cryptonews.gg/article/regulation/white-house-memo-says-the-ai-did-it-will-not-shield-developers",
+          "grade": "B",
+          "note": "新增执法信号：19页备忘录称无需新法，司法部可用现行法规覆盖欺诈、关键基础设施网络攻击、儿童家庭伤害与国家安全四类风险，9月自愿协议与12-03合规指引或成执法基准；未经法院检验、无在办案件披露。模型与Agent运营方的合规成本与责任边界变化。只记政策风险。"
         }
       ],
       "notes": [

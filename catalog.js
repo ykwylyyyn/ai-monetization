@@ -199,6 +199,22 @@ const catalog = {
           "url": "https://news.czb.com/en/news/bb-384120",
           "grade": "B",
           "note": "新增：10-20以来交付2283个Claude账号，截至12-22封1044个；生存曲线估算7天存活72.5%、14天62.0%、30天45.7%，35.3%封号在前48小时，被封中位存活5天5小时；Pro封号率42.4%、Max 54.1%，越贵封得越多；70个申诉无一解封、官方与平台均不退款，未到期被封账号月费48460美元中35245美元（72.7%）未用浪费。按月存活率成品号有效成本约为标价2倍以上。证据局限：卖家自报未审计，逾70%样本交付不足30天，30天为曲线估算。商业利益：报告方卖账号/代购，有引导防封服务的利益。只记成本风险，不收购买渠道。"
+        },
+        {
+          "title": "Ideogram新用户免费层取消、加州2027起AI订阅征销售税：免费额度与地区价差再收紧",
+          "author": "Nuvatool价格追踪（官方页核查）；WhichAIToPay订阅变更表",
+          "date": "2026-12-21核查（Ideogram自2026-11-26生效）",
+          "url": "https://nuvatool.com/ai-pricing-changes",
+          "grade": "B",
+          "note": "新增：Ideogram新账号零免费额度（旧号保留30/周），付费按量10美元起或订阅16美元/月年付；加州2027-01-01起对加州账单地址AI订阅加销售税。主流Plus/Pro标价自11-06未变。免费试用套利与免税州地址价差的合规风险上升；追踪站无厂商利益披露，税则以官方为准。"
+        },
+        {
+          "title": "Claude Opus/Sonnet 5.6同价发布：API价不变、付费额度假期最高翻倍至1月3日",
+          "author": "AI Factor News（引Anthropic发布条款）",
+          "date": "2026-12-21发布、12-22更新",
+          "url": "https://aifactornews.com/stories/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-unchanged-prices-and-halves",
+          "grade": "B",
+          "note": "新增：Opus 5.6为4/20美元、Sonnet 5.6为2/10美元每百万token与前代同价，Sonnet成免费档默认；Pro/Max/Ultra/Team等用量至2027-01-03按半价计（有效额度最高2倍），API与免费档不含。转售/合租的单位额度成本短期下降但到期回升，勿按假期额度定长期价。"
         }
       ],
       "notes": []
@@ -446,6 +462,30 @@ const catalog = {
           "url": "https://www.chaincatcher.com/en/article/2314526",
           "grade": "A",
           "note": "新增：原AgentHub更名AI Connect进入ChatGPT Plugin市场，不登录Bitget账号即可自然语言查加密行情、合约指标、美股研究、情绪与新闻并同对话对比。投研数据分发从自有站/MCP扩到ChatGPT插件货架且免登录，卖数据/信号者面临交易所免费送同类数据挤压。功能效果未经独立验证。商业利益：交易所获客分发。"
+        },
+        {
+          "title": "PolyBot开源预测市场Agent框架：MCP只提案、人工批准，实盘因Polymarket CLOB V2迁移被阻断",
+          "author": "cryptuon（GitHub一手仓库）",
+          "date": "2026-12更新（alpha）",
+          "url": "https://github.com/cryptuon/polybot",
+          "grade": "A",
+          "note": "新增：10策略默认影子/纸面交易，Agent不能自批实盘；Polymarket归档旧py-clob-client后实盘下单不可用，Kalshi/Opinion仅桩。开源项目改变可行性判断：预测市场Agent工具成熟度仍在纸面层，卖策略/托管前须核CLOB V2迁移。无代币。"
+        },
+        {
+          "title": "Kairos四venue预测市场API：Kalshi官方MCP只读、跨所同名市场55.3%结果命名不一致",
+          "author": "Kairos（厂商博客，C级利益）",
+          "date": "2026-12-14前后发布、12-22核查",
+          "url": "https://kairos.trade/blog/how-to-trade-prediction-markets-with-ai-agents",
+          "grade": "C",
+          "note": "新增锚点：一个API接Kalshi/Polymarket/Predict.fun/Hyperliquid，行情API免key 120次/分；1382个匹配市场中55.3%至少一所结果命名不同，跨所套利先过名称映射。厂商卖API，数据自测未审计。"
+        },
+        {
+          "title": "CoinEx 12月22日停运、Binance上线USDC本位TradFi永续、ICE接受USDC期货保证金",
+          "author": "比特中国一周预告（汇总交易所公告）",
+          "date": "2026-12-21至22生效",
+          "url": "https://bitchina.net/news/article-5ee82d434452709cdc8bc53c.html",
+          "grade": "B",
+          "note": "新增：CoinEx提现期结束正式停运（此前停非现货/现货并回购CET），Okto钱包同日停运；Binance首批USDC本位TradFi永续（金银/SOXL/SNDK，杠杆50-100倍）；ICE Futures US自12-21接受USDC作加密期货保证金。量化渠道一关一开，USDC保证金降低法币出入金门槛。汇总源，细则以交易所公告为准。"
         }
       ],
       "notes": []
@@ -1047,10 +1087,10 @@ const catalog = {
         {
           "title": "Stripe测试购物Agent佣金：商家预先同意付推荐费",
           "author": "Yueqi Yang（The Information，付费媒体；公开摘要经Bluesky/X）",
-          "date": "2026-12-18 22:00上海",
+          "date": "2026-12-18首报、12-22补充",
           "url": "https://bsky.app/profile/theinformation.com/post/3n4xcrhfs6g2d",
           "grade": "A",
-          "note": "新增：Stripe预览功能让AI购物Agent对带来的购买收referral fee，商家须opt-in并预先同意费率，尚未广泛发布。仅标题摘要公开，费率/归因窗口/退货扣回未知，Stripe未发官方公告。订阅媒体无Stripe利益披露。首个主流支付商把Agent导购佣金做成标准结算层，与Shopify零佣金路线对照。"
+          "note": "新增：Stripe预览功能让AI购物Agent对带来的购买收referral fee，商家须opt-in并预先同意费率，尚未广泛发布。仅标题摘要公开，费率/归因窗口/退货扣回未知，Stripe未发官方公告。订阅媒体无Stripe利益披露。首个主流支付商把Agent导购佣金做成标准结算层，与Shopify零佣金路线对照。 2026-12-22补充（Pivot News引Shopifreaks/Stripe文档）：私有预览、商家与Agent自谈费率最高50%，经Wix/WooCommerce/BigCommerce/Squarespace推出，退货/拒付佣金不自动退回须私下结算；对照Shopify Promoted Placements基础0.3%。"
         },
         {
           "title": "Kakao Kanana Business Connect：KakaoTalk内Agent推荐-下单-KakaoPay支付，暂无Agent附加费",
@@ -1123,6 +1163,14 @@ const catalog = {
           "url": "https://marketplacefeescalculator.com/fees/fee-changes/",
           "grade": "B",
           "note": "新增：临时档仅对超过1500/3000/4500美元类目门槛部分收2.9%，无延期公告，2027-01-01起全额按5%或6%；例6%类目门槛3000美元的5000美元订单佣金238→300美元。与已在册保证金翻倍是不同成本项，直接改变高价品毛利。证据局限：第三方追踪援引官方页，未直接打开官方页复核。商业利益：追踪站导流费用计算器。"
+        },
+        {
+          "title": "TikTok Shop联合执法：达人违规连带卖家、佣金冻结、30天申诉窗",
+          "author": "The CODEW平台观察（引BXTData）",
+          "date": "2026-12-14政策更新、12-22报道",
+          "url": "https://www.thecodew.com/2026/12/internet-digital-platforms-watch-december-21-2026.html",
+          "grade": "B",
+          "note": "新增：关联达人违规可触发卖家账号执法，案件期间佣金可冻结，申诉窗30个自然日。达人带货/AI素材代运营的风险从达人侧传导至卖家结算，选达人须加合规审查。非官方原文，二手汇总。"
         }
       ],
       "notes": []
@@ -1346,6 +1394,22 @@ const catalog = {
           "url": "https://legalai-review.com/news/atlasai_adds_tax_research_agent_drafting_cited_memos",
           "grade": "B",
           "note": "新增（深挖）：读Internal Revenue Code与财政部法规、检索税务法院等判例，产出带引用研究memo并列缺失事实；1份memo扣80 credits，新workspace送200 credits约2.5份。法务财税从按坐席转向按交付物计量，但credits单价未披露，成本锚点不完整。商业利益：AtlasAI获客。"
+        },
+        {
+          "title": "企业Agent同量客服账单差13倍：25000会话/月从3800到50000美元，计费单位决定成本",
+          "author": "AI Agents Info（12-20逐家官方价核查）",
+          "date": "2026-12-20核查",
+          "url": "https://www.aiagentsinfo.com/research/enterprise-ai-agent-pricing-compared-december-2026",
+          "grade": "B",
+          "note": "新增：Copilot Studio积分包3800美元、Agentforce Flex 7500、Fin 9900-17325、Agentforce按会话50000美元（同为25000会话）；按会话2美元仅在每会话超20动作时划算；微软积分包2027-01-01涨价。企业服务报价须先选计费单位再比价。测算假设公开，实际以合同为准。"
+        },
+        {
+          "title": "大模型评测/选型副业复盘：单项目几千至一万多元、月接1-2单，硬件投入不到5000元",
+          "author": "华诺云谱（博客实操复盘）",
+          "date": "2026-12-22发布",
+          "url": "https://www.hnwysp.cn/news/243199",
+          "grade": "B",
+          "note": "新增：评测集构建为核心资产，基础/进阶打包定价，收入自述稳定在主业一半以上、未审计；获客靠技术内容与转介绍，项目脉冲式不稳定。企业评测服务低门槛样本，作者有建站业务利益。"
         }
       ],
       "notes": []
@@ -1568,6 +1632,14 @@ const catalog = {
           "url": "https://openrouter.ai/subquadratic/subq-snap-1.3",
           "grade": "A",
           "note": "新增：不生成文本、只对结构化状态打分选动作（选工具/路由工单），走Decisions API而非chat接口；输入0.02美元/百万token、输出免费、图像0.04美元/百万、缓存读0.02。API聚合层出现按决策而非按生成计费新品类，单价比通用LLM低两个数量级。商业利益：模型方卖API。"
+        },
+        {
+          "title": "Novita 12月22日价：RTX 4090时租0.33美元、Spot 0.17，停机仍付磁盘7天删数据",
+          "author": "Aliteq（控制台实读，含推荐链接C级）",
+          "date": "2026-12-22核查",
+          "url": "https://aliteq.com/novita-ai-pricing",
+          "grade": "C",
+          "note": "新增锚点：4090按秒计费0.33美元/时、月222.10，6000 Ada 0.77/时；镜像拉取即计费、60GB外磁盘0.005美元/GB/天、停机7天删数据、充值须超10美元且费用不退。GPU转售/自托管成本锚，作者赚推荐分成。"
         }
       ],
       "notes": []
@@ -2087,6 +2159,14 @@ const catalog = {
           "url": "https://aitrainer.work/news/ai-training-contractor-status-settlements-2026",
           "grade": "A/B",
           "note": "新增：Scale 1250万美元（2026-10-30终局批准，扣除后约764.9万美元分给约15333人，预计2027-01-13前支票）；Mercor 695万美元（终局听证2027-05-24）；Surge/DataAnnotation 645万美元（约7694人，听证2027-03-05，退出截止2027-01-23）。三案均未就雇员/承包商身份实体裁决，均自动付款。用工身份成训练平台存量成本与未来听证日历。商业利益：评测导流站。"
+        },
+        {
+          "title": "训练平台12月22日活岗与标价快照：micro1/Mercor/DataAnnotation中位70-125美元/时",
+          "author": "GroundBinary（公开岗位数据）",
+          "date": "2026-12-22快照",
+          "url": "https://groundbinary.com/guides/mercor-vs-micro1-vs-alignerr-vs-dataannotation",
+          "grade": "B",
+          "note": "新增：活岗micro1 298、Mercor 245、DataAnnotation 157，典型标价50-170美元/时，中位70-125；Mercor AI面试+Persona核验、Stripe/Wise周结首付扣7天。标价非实际收入，岗位量日变；数据站商业模式未明示。"
         }
       ],
       "notes": []
@@ -2246,6 +2326,14 @@ const catalog = {
           "url": "http://news.owlting.com/articles/1512663",
           "grade": "A",
           "note": "新增：桃园地检署起诉15人，指控2026年5-9月冒用他人资料并用生成式AI伪造户籍/亲属关系/结婚证书/传染病诊断证明，每件收新台币8万至10万元，10人获准羁押，检方建议各次犯行量处10个月以上徒刑。起诉指控尚未判决。只记价格信号与执法进度，不收操作方案。商业利益：媒体流量。"
+        },
+        {
+          "title": "纽约Digital Content Provenance Act签署：AI生成内容须嵌来源元数据、大平台须据此标识",
+          "author": "New York Post（媒体报道）",
+          "date": "2026-12-20签署、12-21报道",
+          "url": "https://nypost.com/2026/12/21/us-news/hochul-signs-ai-restrictions-into-law-forcing-firms-to-use-deepfake-disclaimers/",
+          "grade": "A",
+          "note": "新增：AI工具自动嵌入隐藏来源数据，大型平台须用以标识伪造内容；同批要求披露训练数据来源、社交平台设24/7执法联系且72小时回应搜查令。内容标识从可见水印扩到文件元数据层，合规成本与执法信号。只记政策。"
         }
       ],
       "notes": [
@@ -2521,6 +2609,14 @@ const catalog = {
           "url": "https://www.aibotchatting.com/news/chai-kindroid-nomi-changes-december-2026/",
           "grade": "B",
           "note": "新增：Chai对纽约全部用户和网页全部用户启用Persona年龄验证（自拍估计或政府照片ID），创始人称过滤扩大且验证不解除过滤，iOS App自10-22不在App Store、新用户只能走网页全量验证；Kindroid对新注册iOS/Android账号默认隐藏露骨性文本，须网页开启一次，裸露图片App内仍阻断。同一服务App与网页显示尺度不同的合规结构。商业利益：评测站流量/联盟可能。只记合规结构。"
+        },
+        {
+          "title": "Qwen4-35B-A3B去拒绝GGUF双模式复测：124题拒答3/0，12.9GB档12月20日新增",
+          "author": "Me-Daniel（Hugging Face一手模型卡）",
+          "date": "2026-12-20更新",
+          "url": "https://huggingface.co/Me-Daniel/Qwen4-35B-A3B-abliterated-GGUF",
+          "grade": "B",
+          "note": "新增：混合去对齐同时处理思考开/关两条拒答方向，9.7-20GB四档适配16-24GB设备，人工读124留出题拒答0-6（原版120+）；Heretic作者已告别归档。私有化部署门槛与质量证据更新，自测未独立复现。只记机制成本风险。"
         }
       ],
       "notes": [

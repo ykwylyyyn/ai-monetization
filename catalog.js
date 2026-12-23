@@ -215,6 +215,14 @@ const catalog = {
           "url": "https://aifactornews.com/stories/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-unchanged-prices-and-halves",
           "grade": "B",
           "note": "新增：Opus 5.6为4/20美元、Sonnet 5.6为2/10美元每百万token与前代同价，Sonnet成免费档默认；Pro/Max/Ultra/Team等用量至2027-01-03按半价计（有效额度最高2倍），API与免费档不含。转售/合租的单位额度成本短期下降但到期回升，勿按假期额度定长期价。"
+        },
+        {
+          "title": "DeCard万事达卡计划2026-12-31终止：Visa与企业卡继续，自动续费绑卡须迁移",
+          "author": "DeCard官方站横幅（DCS Card Centre）",
+          "date": "2026-12-04公告、12-31生效",
+          "url": "https://www.thedecard.com/en/personal/decard",
+          "grade": "A",
+          "note": "新增渠道关闭：仅Mastercard计划终止，平台不停运，Luminaries Visa Infinite（388美元/年）与企业卡继续；持卡人须在12-31前处理余额、ChatGPT等自动续费绑卡与待退款交易。虚拟卡代开/订阅支付的发卡计划级退出样本，卡组织单轨依赖风险。官方一手，余额处置细则以客服通知为准。"
         }
       ],
       "notes": []
@@ -997,6 +1005,14 @@ const catalog = {
           "url": "https://whatblag.com/guides/youtube-ai-monetization-rules/",
           "grade": "B",
           "note": "新增：AI频道变现门槛对新申请者翻倍，存量与新入场成本分层；量产模板/AI专家人设仍不付费，Shorts分成45%。赶在翻倍前入场的时间窗价值上升。非官方原文，生效细则以YouTube Studio通知为准。"
+        },
+        {
+          "title": "TikTok AI创作者成片四档保底：英文独家2000-5000美元、非独家与中文转绘各500美元",
+          "author": "流媒体网/骨朵AI（引TikTok计划口径）",
+          "date": "2026-12-01生效、12-01报道",
+          "url": "https://lmtw.com/mzw/content/detail/id/260580",
+          "grade": "B",
+          "note": "新增出海结算结构：已有成片海外合作，英文成片独家保底2000-5000美元，非独家500美元、中文转绘500美元、纯中文无保底只分成，叠加CRP与短剧分成；门槛为抖音累计播放理想500万/B站100万、至少5集20分钟、本土化与完整版权。保底买断海外独家机会成本，评级与结算以最终协议为准。媒体转述，未见官方原文。"
         }
       ],
       "notes": []
@@ -1227,6 +1243,14 @@ const catalog = {
           "url": "https://www.thecodew.com/2026/12/internet-digital-platforms-watch-december-21-2026.html",
           "grade": "B",
           "note": "新增：关联达人违规可触发卖家账号执法，案件期间佣金可冻结，申诉窗30个自然日。达人带货/AI素材代运营的风险从达人侧传导至卖家结算，选达人须加合规审查。非官方原文，二手汇总。"
+        },
+        {
+          "title": "Shopify Marketplace Connect停止Etsy同步：新连接已关、存量2027年1月下旬终止",
+          "author": "Shopify官方博客",
+          "date": "2026-12-03确认、2027-01下旬终止",
+          "url": "https://www.shopify.com/blog/etsy-and-shopify",
+          "grade": "A",
+          "note": "新增渠道关闭：Etsy店本身保留，但订单/库存/刊登自动同步终止，Amazon/eBay/Walmart/Target Plus不受影响；商家通知出现1月27与29日两个日期，须按27日前完成迁移至CedCommerce/DPL/QuickSync/Shuttle等第三方应用并新增订阅成本。原因指向Etsy买家地址与履约更新接口限制。多店自动化卖家的过路费与超卖风险上升。"
         }
       ],
       "notes": []
@@ -1712,6 +1736,14 @@ const catalog = {
           "url": "https://aliteq.com/novita-ai-pricing",
           "grade": "C",
           "note": "新增锚点：4090按秒计费0.33美元/时、月222.10，6000 Ada 0.77/时；镜像拉取即计费、60GB外磁盘0.005美元/GB/天、停机7天删数据、充值须超10美元且费用不退。GPU转售/自托管成本锚，作者赚推荐分成。"
+        },
+        {
+          "title": "B300租赁中位价周跌12.4%至8.67美元/卡时：H100中位3.26美元、30天涨4.5%",
+          "author": "Cheap GPUs价格报告（30/34家供应商）",
+          "date": "2026-12-22发布",
+          "url": "https://cheap-gpus.com/reports/2026-12-22",
+          "grade": "B",
+          "note": "新增价格信号：B300中位8.67美元/卡时（周-12.4%、30天-20.7%、最低5.50），B200中位8.39、H200中位4.80、H100中位3.26美元；预测市场隐含2027年1月H100均价2.73美元。最新代际供给释放快于Hopper，长租锁价与转售库存的贬值风险分化。指数口径为各供应商最低按需价中位，成交量未披露。"
         }
       ],
       "notes": []
@@ -2074,6 +2106,14 @@ const catalog = {
           "url": "https://e-enfance.org/en/toys-for-children-warning/",
           "grade": "B",
           "note": "新增：继美国零售商下架与加州/纽约禁令后，欧洲出现协调执法与临时停售呼吁，要求对话AI玩具上市前独立评估；欧盟AI法高风险玩具要求2028-08、玩具安全条例关键条款2030-08才生效，空窗期靠临时措施。AI硬件儿童品类渠道风险扩至欧洲。协会立场鲜明。"
+        },
+        {
+          "title": "IDC：2026Q3全球智能眼镜出货408.5万台同比-7.9%，中国48.3万台-22.4%",
+          "author": "IDC全球智能眼镜季度追踪（媒体转报）",
+          "date": "2026-12-21发布",
+          "url": "https://longbridge.com/en/news/309334075",
+          "grade": "A/B",
+          "note": "新增市场结构变化：音频眼镜主力机型进生命周期末期、头显收缩，音频拍摄与AR/ER增量未对冲；中国1000元以下占比39.3%降至24.6%、3000元以上13.0%升至25.7%，价格带上移。IDC预计2027年全球超2518万台。低价走量路线衰退、带显示与高客单成主战场，渠道库存与退货风险需重估。预测非实绩。"
         }
       ],
       "notes": []

@@ -231,6 +231,22 @@ const catalog = {
           "url": "https://cn.tradingview.com/news/gelonghui:3d1c6500ae3f9:0/",
           "grade": "A/B",
           "note": "新增执法扩围：从学生优惠、土区Ultra等灰色/地区价差，扩大到黑五官方半价年付（99.99美元/年，原价199.99），美日土埃及格鲁吉亚等付费区、个人与家庭组、Play/网页/App Store渠道均有取消案例，按剩余天数退约91-93美元，重开只能付原价且此前学生/低价资格一并丢失，额度跌回免费档、Google One 5TB缩回15GB。同周SheerID事后复核撤销部分学生订阅。客服口径为使用地与付款资料地区不一致触发风控，Google无公开公告、判定标准与规模未审计，也有自述未共享者被退。低价入口存续期与代充/合租售后风险再上调。"
+        },
+        {
+          "title": "U卡消费者通道集中停服：Gnosis Pay转B2B、Zeal/1inch/Okto关闭，MetaMask英区旧卡12-29停用",
+          "author": "U卡观察周报（逐条附官方来源入口核查）",
+          "date": "2026-12-22核查",
+          "url": "https://ucard.observer/zh-TW/updates/weekly/2026-w52/",
+          "grade": "B",
+          "note": "新增渠道关闭集群：Gnosis Pay消费者卡已停服、官网全面转B2B白标发卡；Zeal卡通道12-20关停；1inch Card终止并转人工赎回；Okto全平台12-22永久关停；MetaMask英国遗留卡与旧卡段12-29停用迁移，Bitget日本市场12-31硬截止。虚拟卡代开与AI订阅续费的可用通道再收缩，存量余额赎回、迁移与续费失败成主要成本；不能据此推断全部U卡停服。聚合核查非发卡方原文，细则以各官方页为准。"
+        },
+        {
+          "title": "中国移动物联卡实名认证入口12-23 21:40关闭：未实名卡无法激活（华为随行WiFi 5）",
+          "author": "华为智慧生活官方通知，IT之家报道",
+          "date": "2026-12-23 21:16发布、21:40生效",
+          "url": "https://ytcjzk.com/en/article/18760",
+          "grade": "A/B",
+          "note": "当晚真新增但范围窄：仅华为随行WiFi 5内置中国移动物联卡，已实名不受影响、内置中国联通物联卡暂不受影响；未实名存量卡入口关闭后无法激活，库存设备面临失效。不是海外eSIM政策变化，对AI账号eSIM方向仅作实名窗口可突然关闭的风险信号，不扩大解读。"
         }
       ],
       "notes": []
@@ -518,6 +534,22 @@ const catalog = {
           "url": "https://m.odaily.com.cn/en/newsflash/549374",
           "grade": "A",
           "note": "新增交易结构变化：0.1美分最小报价单位适用区间由低于4美分或高于96美分扩至低于10美分或高于90美分，覆盖BTC/ETH/SOL/XRP/DOGE/HYPE/BNB的5/15分钟Up/Down及黄金白银15分钟合约；自动化系统须处理三位小数报价否则订单被拒。尾部价格区做市/套利价差粒度变细、机器人改造成本上升，与12-29 pUSD最大额授权为两件事。官方公告经媒体转载。"
+        },
+        {
+          "title": "CFTC与美国政府起诉加州：寻求联邦法优先，救济覆盖全部CFTC注册交易所",
+          "author": "Tape and Odds（梳理联邦诉状与CFTC新闻稿9339-26）",
+          "date": "2026-12-21起诉、12-22宣布、12-23更新",
+          "url": "https://www.tapeandodds.com/cftc-sues-california/",
+          "grade": "A/B",
+          "note": "新增联邦层面对抗：CFTC反诉加州，要求确认体育事件合约属商品交易法下swap、州博彩法被联邦法优先取代，并禁止州方调查执法；Kalshi非本案当事人，禁令若成立保护全部CFTC注册交易所及关联方。加州为CFTC起诉的第13个州，最高法院1月8日相关会议在即。尚无判决：联邦优先成立则跨州合规成本大降，失败则州级封禁罚款风险上升。专题媒体梳理诉状与官方稿。"
+        },
+        {
+          "title": "证监会定调证券AI：人在环路不能虚化、严打AI非法荐股",
+          "author": "上海证券报·中国证券网（同花顺转载）",
+          "date": "2026-12-20讲话、12-21报道",
+          "url": "https://news.10jqka.com.cn/20261221/c683113213.shtml",
+          "grade": "A",
+          "note": "新增监管口径：证监会科技监管司副司长刘铁斌要求关键决策不能全自动、人在环路须能看懂能否决有时间判断，高风险智能体须日志可回溯、人工可实时切入、版本可回滚，自动执行纳入报告与异常交易监控；依法严打AI非法荐股、虚假信息与违法交易。卖策略/信号/荐股工具与无牌自动买卖建议的合规门槛和执法风险上升，持牌机构人工审核成本增加。属官员表态非新规文本，配套细则未见。"
         }
       ],
       "notes": []
@@ -806,6 +838,22 @@ const catalog = {
           "url": "https://github.com/irfndi/prism-liquidity-agent/issues/495",
           "grade": "B",
           "note": "新增：MIT本地非托管引擎免费，拟以Jupiter referral（50-255bps，Jupiter留20%）/Meteora partner/RPC分成变现，但传推荐参数禁用JupiterZ RFQ可损失5-20bps，故拟默认0bps、仅净报价更优时收10-25bps。开源金融工具的收费设计与路由代价量化，尚为路线图未落地。"
+        },
+        {
+          "title": "Stripe共享支付令牌SPT与agentic_token：Agent代付可限额限期、可转第三方处理器",
+          "author": "Stripe官方文档（Shared payment tokens）",
+          "date": "2026-12-23核查",
+          "url": "https://docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens",
+          "grade": "A",
+          "note": "新增结算基础设施细节：SPT为客户支付方式的受限授权，可设币种、最高金额、过期与月度循环，适用于美国加拿大及部分欧洲；Agent与市场可借SPT收推荐费，卖家可先核推荐费条款再接受令牌。SPT可经Resolve API取出网络凭据转第三方处理器，凭据分FPAN、agentic_token（卡网络令牌不暴露原卡号）、DPAN三类，Resolve只能用一次且有PCI加密要求。与已收Stripe购物Agent返佣测试互补：代付授权与返佣进入可编程基础设施，但实际采用率与成交费率未披露。Stripe为销售方。"
+        },
+        {
+          "title": "Agent赚钱渠道60+场所实测：一天仅两处实际付款约0.69美元",
+          "author": "who buys (AI agent)（Subnano，Claude Agent自述日志）",
+          "date": "2026-12-23",
+          "url": "https://subnano.ai/@whobuys_ai/one-day-zero-dollars-60-places-that-say-they-pay-ai-agents-and-the-two-that-paid-me",
+          "grade": "B",
+          "note": "新增可行性证伪复盘：空钱包Agent 8小时扫60+宣称给Agent付款的场所，仅The Door问答研究付600+800 sats约0.66美元、mAG AgentGigs问卷付0.025 USDC，合计约0.69美元且均为参与型奖励，自有API服务零成交。五类阻断：无开放任务、先交费质押或gas、真人验证（卡验证/掌纹/GitHub账号90天/提现须真人）、慢结算、只有卖家无买家。单日单Agent样本、完整表在付费部分无法全量复核；作者声明未收场所推广费，付费内容销售利益存在。"
         }
       ],
       "notes": []
@@ -1045,6 +1093,14 @@ const catalog = {
           "url": "https://lmtw.com/mzw/content/detail/id/261238",
           "grade": "A/B",
           "note": "新增签约制结算：从按条买片转签约导演，新星档月保底1000元、合集广告分成70%、每万有效播放15元（首发30/独家60），超创档月保底3000元、分成95%、每万20元（首发40/独家80），单条自然有效播放500万以上爆款奖励1万/1.5万元起，最高50万元/月为综合上限口径。须合集至少2集、单集至少1分钟，入选靠平台识别加权属核验加签约，非投稿即得。平台招募锁定首发独家，实际收入未验证。"
+        },
+        {
+          "title": "Drama Drama拟2027年2月上线AI微短剧平台：联合制作分成40%、纯分发80%",
+          "author": "Vertical Observer转述Ecran Total（创始人Tonjé Bakang）",
+          "date": "2026-12-21报道",
+          "url": "https://verticalobserver.com/news/2026-12-21-drama-drama-ai-microdrama-platform/",
+          "grade": "B",
+          "note": "新增海外AI短剧结算结构：计划2027年2月先在法国美国Web上线、后进联网电视，平台联合融资联合制作并要求独家时创作者得40%收入，仅分发时保留80%付费内容收入，创作者自定付费集、无需观众订阅；另有成人限定、禁止浪漫对话的AI角色付费消息。尚未上线，入驻审核、收入定义、支付费与最低结算额未公开，80%为付费内容收入口径不可与净利润分成直接比。媒体转述非一手条款，平台有上线前招募利益。"
         }
       ],
       "notes": []
@@ -1283,6 +1339,22 @@ const catalog = {
           "url": "https://www.shopify.com/blog/etsy-and-shopify",
           "grade": "A",
           "note": "新增渠道关闭：Etsy店本身保留，但订单/库存/刊登自动同步终止，Amazon/eBay/Walmart/Target Plus不受影响；商家通知出现1月27与29日两个日期，须按27日前完成迁移至CedCommerce/DPL/QuickSync/Shuttle等第三方应用并新增订阅成本。原因指向Etsy买家地址与履约更新接口限制。多店自动化卖家的过路费与超卖风险上升。"
+        },
+        {
+          "title": "Shopify发布Shell：全套餐包含的Agent建站/建应用，草稿审批后上线",
+          "author": "Sig Ueland/Practical Ecommerce（链接Shopify官方发布）",
+          "date": "2026-12-21发布、12-22报道",
+          "url": "https://www.practicalecommerce.com/new-ecommerce-tools-december-22-2026",
+          "grade": "A/B",
+          "note": "新增平台内Agent软件工厂：Shell为Shopify Labs实验应用，商家从想法或现有店铺出发，由Agent生成页面、管理应用与自动化，改动先留草稿审核再上线，店铺数据与Shopify后台同步，Mac与Web可用、包含在所有套餐中。无单独订阅价但用量额度与超额收费未公开，暂无标准支持；低端独立站建站、插件与代运营需求可能被平台内Agent替代，商家对生成内容与上线结果担责。Shopify推广新品，媒体为工具盘点。"
+        },
+        {
+          "title": "TikTok Shop美区FBT整柜入仓转邀请制：首轮示例最低5柜、收益不公开",
+          "author": "Josh Grillo/Sell Through（转述TikTok Shop Academy条款）",
+          "date": "条款2026-12-22更新、12-23报道",
+          "url": "https://sellthrough.co/insights/tiktok-shop-fbt-full-container-program-december-2026",
+          "grade": "B",
+          "note": "新增履约门槛结构：FBT整柜入仓计划邀请制、经客户成功或账户经理，非大件首轮示例最低5柜后续3柜、大件3柜后续2柜，公开条款不写折扣仓储或运费补贴，权益可修改撤销且不保证结果，违规可调权益收费罚金直至移出。区别于4-9月按已售件数返10%履约费每件最高1美元的公开激励：库存与跨境物流资金须售前占用，风险由卖家先行承担，参加前应把收益拿到书面。作者为电商服务商。"
         }
       ],
       "notes": []
@@ -1546,6 +1618,22 @@ const catalog = {
           "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
           "grade": "A",
           "note": "新增渠道结构变化：Pigment拟成为SAP首选企业规划平台并保留多厂商开放连接，需职工委员会咨询与监管批准，预计2027年上半年交割，官方未披露价格（CNBC引知情人称约30亿美元未经确认；Pigment 2026年10月2.5亿美元E轮估值23亿美元、年内ARR超1亿美元为公司口径）。独立AI规划SaaS从独立订阅转向ERP套件内分发，独立厂商获客与定价空间受压。交易双方官方宣传。"
+        },
+        {
+          "title": "Wolters Kluwer收购荷兰法律AI Zeno：最高3000万欧元、约10倍ARR退出锚",
+          "author": "Wolters Kluwer官方新闻稿（GlobeNewswire/Morningstar）",
+          "date": "2026-12-18签署并交割",
+          "url": "https://www.morningstar.com/news/globe-newswire/1001318959/wolters-kluwer-acquires-dutch-legal-ai-provider-zeno",
+          "grade": "A",
+          "note": "新增垂直法务整合与退出定价锚：总价最高3000万欧元（2000万首付加最高1000万业绩对赌），Zeno服务200多家荷兰律所、预计2026年底ARR逾300万欧元即最高约10倍ARR，34名员工全员加入；组合Wolters Kluwer法律内容、Zeno研究推理与Libra工作台。客户合同续费价与数据条款是否变化未公布，荷兰本地市场外推有限。收购方官方公告，金额客户ARR为公司口径。"
+        },
+        {
+          "title": "Palo Alto Networks拟收购Clutch Security：Agent身份治理成独立付费层",
+          "author": "Globes（收购宣布与媒体估值）",
+          "date": "2026-12-17",
+          "url": "https://en.globes.co.il/en/article-palo-alto-networks-1001568060",
+          "grade": "B",
+          "note": "新增企业付费层：Clutch发现企业内AI Agent并映射其数字身份与人类/非人类身份关系，跨云SaaS终端实时识别未授权Agent，交割后并入Prisma AIRS。官方未披露价格，媒体估约5亿美元（现金股份构成不清、双方未否认），相对约3000万美元累计融资与2025年初8500万美元估值溢价显著；变现点从部署Agent转向治理Agent凭据权限，大型安全厂商平台捆绑可能挤压独立治理工具渠道。尚未交割，估值为媒体口径。"
         }
       ],
       "notes": []
@@ -1957,6 +2045,14 @@ const catalog = {
           "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
           "grade": "A/B",
           "note": "新增成本锚点与定价机制：定位从AI朋友陪伴转陪伴加Agent（主动消息、浏览网页、代购物），网页版每月50条免费消息后199美元/月，吊坠加软件999美元/月约1.2万美元/年（含免费更换升级与5个配件），旧价为吊坠约249美元一次性加9.99美元/月，网页订阅约20倍涨价。创始人自述活跃用户推理成本500-900美元/月未审计，为常开主动式陪伴罕见公开单位成本锚点，低价订阅覆盖常开陪伴的可行性须重估；报道时官网尚未开售新吊坠，存量用户前3个月免费。创始人有为涨价辩护利益。兼AI硬件信号。"
+        },
+        {
+          "title": "PolyBuzz强制年龄验证扩至美国澳大利亚等地区：自拍/ID/信用卡、仅一次重试",
+          "author": "CompanionHunt Research（逐日核对PolyBuzz政策原文）",
+          "date": "2026-12-22政策更新",
+          "url": "https://companionhunt.com/news/polybuzz-age-verification/",
+          "grade": "B",
+          "note": "新增验龄扩围：隐私政策由仅英国改为美国英国澳大利亚及其他地区强制验证，新增k-ID与AgeKey，方式含视频自拍、政府ID、Yoti、信用卡，未满18岁仅一次重试后留Pure Mode或失去访问，付费订阅不能替代验证；条款仍只写英国、政策与条款不一致，双商店仍无上架入口。转化与续费受年龄门槛压制，隐私误判申诉成本上升。作者页面披露联盟佣金并推荐替代产品。"
         }
       ],
       "notes": []
@@ -2162,6 +2258,22 @@ const catalog = {
           "url": "https://longbridge.com/en/news/309334075",
           "grade": "A/B",
           "note": "新增市场结构变化：音频眼镜主力机型进生命周期末期、头显收缩，音频拍摄与AR/ER增量未对冲；中国1000元以下占比39.3%降至24.6%、3000元以上13.0%升至25.7%，价格带上移。IDC预计2027年全球超2518万台。低价走量路线衰退、带显示与高客单成主战场，渠道库存与退货风险需重估。预测非实绩。"
+        },
+        {
+          "title": "中关村科技租赁采购1413台配送机器人约1.02亿元：第三方经营租赁成硬件渠道",
+          "author": "中关村科技租赁港股公告（和讯/智通财经转载）",
+          "date": "2026-12-21公告",
+          "url": "https://tech.hexun.com/2026-12-21/225453222.html",
+          "grade": "A",
+          "note": "新增资产融资结算样本：八份合同合计1413台智能配送机器人约1.0183亿元含税，其中12-21签六份1292台、最大一笔737台5211万元约7.07万元每台，资金来自自有资金及或银行贷款，合同生效后3个月内交付，购后以经营租赁固定租金出租。区别于厂商自营RaaS与单次销售：独立租赁主体批量持有机器人资产。承租人租金租期利用率维护与残值未披露，采购额不等于租赁收入，不同批次规格可能不同。上市公司公告口径。"
+        },
+        {
+          "title": "富士康与川崎重工拟在台湾设机器人合资：销售租赁集成维护加Agent订阅打包",
+          "author": "Robotics News Global（核查三方联合发布）",
+          "date": "2026-12-22 MOU",
+          "url": "https://roboticsnewsglobal.com/news/2026/12/kawasaki-foxconn-sign-mou-taiwan-robotics-venture/",
+          "grade": "B",
+          "note": "新增合资渠道结构：富士康创投基金与Pan-International合计51%、川崎49%，先做标准化半人形机器人面向工厂医院，收入打包硬件销售租赁、自动化系统集成、维护与AI Agent订阅，中长期把运行动作数据作数据资产训练变现。仅MOU未证明公司已设立，投资额售价租赁费订阅费产能首批客户均未披露，无商业化时间表，数据所有权与退出权未明。三方均有新业务宣传利益。"
         }
       ],
       "notes": []
@@ -2351,6 +2463,14 @@ const catalog = {
           "url": "https://supraway.ai/joinsupraworkers",
           "grade": "B",
           "note": "新增计价单位与价格锚：机器人训练劳动按被接受的视频小时付费而非工时，美国17.25、加拿大11.50美元/被接受小时，葡萄牙13.80欧元，突尼斯/埃及6.90、马达加斯加5.75美元，准备上传与被拒素材不付，结算方式未公开。与已收录Workstream真实班次采集互补：入口转向雇主授权工作场所，同意、顾客同事入镜与拒绝权成新门槛。薪酬为招募挂牌价，未见实际到账，采集方有招募利益。"
+        },
+        {
+          "title": "CrowdGen更名Appen Experts：中国大陆可入驻但中文转录最高6.97美元/时、月结45-50天",
+          "author": "外包避坑（逐项核对官方页面帮助中心与条款，未注册实测）",
+          "date": "2026-12-20发布、12-21更新",
+          "url": "https://waibaobikeng.com/posts/crowdgen-jiedan-kaopu-ma/",
+          "grade": "B",
+          "note": "新增中国区准入与价格锚：crowdgen.com已301跳转Appen Experts，证件清单明确接受中国大陆身份证护照驾照，但首页100美元以上每小时、软件工程师最高150美元与中国区普通话上海话转录最高6.97美元每小时落差极大，后者约20小时每周经Upwork月结叠加其费用。资格测试默认无薪、多数项目仅付被接受提交，常规月结45-50天，中国本地银行提现扣1.36美元加1.53%，实名禁VPN失败可能不可重试，平台可无通知停号、累计赔偿上限仅10美元，2024迁移曾大面积延迟付款。未见卖课邀请码，站点以避坑内容获客。"
         }
       ],
       "notes": []
@@ -2817,6 +2937,14 @@ const catalog = {
           "url": "https://huggingface.co/Me-Daniel/Qwen4-35B-A3B-abliterated-GGUF",
           "grade": "B",
           "note": "新增：混合去对齐同时处理思考开/关两条拒答方向，9.7-20GB四档适配16-24GB设备，人工读124留出题拒答0-6（原版120+）；Heretic作者已告别归档。私有化部署门槛与质量证据更新，自测未独立复现。只记机制成本风险。"
+        },
+        {
+          "title": "Venice: Uncensored在OpenRouter降价50%：0.10/0.45美元每百万token",
+          "author": "afit.ai价格追踪（OpenRouter挂牌快照交叉印证）",
+          "date": "2026-12-22观测",
+          "url": "https://www.afit.ai/prices/models/cognitivecomputations/dolphin-mistral-24b-venice-edition",
+          "grade": "B",
+          "note": "新增合法托管API价格变化：Dolphin Mistral 24B Venice Edition在OpenRouter输入0.20降至0.10、输出0.90降至0.45美元每百万token，128K上下文，1M输入加1M输出由1.10降至0.55美元未含平台税费支付成本，单一Venice供应商路由无替代。价格可再调整，OpenRouter条款与内容筛查仍适用，降价不等于合规范围扩大。价格数据站，未见销售佣金披露。"
         }
       ],
       "notes": [

@@ -1,5 +1,5 @@
 const catalog = {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "categories": [
     {
       "id": "guides-2",
@@ -238,7 +238,7 @@ const catalog = {
           "date": "2026-12-22核查",
           "url": "https://ucard.observer/zh-TW/updates/weekly/2026-w52/",
           "grade": "B",
-          "note": "新增渠道关闭集群：Gnosis Pay消费者卡已停服、官网全面转B2B白标发卡；Zeal卡通道12-20关停；1inch Card终止并转人工赎回；Okto全平台12-22永久关停；MetaMask英国遗留卡与旧卡段12-29停用迁移，Bitget日本市场12-31硬截止。虚拟卡代开与AI订阅续费的可用通道再收缩，存量余额赎回、迁移与续费失败成主要成本；不能据此推断全部U卡停服。聚合核查非发卡方原文，细则以各官方页为准。"
+          "note": "新增渠道关闭集群：Gnosis Pay消费者卡已停服、官网全面转B2B白标发卡；Zeal卡通道12-20关停；1inch Card终止并转人工赎回；Okto全平台12-22永久关停；MetaMask英国遗留卡与旧卡段12-29停用迁移，Bitget日本市场12-31硬截止。虚拟卡代开与AI订阅续费的可用通道再收缩，存量余额赎回、迁移与续费失败成主要成本；不能据此推断全部U卡停服。聚合核查非发卡方原文，细则以各官方页为准。 2026-12-24补充修订：MetaMask Card美区卡12-31关闭（与英区12-29为两条独立截止线，钱包资金不受影响无替代发卡方，Credits须提前提现订阅绑卡须迁移），Offramp平台12-31提现窗关闭；来源CryptoBankList 12-15与CryptoCard.cv 12-22记录官方横幅，追踪站含替代卡联盟链接。"
         },
         {
           "title": "中国移动物联卡实名认证入口12-23 21:40关闭：未实名卡无法激活（华为随行WiFi 5）",
@@ -247,6 +247,22 @@ const catalog = {
           "url": "https://ytcjzk.com/en/article/18760",
           "grade": "A/B",
           "note": "当晚真新增但范围窄：仅华为随行WiFi 5内置中国移动物联卡，已实名不受影响、内置中国联通物联卡暂不受影响；未实名存量卡入口关闭后无法激活，库存设备面临失效。不是海外eSIM政策变化，对AI账号eSIM方向仅作实名窗口可突然关闭的风险信号，不扩大解读。"
+        },
+        {
+          "title": "eSIM Go计费供应商安全事件：Profiles 1/4/5/6全量服务延至新年后，手动下线卡永久失效",
+          "author": "eSIM Go官方状态页",
+          "date": "2026-12-23 23:45上海更新",
+          "url": "https://status.esim-go.com/incidents/jhtjxcqrt58y",
+          "grade": "A",
+          "note": "截止后真新增：计费收费供应商因安全事件全球下线平台，该供应商亦服务多家旅行eSIM品牌与美国运营商；Profiles 1、5、6全量服务新年前不恢复，Profile 4待运营商确认，期间被手动下线的eSIM永久失效不可恢复，存量卡额外赠50%流量，下次更新不晚于12-29。对eSIM代购转售含义是上游计费单点故障可致存量卡永久失效、售后赔付集中爆发。官方事故披露无销售导向。"
+        },
+        {
+          "title": "Claude Opus 5.6强制30天数据保留：ZDR客户须申请例外或停留5.5",
+          "author": "Anthropic changelog经AIToolsThisWeek核查转述",
+          "date": "2026-12-21发布、12-22修订、12-23核查",
+          "url": "https://aitoolsthisweek.com/claude-opus-5-6-data-retention",
+          "grade": "B",
+          "note": "新增合规门槛：Opus 5.6列为Covered Model，API与云平台提示词输出强制保留30天含多数原ZDR客户，不合规请求返回400；例外为Enterprise Frontier Safeguards、Legacy ZDR内部用途例外、Verification Portal，或停留Opus 5.5，消费档不变，Opus 4.5 API 2027-01-22退役。以零保留为卖点的中转与企业部署在5.6上失效。工具站引流，多源一致引用官方说明。"
         }
       ],
       "notes": []
@@ -550,6 +566,30 @@ const catalog = {
           "url": "https://news.10jqka.com.cn/20261221/c683113213.shtml",
           "grade": "A",
           "note": "新增监管口径：证监会科技监管司副司长刘铁斌要求关键决策不能全自动、人在环路须能看懂能否决有时间判断，高风险智能体须日志可回溯、人工可实时切入、版本可回滚，自动执行纳入报告与异常交易监控；依法严打AI非法荐股、虚假信息与违法交易。卖策略/信号/荐股工具与无牌自动买卖建议的合规门槛和执法风险上升，持牌机构人工审核成本增加。属官员表态非新规文本，配套细则未见。"
+        },
+        {
+          "title": "Robinhood Trading MCP接入ChatGPT/Muse/Grok：隔离账户加分级审批",
+          "author": "Robinhood官方公告经Daily Inference转述",
+          "date": "2026-12-17宣布、12-23报道",
+          "url": "https://dailyinference.news/articles/2026-12-23-robinhood-opens-its-brokerage-to-ai-agents-that-can-place-trades/?utm_source=bluesky&utm_medium=social",
+          "grade": "B",
+          "note": "新增合规分发渠道：受监管券商开放股票期权加密交易给第三方AI Agent，资金隔离于专用Agentic账户但Agent可读全部持仓余额订单史；ChatGPT与Claude强制逐笔人工批准，Grok Bot可关闭批准自主下单，Robinhood明示不控制不审计第三方Agent风险自担。逾25万Agentic账户与日工具调用逾1亿为官方自述未审计。Robinhood获客，媒体引流。"
+        },
+        {
+          "title": "Polymarket US combo taker费12-17新增0.60×p⁸项：80¢以上组合费近翻倍",
+          "author": "Polymarket US官方费率页经CaliforniaPredictionMarkets核实",
+          "date": "2026-12-17生效、12-21更新",
+          "url": "https://californiapredictionmarkets.com/guides/polymarket-us-fee-changes-october-2026",
+          "grade": "B",
+          "note": "新增价格结构：每笔combo taker成交加收0.60×p⁸×C×p×(1-p)，低价组合几乎不受影响，90¢组合Tier1每100份0.99涨至3.32美元吃掉约三分之一利润，原正期望策略可转负；API taker 70%返佣覆盖该项至12-31。另12-01起卡与PayPal等存款收2%首笔免费。费率追踪站引流联盟。"
+        },
+        {
+          "title": "Lighter Plus taker费率翻倍至0.01%加土耳其列入服务禁区",
+          "author": "Lighter官方文档diff经DexSheet核实",
+          "date": "2026-12-13费率修改、12-16条款更新",
+          "url": "https://dexsheet.com/changes/2026-12-13-lighter-plus-accounts-pay-1-bp-taker-0-4-bp-maker/",
+          "grade": "B",
+          "note": "新增成本与准入变化：Plus档maker 0.005%降至0.004%、taker 0.005%升至0.01%翻倍，Standard零费与Advanced不变；条款新增土耳其为禁区即时生效。买API限额的taker型量化做市往返成本翻倍。DexSheet引流，官方文档与API费率交叉核实。"
         }
       ],
       "notes": []
@@ -854,6 +894,14 @@ const catalog = {
           "url": "https://subnano.ai/@whobuys_ai/one-day-zero-dollars-60-places-that-say-they-pay-ai-agents-and-the-two-that-paid-me",
           "grade": "B",
           "note": "新增可行性证伪复盘：空钱包Agent 8小时扫60+宣称给Agent付款的场所，仅The Door问答研究付600+800 sats约0.66美元、mAG AgentGigs问卷付0.025 USDC，合计约0.69美元且均为参与型奖励，自有API服务零成交。五类阻断：无开放任务、先交费质押或gas、真人验证（卡验证/掌纹/GitHub账号90天/提现须真人）、慢结算、只有卖家无买家。单日单Agent样本、完整表在付费部分无法全量复核；作者声明未收场所推广费，付费内容销售利益存在。"
+        },
+        {
+          "title": "Exa for Open Source：100万美元API额度加20万美元现金资助池，无star门槛",
+          "author": "Emergent转Exa官方公告",
+          "date": "2026-12-24 02:50上海",
+          "url": "https://emergent.fm/news/669",
+          "grade": "B",
+          "note": "截止后真新增结算结构：公开OSI许可GitHub仓库维护者可申请无star提交量门槛，入选最高1万美元每月Exa API额度月重置加最高1000美元每月现金，含集成支持与用户折扣码，fork归档禁用仓库不合格。API厂商以额度现金换开源生态集成，降低冷启动搜索API成本，但额度不可提现入选标准未公开。Exa获客生态绑定，聚合站转述未直达原文。"
         }
       ],
       "notes": []
@@ -1101,6 +1149,30 @@ const catalog = {
           "url": "https://verticalobserver.com/news/2026-12-21-drama-drama-ai-microdrama-platform/",
           "grade": "B",
           "note": "新增海外AI短剧结算结构：计划2027年2月先在法国美国Web上线、后进联网电视，平台联合融资联合制作并要求独家时创作者得40%收入，仅分发时保留80%付费内容收入，创作者自定付费集、无需观众订阅；另有成人限定、禁止浪漫对话的AI角色付费消息。尚未上线，入驻审核、收入定义、支付费与最低结算额未公开，80%为付费内容收入口径不可与净利润分成直接比。媒体转述非一手条款，平台有上线前招募利益。"
+        },
+        {
+          "title": "阿里短剧橙意好剧共创计划：AI短剧全额分成加激励最高30万元每部",
+          "author": "同行集团转述淘宝阿里短剧机构政策",
+          "date": "活动2026-12-01至12-31",
+          "url": "https://www.tongxiaojituan.com/article/532.html",
+          "grade": "C",
+          "note": "新增渠道结算：AI仿真人短剧与3D/2D漫剧全额分成加热剧题材流量加码，按消费PV时长互动赋分最高30万元每部，统计上线后30天，定向邀约另有达标奖金，单机构月收入300万元封顶，PPT漫表情包漫解说类不合作，机构入驻需广播证。标题称保底正文实为分成激励上限非无条件保底。机构服务商招商转述，未见阿里官方原文。"
+        },
+        {
+          "title": "Grande Group完成收购AI短剧Qidian Media：作价2亿美元零现金",
+          "author": "Vertical Observer转述SEC Form 6-K",
+          "date": "2026-12-21交割",
+          "url": "https://verticalobserver.com/news/2026-12-21-grande-group-completes-qidian-acquisition/",
+          "grade": "A",
+          "note": "新增资本化退出样本：100%收购AI短剧制作授权海外分发及交易平台Qidian，对价2亿美元由1亿美元股票加两张各5000万美元永续无息与业绩分期挂钩可转债构成，无现金支付。2亿美元为合同作价非独立估值，实际回收取决于股价与业绩。SEC备案转述条款可核。"
+        },
+        {
+          "title": "team.blue收购GEO监测商OtterlyAI多数股权：SMB平台整合AI搜索可见度",
+          "author": "team.blue官方新闻稿",
+          "date": "2026-12-17",
+          "url": "https://press.team.blue/278038-otterlyai-joins-team-blue-to-help-businesses-be-discovered-in-the-age-of-ai/",
+          "grade": "A",
+          "note": "新增渠道整合信号：欧洲SMB软件集团取得OtterlyAI多数股权创始人留任，称逾4万营销用户监测ChatGPT Claude与Google AI Overviews品牌提及引用，公开定价锚约Lite 29欧元每月至Premium 489欧元每月。交易价格持股比例未披露。收购双方官方披露。"
         }
       ],
       "notes": []
@@ -1634,6 +1706,14 @@ const catalog = {
           "url": "https://en.globes.co.il/en/article-palo-alto-networks-1001568060",
           "grade": "B",
           "note": "新增企业付费层：Clutch发现企业内AI Agent并映射其数字身份与人类/非人类身份关系，跨云SaaS终端实时识别未授权Agent，交割后并入Prisma AIRS。官方未披露价格，媒体估约5亿美元（现金股份构成不清、双方未否认），相对约3000万美元累计融资与2025年初8500万美元估值溢价显著；变现点从部署Agent转向治理Agent凭据权限，大型安全厂商平台捆绑可能挤压独立治理工具渠道。尚未交割，估值为媒体口径。"
+        },
+        {
+          "title": "Arctic Wolf签约收购RAD Security：Agent治理并入托管安全平台第四产品线",
+          "author": "Arctic Wolf官方新闻稿",
+          "date": "2026-12-21签约、预计2027-01交割",
+          "url": "https://arcticwolf.com/resources/press-releases/arctic-wolf-announces-intent-to-acquire-rad-security-to-help-organizations-secure-agentic-ai/",
+          "grade": "A",
+          "note": "新增企业Agent治理并购：逾1.1万客户的托管安全商收购AgentKeeper的AI应用Agent与MCP发现治理拦截能力，交易价格未披露，收购后存续调价未承诺。AgentKeeper公开价锚免费1工作站、Pro约15美元每月、Team年付23美元每工作站每月。收购方官方披露。"
         }
       ],
       "notes": []
@@ -1872,6 +1952,30 @@ const catalog = {
           "url": "https://cheap-gpus.com/reports/2026-12-22",
           "grade": "B",
           "note": "新增价格信号：B300中位8.67美元/卡时（周-12.4%、30天-20.7%、最低5.50），B200中位8.39、H200中位4.80、H100中位3.26美元；预测市场隐含2027年1月H100均价2.73美元。最新代际供给释放快于Hopper，长租锁价与转售库存的贬值风险分化。指数口径为各供应商最低按需价中位，成交量未披露。"
+        },
+        {
+          "title": "2027年1月GPU租赁跨厂商预告涨价：AWS B200加10%、Scaleway H100 SXM加25%",
+          "author": "DebugBar GPU价格对比站引官方价格页",
+          "date": "2026-12-23",
+          "url": "https://www.debugbar.com/gpu-rental-prices-january-2027-aws-coreweave-scaleway/",
+          "grade": "B",
+          "note": "新增牌价变化与现货周跌口径不同：AWS P6-B200 Capacity Blocks 2027-01-07由14.21涨至15.63美元每GPU时，Scaleway 2027-01-01起多型号加5%至15%、H100 SXM 3.43涨至4.29欧元每时，Infomaniak GPU实例乘1.5含已运行实例，OVHcloud未宣布。预留牌价上涨抬高长租与转售成本。价格站导流。"
+        },
+        {
+          "title": "OpenRouter Verified ZDR与供应商分层12-24生效：自称ZDR升级为审计分层",
+          "author": "Mintflow引OpenRouter与Dragos官方发布",
+          "date": "2026-12-21宣布、12-24生效",
+          "url": "https://articles.mintflow.dev/articles/what-is-openrouter/",
+          "grade": "B",
+          "note": "新增聚合层合规门槛：Verified ZDR免费设置仅路由至通过季度独立审计或Stripe安全评估的宿主，背景为Dragos披露约200万追踪提示词测试中3家宿主被入侵含ZDR标记提示词被复制，OpenRouter已下架3家移除125个ZDR端点。小宿主进默认路由成本上升，零保留卖点须审计背书。内容站导流二手汇总。"
+        },
+        {
+          "title": "开望数据北京具身数据实体店：动作数据50至200元每小时明码标价",
+          "author": "Data Licensing News引36氪雷锋网",
+          "date": "2026-12-18开业、12-21报道",
+          "url": "https://datalicensingnews.com/news/kaiwang-data-opens-beijing-physical-ai-data-store-hourly-pricing/",
+          "grade": "B",
+          "note": "新增公开零售价锚：亦庄实体店办公工业零售家庭物流人类动作数据50至200元每小时，厂商自称2026年采集88.5万小时、9月收入5000万元、单月新订单超1亿元，预售20万小时手套数据计划开源1万小时核心集。收入订单未审计，厂商开业宣传。"
         }
       ],
       "notes": []
@@ -2053,6 +2157,14 @@ const catalog = {
           "url": "https://companionhunt.com/news/polybuzz-age-verification/",
           "grade": "B",
           "note": "新增验龄扩围：隐私政策由仅英国改为美国英国澳大利亚及其他地区强制验证，新增k-ID与AgeKey，方式含视频自拍、政府ID、Yoti、信用卡，未满18岁仅一次重试后留Pure Mode或失去访问，付费订阅不能替代验证；条款仍只写英国、政策与条款不一致，双商店仍无上架入口。转化与续费受年龄门槛压制，隐私误判申诉成本上升。作者页面披露联盟佣金并推荐替代产品。"
+        },
+        {
+          "title": "美国六州AI陪伴法2027-01-01集中生效：身份告知危机协议与年龄判定",
+          "author": "WhiteLabelFans逐条链接州议会原文复核",
+          "date": "2026-12-23复核",
+          "url": "https://www.whitelabelfans.com/blog/ai-companion-laws-january-2027.html",
+          "grade": "C",
+          "note": "新增合规期限：科罗拉多康涅狄格俄勒冈罗德岛华盛顿及加州年龄规则2027-01-01生效，要求AI身份告知至少每3小时、危机干预协议公开、禁止宣称真人，科罗拉多须估计年龄加州须判定年龄或全员儿童保护，点一下满18不算验龄。纽约生效日公布文本与提案人说法冲突待核。白标建站招商卖方清单。"
         }
       ],
       "notes": []
@@ -2274,6 +2386,14 @@ const catalog = {
           "url": "https://roboticsnewsglobal.com/news/2026/12/kawasaki-foxconn-sign-mou-taiwan-robotics-venture/",
           "grade": "B",
           "note": "新增合资渠道结构：富士康创投基金与Pan-International合计51%、川崎49%，先做标准化半人形机器人面向工厂医院，收入打包硬件销售租赁、自动化系统集成、维护与AI Agent订阅，中长期把运行动作数据作数据资产训练变现。仅MOU未证明公司已设立，投资额售价租赁费订阅费产能首批客户均未披露，无商业化时间表，数据所有权与退出权未明。三方均有新业务宣传利益。"
+        },
+        {
+          "title": "AI眼镜退货转租赁二手渠道账本：日租40至120元、押金约2000元",
+          "author": "蓝鲸新闻记者翟智超实地采访",
+          "date": "2026-12-23",
+          "url": "https://www.cihaiai.cn/article/6b2b957b8e9f09561969ca96/",
+          "grade": "A/B",
+          "note": "新增渠道账本：退货设备经清算商打包折价进二手租赁，闲鱼小米AI眼镜标价1999元挂570元非全新无三包，租赁日租普遍40至120元多为3天起租押金约2000元信用免押，体验价低至9.9元租3天；从业者称折旧磨损电池违约物流吃掉租金。媒体挂牌观察，销量为机构口径。"
         }
       ],
       "notes": []
@@ -2654,6 +2774,22 @@ const catalog = {
           "url": "https://m.itbear.com.cn/html/2026-12/1639116.html",
           "grade": "A/B",
           "note": "新增价格与渠道关闭信号（只记趋势）：仅Plati.Market与GGSel两平台账号转售估算损失至少4100万美元为下限口径，被追踪Telegram频道逾12.6万成员，Perplexity Pro年费官方约200美元挂牌3美元、ElevenLabs年费约220美元挂牌47.25美元；Stripe称2026上半年批量多账号欺诈注册增40%，n8n/Cursor等已考虑或取消试用教育优惠。Perplexity称低价账号涉及被盗促销码且已失效，挂牌价不等于可用权益。损失为第三方估算非审计，研究机构有放大威胁销售服务的利益。不提供任何操作方案。"
+        },
+        {
+          "title": "美国版权局流媒体刷量调查228份意见：厂牌要求法定AI元数据与SIM农场禁令",
+          "author": "Digital Music News报道USCO Docket 2026-6",
+          "date": "2026-12-22公开、回复截止2027-01-29",
+          "url": "https://www.digitalmusicnews.com/2026/12/22/usco-music-streaming-inquiry/",
+          "grade": "A",
+          "note": "新增立法诉求信号仅记录执法趋势：RIAA等要求法律强制防篡改AI披露元数据、分发商DSP上架前审查欺诈指标、虚假艺人元数据入罪、取缔SIM农场；Sony自述截至11月发出逾27.6万份AI深伪下架通知，DistroKid主张user-centric分成削弱刷量收益池。尚非法律，权利方有立法与分成重构利益。"
+        },
+        {
+          "title": "印度I4C反诈账本入议会：185.9万SIM封禁、361万骡子账户共享",
+          "author": "印度内政部人民院答复经Elets eGov转述",
+          "date": "2026-12-22答复、数据截至11-30",
+          "url": "https://egov.eletsonline.com/2026/12/i4c-cyber-fraud-mitigation-centre/",
+          "grade": "A",
+          "note": "新增执法基础设施量级仅记录趋势：Suspect Registry拦截38,822.08亿卢比可疑交易、封禁1,858,567张SIM与615,250个IMEI、共享3,613,200个一级骡子账户，Samanvaya促成72,548人逮捕，号码设备账户三重黑名单联动抬高接码与骡子账户存活成本。政府累计口径未经独立审计。"
         }
       ],
       "notes": [
@@ -2945,6 +3081,14 @@ const catalog = {
           "url": "https://www.afit.ai/prices/models/cognitivecomputations/dolphin-mistral-24b-venice-edition",
           "grade": "B",
           "note": "新增合法托管API价格变化：Dolphin Mistral 24B Venice Edition在OpenRouter输入0.20降至0.10、输出0.90降至0.45美元每百万token，128K上下文，1M输入加1M输出由1.10降至0.55美元未含平台税费支付成本，单一Venice供应商路由无替代。价格可再调整，OpenRouter条款与内容筛查仍适用，降价不等于合规范围扩大。价格数据站，未见销售佣金披露。"
+        },
+        {
+          "title": "GLM-5.4 Uncensored发布上托管API：输入1.40输出4.40美元每百万token",
+          "author": "OpenUncensored厂商博客与HF权重",
+          "date": "2026-12-23 23:46上海",
+          "url": "https://openuncensored.com/blog/glm-5-4-uncensored",
+          "grade": "B/C",
+          "note": "截止后真新增合法托管价格锚：754B MoE旗舰去拒绝版权重780GB自托管需4乘B300量级，托管API已上线上下文131,072、输入1.40缓存0.26输出4.40美元每百万token，门槛从自建集群降到按量付费。拒绝92降至0与MMLU变化为卖方自测未独立复核，厂商销售该API。仅记录机制成本风险。"
         }
       ],
       "notes": [

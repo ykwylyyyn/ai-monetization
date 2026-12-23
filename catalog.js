@@ -223,6 +223,14 @@ const catalog = {
           "url": "https://www.thedecard.com/en/personal/decard",
           "grade": "A",
           "note": "新增渠道关闭：仅Mastercard计划终止，平台不停运，Luminaries Visa Infinite（388美元/年）与企业卡继续；持卡人须在12-31前处理余额、ChatGPT等自动续费绑卡与待退款交易。虚拟卡代开/订阅支付的发卡计划级退出样本，卡组织单轨依赖风险。官方一手，余额处置细则以客服通知为准。"
+        },
+        {
+          "title": "Google批量清退黑五半价AI Pro年付并复核学生资格：家庭组与苹果渠道同波受影响",
+          "author": "格隆汇/IT之家/蓝点网媒体汇总；LINUX DO用户帖（SheerID通知）",
+          "date": "2026-12-22起清退、12-23报道",
+          "url": "https://cn.tradingview.com/news/gelonghui:3d1c6500ae3f9:0/",
+          "grade": "A/B",
+          "note": "新增执法扩围：从学生优惠、土区Ultra等灰色/地区价差，扩大到黑五官方半价年付（99.99美元/年，原价199.99），美日土埃及格鲁吉亚等付费区、个人与家庭组、Play/网页/App Store渠道均有取消案例，按剩余天数退约91-93美元，重开只能付原价且此前学生/低价资格一并丢失，额度跌回免费档、Google One 5TB缩回15GB。同周SheerID事后复核撤销部分学生订阅。客服口径为使用地与付款资料地区不一致触发风控，Google无公开公告、判定标准与规模未审计，也有自述未共享者被退。低价入口存续期与代充/合租售后风险再上调。"
         }
       ],
       "notes": []
@@ -502,6 +510,14 @@ const catalog = {
           "url": "https://docs.polymarket.com/changelog/predictions",
           "grade": "A",
           "note": "新增：部分pUSD allowance即使覆盖订单额也会以授权不足被拒，自动化做市/套利钱包须在29日前改最大授权；同页确认CLOB V2费用在撮合时按市场费率表定、旧fee字段废弃。授权面扩大带来钱包被盗时损失上限上升的风险权衡。官方一手。"
+        },
+        {
+          "title": "Polymarket短期加密/贵金属市场0.1美分tick扩围至10美分区间：12-23生效",
+          "author": "Odaily（转Polymarket Developers公告）",
+          "date": "2026-12-21公告、12-23 09:00 ET生效",
+          "url": "https://m.odaily.com.cn/en/newsflash/549374",
+          "grade": "A",
+          "note": "新增交易结构变化：0.1美分最小报价单位适用区间由低于4美分或高于96美分扩至低于10美分或高于90美分，覆盖BTC/ETH/SOL/XRP/DOGE/HYPE/BNB的5/15分钟Up/Down及黄金白银15分钟合约；自动化系统须处理三位小数报价否则订单被拒。尾部价格区做市/套利价差粒度变细、机器人改造成本上升，与12-29 pUSD最大额授权为两件事。官方公告经媒体转载。"
         }
       ],
       "notes": []
@@ -1013,6 +1029,22 @@ const catalog = {
           "url": "https://lmtw.com/mzw/content/detail/id/260580",
           "grade": "B",
           "note": "新增出海结算结构：已有成片海外合作，英文成片独家保底2000-5000美元，非独家500美元、中文转绘500美元、纯中文无保底只分成，叠加CRP与短剧分成；门槛为抖音累计播放理想500万/B站100万、至少5集20分钟、本土化与完整版权。保底买断海外独家机会成本，评级与结算以最终协议为准。媒体转述，未见官方原文。"
+        },
+        {
+          "title": "AniShort猎鹰剧场：算力开机前置+亏损平台兜底+最高90%净分账",
+          "author": "中关村在线（引AniShort扶持计划）",
+          "date": "2026-12-21报道、申报至2027-01-15",
+          "url": "https://news.zol.com.cn/1287/12872417.html",
+          "grade": "C",
+          "note": "新增AI短剧结算结构（宣传口径）：1亿元投资池、金鹰团队前置投资50万元起，入选团队全年算力全免、单家最高100万元算力积分开机前置，收益覆盖不了成本时团队不补齐由平台担亏损；净利润为收益减算力与剧本成本（按刊例原价扣），创作者最高分90%、账单出具即提前结算，版权归创作者、平台独家发行，首期认证300家。区别于先垫资后补贴与保底先扣投流，现金流结构改善；但未见官方合同原文，入选与兑付未验证，招募锁定独家发行利益明确。"
+        },
+        {
+          "title": "快手AI新星导演计划：签约制月保底1000/3000元+合集分成70%/95%",
+          "author": "流媒体网（转快手官方口径）；老达AI博客拆解",
+          "date": "2026-12-17发布、12-21报道、投稿至12-27",
+          "url": "https://lmtw.com/mzw/content/detail/id/261238",
+          "grade": "A/B",
+          "note": "新增签约制结算：从按条买片转签约导演，新星档月保底1000元、合集广告分成70%、每万有效播放15元（首发30/独家60），超创档月保底3000元、分成95%、每万20元（首发40/独家80），单条自然有效播放500万以上爆款奖励1万/1.5万元起，最高50万元/月为综合上限口径。须合集至少2集、单集至少1分钟，入选靠平台识别加权属核验加签约，非投稿即得。平台招募锁定首发独家，实际收入未验证。"
         }
       ],
       "notes": []
@@ -1506,6 +1538,14 @@ const catalog = {
           "url": "https://decodenewsai.us/en/posts/2026-12-22-cognition-launches-devin-ai-coding-agent-iphone-f688a7",
           "grade": "B",
           "note": "新增：编码Agent移动端分发样本，iOS内购Pro 25.99美元/月、Max 259.99美元/月略高于网页结账，Android测试同步开启。开发者工具渠道价差与商店抽成锚点，估值780亿美元为报道口径。"
+        },
+        {
+          "title": "SAP拟收购AI企业规划平台Pigment进入独家谈判：独立规划SaaS退出渠道被ERP收编",
+          "author": "SAP SE官方新闻稿",
+          "date": "2026-12-22公告",
+          "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
+          "grade": "A",
+          "note": "新增渠道结构变化：Pigment拟成为SAP首选企业规划平台并保留多厂商开放连接，需职工委员会咨询与监管批准，预计2027年上半年交割，官方未披露价格（CNBC引知情人称约30亿美元未经确认；Pigment 2026年10月2.5亿美元E轮估值23亿美元、年内ARR超1亿美元为公司口径）。独立AI规划SaaS从独立订阅转向ERP套件内分发，独立厂商获客与定价空间受压。交易双方官方宣传。"
         }
       ],
       "notes": []
@@ -1909,6 +1949,14 @@ const catalog = {
           "url": "https://elizareport.com/changelog/",
           "grade": "B",
           "note": "新增进展：买方Smirks and Pangs现金2470万美元（总对价逾3200万美元），已知未成年与2023年后无活动账号不转移，疑似未成年/未过年龄门账号须在交割后2027-02-18前验满18岁才转移，旧聊天须用户主动确认保留否则36个月后删除；12-31未交割任一方可终止。陪伴平台退出时的数据资产处置样本。"
+        },
+        {
+          "title": "Friend陪伴定价重构：网页版199美元/月、吊坠套餐999美元/月，活跃用户推理成本自述500-900美元/月",
+          "author": "Sarah Perez/TechCrunch（创始人Avi Schiffmann确认定价）",
+          "date": "2026-12-22宣布",
+          "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+          "grade": "A/B",
+          "note": "新增成本锚点与定价机制：定位从AI朋友陪伴转陪伴加Agent（主动消息、浏览网页、代购物），网页版每月50条免费消息后199美元/月，吊坠加软件999美元/月约1.2万美元/年（含免费更换升级与5个配件），旧价为吊坠约249美元一次性加9.99美元/月，网页订阅约20倍涨价。创始人自述活跃用户推理成本500-900美元/月未审计，为常开主动式陪伴罕见公开单位成本锚点，低价订阅覆盖常开陪伴的可行性须重估；报道时官网尚未开售新吊坠，存量用户前3个月免费。创始人有为涨价辩护利益。兼AI硬件信号。"
         }
       ],
       "notes": []
@@ -2295,6 +2343,14 @@ const catalog = {
           "url": "https://groundbinary.com/guides/mercor-vs-micro1-vs-alignerr-vs-dataannotation",
           "grade": "B",
           "note": "新增：活岗micro1 298、Mercor 245、DataAnnotation 157，典型标价50-170美元/时，中位70-125；Mercor AI面试+Persona核验、Stripe/Wise周结首付扣7天。标价非实际收入，岗位量日变；数据站商业模式未明示。"
+        },
+        {
+          "title": "Supraway第一人称视频采集分国价：美国17.25美元/被接受小时，准备与被拒时长不付",
+          "author": "Supraway官方招募页；AI Trainer Jobs周报汇总",
+          "date": "2026-12-08试点、12-21收录汇总",
+          "url": "https://supraway.ai/joinsupraworkers",
+          "grade": "B",
+          "note": "新增计价单位与价格锚：机器人训练劳动按被接受的视频小时付费而非工时，美国17.25、加拿大11.50美元/被接受小时，葡萄牙13.80欧元，突尼斯/埃及6.90、马达加斯加5.75美元，准备上传与被拒素材不付，结算方式未公开。与已收录Workstream真实班次采集互补：入口转向雇主授权工作场所，同意、顾客同事入镜与拒绝权成新门槛。薪酬为招募挂牌价，未见实际到账，采集方有招募利益。"
         }
       ],
       "notes": []
@@ -2470,6 +2526,14 @@ const catalog = {
           "url": "https://cryptonews.gg/article/regulation/white-house-memo-says-the-ai-did-it-will-not-shield-developers",
           "grade": "B",
           "note": "新增执法信号：19页备忘录称无需新法，司法部可用现行法规覆盖欺诈、关键基础设施网络攻击、儿童家庭伤害与国家安全四类风险，9月自愿协议与12-03合规指引或成执法基准；未经法院检验、无在办案件披露。模型与Agent运营方的合规成本与责任边界变化。只记政策风险。"
+        },
+        {
+          "title": "AI订阅账号黑市量化：两平台转售估算损失至少4100万美元，Perplexity Pro年费挂牌3美元",
+          "author": "Bloomberg报道Eight Arms Intelligence研究（IT之家等转载）",
+          "date": "2026-12-22",
+          "url": "https://m.itbear.com.cn/html/2026-12/1639116.html",
+          "grade": "A/B",
+          "note": "新增价格与渠道关闭信号（只记趋势）：仅Plati.Market与GGSel两平台账号转售估算损失至少4100万美元为下限口径，被追踪Telegram频道逾12.6万成员，Perplexity Pro年费官方约200美元挂牌3美元、ElevenLabs年费约220美元挂牌47.25美元；Stripe称2026上半年批量多账号欺诈注册增40%，n8n/Cursor等已考虑或取消试用教育优惠。Perplexity称低价账号涉及被盗促销码且已失效，挂牌价不等于可用权益。损失为第三方估算非审计，研究机构有放大威胁销售服务的利益。不提供任何操作方案。"
         }
       ],
       "notes": [

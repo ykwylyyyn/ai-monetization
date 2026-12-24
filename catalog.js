@@ -622,6 +622,30 @@ const catalog = {
           "url": "https://eventmarkets.ai/new-york-assembly-bill-a161-would-tax-prediction-market-fee-revenue-at-10-to-fund-universal-pre-k/",
           "grade": "A/B",
           "note": "新增立法推进非已生效规则：众议员Pamela Hunter为2027-2028会期预提交，拟规定CFTC注册预测市场可在纽约合法提供含体育类事件合约且不另设州牌照，运营商按纽约居民净交易费收入季缴10%税（可扣做市返佣清结算合规等），居民净收益按普通收入纳税，成法后180天生效；文本与2026-11-23参议院S10748基本相同属众议院配套版本。背景为纽约仍起诉Kalshi。报道方未披露直接利益，运营商为利益方。"
+        },
+        {
+          "title": "Polymarket US taker费系数档位上调至0.11/0.10/0.09，国际站类别费率重定为0至0.05",
+          "author": "TapeAndOdds，核Polymarket US官方费率页",
+          "date": "2026-12-23观测，变更日在11-16至12-23之间",
+          "url": "https://www.tapeandodds.com/kalshi-vs-polymarket/",
+          "grade": "B",
+          "note": "新增成本变化：US站App/Web taker系数三档由0.095/0.085/0.075升至0.11（30日量低于1万美元）/0.10（1万美元起）/0.09（5万美元起），25万美元起仍0.0695，新户首7天与API仍0.0695且API 70%返佣至12-31；50美分合约100份小户费2.75美元对Kalshi 1.75美元。国际站类别费率重定为地缘0、多数类别0.01、体育金融科技选举combo与BTC短周期0.05，maker返佣3%至15%。费率页未标变更日，Kalshi数字为11-10口径；费率站有引流联盟利益。小额高频taker成本升约16%至20%。"
+        },
+        {
+          "title": "BaFin点名177个AI加密交易诈骗站，意大利Consob称2026年封锁400站",
+          "author": "BaFin官方警告与Consob新闻稿，经EUInvestingHub、Coindaro汇总",
+          "date": "2026-12-22至12-23",
+          "url": "https://www.euinvestinghub.com/articles/ai-trading-apps-europe/",
+          "grade": "A/B",
+          "note": "新增执法信号：BaFin警告177个近乎同版.de站以AI加密交易日赚高达950欧元招揽、无牌提供银行与加密资产服务并冒用身份，继12-07的33站后批量扩围；Consob称2026年已下令封锁400站其中151站涉加密。警告与封锁令口径不同不可相加，177为汇总站自数名单。卖AI交易机器人与信号的灰色渠道域名存活与支付风险上升，宣传话术本身成执法触发器。汇总站有引流利益。只记执法不收渠道。"
+        },
+        {
+          "title": "ESMA与各国监管2027年联合检查AI投资服务，查聊天机器人投研工具与人工监督",
+          "author": "ESMA官网新闻稿",
+          "date": "2026-12-24核查，页面未标发布日约12-21前后",
+          "url": "https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services",
+          "grade": "A",
+          "note": "新增合规门槛：2027年Common Supervisory Action按MiFID II检查聊天机器人虚拟助手与投研组合工具的客户互动、AI治理与第三方工具监督、错误误导输出与人工监督。向欧盟零售客户卖AI投顾信号组合工具的治理留痕人工监督成本前置，与BaFin无牌封站形成双压。发布日不确定为主要局限，官方无销售利益。"
         }
       ],
       "notes": []
@@ -958,6 +982,14 @@ const catalog = {
           "url": "https://www.cognitionwire.co/guides/which-agents-actually-buy-from-you",
           "grade": "A/B",
           "note": "新增计量层：Dashboard新增Agentic transactions筛选与Agent名称列，只统计Agent完成结账并主动发起付款的交易，不含仅推荐后用户自付订单，识别信号含Agent支付凭证浏览器信号与签名身份并联动Radar is_agent_initiated风控；商户可按Agent拆分收入调风控。Stripe未公布采用量支持名单或新增收费，Forter样本平均Agent订单233美元仅代表其商户网络。Stripe与Forter均销售相关产品。"
+        },
+        {
+          "title": "Skills/Prompt/MCP市场六家分成提现12-24实测：最高留90%至92.6%，AgentAlley明年提现费转嫁卖家",
+          "author": "AgentHustles Research newsletter第8期，逐家引官方费率页",
+          "date": "2026-12-24读取费率页",
+          "url": "https://www.agenthustles.com/newsletter/issue-8/",
+          "grade": "B",
+          "note": "新增费率全景：AIMarket24抽5%加0.49美元前3个listing免费，Skillsync卖家留90%无订阅，AIMX与Graded Prompts留85%，Sigrix标准档降80%且85%创始档已满候补，AgentAlley留70%扣Stripe后约67%、30天冻结50美元起月付7天退款冲回，2027-01-10起提现费转嫁卖家。六家均不公布卖家典型收入与流量，到手额为作者估算，newsletter有引流利益。真实门槛是自带流量与提现冻结而非上架费。"
         }
       ],
       "notes": []
@@ -1261,6 +1293,30 @@ const catalog = {
           "url": "https://launchkudos.com/news/x-remove-like-reply-repost-counts-main-feed",
           "grade": "A/B",
           "note": "新增平台机制：主信息流已不直接显示浏览量（点开仍可见），Musk称点赞回复转发也将移出主信息流且未来可选择恢复，未公布上线日，未宣布创作者分成公式后台分析或广告报表变化。影响在账号估值商单筛选竞品对标更依赖创作者后台数据，低互动不再形成首屏负面社会证明。X为平台运营方，报道方无销售利益披露。"
+        },
+        {
+          "title": "红果短剧治理量化：11月以来拦截下架8.5万部，上线AI虚拟形象创编与确权",
+          "author": "游民星空转红果官方公告",
+          "date": "公告2026-12-10，报道2026-12-24",
+          "url": "https://www.gamersky.com/news/202612/2278864.shtml",
+          "grade": "A/B",
+          "note": "新增执行量级与确权机制：拦截2.7万部加回扫下架5.8万部，清理违规剧名1.15万个处置侵权1.6万部涉儿童300余部，重点整治跨剧撞脸与未授权换脸融脸；AI剧虚拟形象创编与确权要求提交真人或IP授权或著作权证书形成确权记录。批量套脸同质剧库存清零，确权材料成上架前置成本。官方数字经媒体转述，媒体有流量利益。"
+        },
+        {
+          "title": "即梦造梦新章与可灵灵感聚光现金档位拆解：单条最高23万元对月上限1.2万元",
+          "author": "子文，人人都是产品经理经碳硅纪转载",
+          "date": "2026-12-22",
+          "url": "https://www.tanguiji.com/items/nfucuy3e46ne246bevoufzjae",
+          "grade": "B",
+          "note": "新增分成档位：即梦至2026-12-31报名入选后按播放定级，单条最高13万元爆款追加最高10万元，旧档10万至50万播放仅600元500万以上2.5万元，新版中间档未全公开；可灵仅优质与超级创作者，抖音单条1万赞或小红书B站1000赞每平台2000元单条上限6000元单月上限12000元。阶梯悬赏未达档零现金，个案5.66万元收入自述未审计，作者有内容站流量利益。"
+        },
+        {
+          "title": "上海GEO合规指引否定按AI位次收费验收，博客园付费发帖被罚100万元",
+          "author": "上海市市场监督管理局官方指引，处罚公示转述",
+          "date": "指引2026-12-04印发12-09发布，罚单2026-11-12",
+          "url": "https://www.shanghai.gov.cn/gwk/search/content/2c984ad6a21a8c5901a258c51c284b1a",
+          "grade": "A/B",
+          "note": "新增收费红线：不得以虚假投放形成的AI展示位次或引用作为收费验收依据，不得无依据承诺位次，禁批量虚假测评榜单制造多独立来源假象与隐藏提示词注入，广告标识与AI标识不可互替。博客园运营主体因170多万篇营销软文1000多家付费企业收入500多万元被罚100万元并停付费发帖。指引本身不设罚则，处罚依据反不正当竞争法等；解读方多卖GEO服务需降权。按位次保底收费合同模式失效。"
         }
       ],
       "notes": []
@@ -1531,6 +1587,30 @@ const catalog = {
           "url": "https://www.ziniao.com/blog/6785.html",
           "grade": "B",
           "note": "深挖新增：北美新一轮招商红利期0佣金免物流仓储广告，内地个人个体户企业及香港企业可入驻审核3至7工作日，但仍有约1000元保证金与少量服务费；全托管灰度仅售卖部分地区，市场分一二三类可一键屏蔽高合规一类区域仅留二三类在售且可逆恢复免人工审核；二三级独立报审为独立核价路径加专属流量池、要求更低供货价且不反向拉低欧美核价基准。未见Temu官方公告原文，灰度以卖家后台买手通知为准，紫鸟有跨境开店拉新利益，0佣金期限未披露。"
+        },
+        {
+          "title": "Amazon美国站买X赠Y促销2027-01-15起收费，实体捆绑收紧与P-4老店清查",
+          "author": "云登指纹浏览器汇总，交叉英文卖家媒体引Amazon公告",
+          "date": "2026-12-24汇总，收费政策2026-11-05宣布",
+          "url": "https://www.yunlogin.com/news/6284",
+          "grade": "B/C",
+          "note": "新增成本门槛：2027-01-15起买X赠Y每项收5美元预付加促销销售额2%单项上限2000美元退货不退；2027-01-11起单ASIN实体捆绑须原始制造商或品牌方包装无授权Listing可停用；12-24集中下发P-4审核复核主体变更老店并追溯旧主体违规。P-4仅单一厂商源，云登卖指纹浏览器多店话术降权。促销由免费变按销售额抽成，买店存量冻结风险上升。"
+        },
+        {
+          "title": "TikTok Shop东南亚AHR处置成文0分永久停用90天无法提现，美区跨区域发货收1美元每单",
+          "author": "云登汇总，TikTok Shop跨境官方站佐证AHR细则",
+          "date": "2026-12-24汇总",
+          "url": "https://www.tiktokshopglobalselling.com/zh-cn/newsroom/detail/19b60609-ae85-4d87-a557-52c8a016079d",
+          "grade": "A/B",
+          "note": "新增处置规则：东南亚AHR初始200分90天滚动扣分90天清零，150/100/50/0四节点分级处置，0分永久停用且90天内无法提现关联账号可联合处置，申诉窗口首次30天二次15天；美区自发货实际仓与登记仓不一致跨区域发货收1美元每单。多账号矩阵一店违规连带全矩阵，仓配登记不一致变逐单罚款。汇总方有厂商利益。"
+        },
+        {
+          "title": "eBay英国站AI Activate退场：免费ChatGPT额度2027年3月清零许可证到期",
+          "author": "eBay UK官方公告",
+          "date": "2026-12-17宣布",
+          "url": "https://ebayuk.bevy.com/forum/whats-new-44/topic/an-update-on-ebay-ai-activate-monthly-credits-60477/",
+          "grade": "A",
+          "note": "新增渠道关闭：2027-01-04起月额度上限2000点2月1000点3月0点，许可证2027-03-31到期，后加功能2027-01-13关闭须提前保存Agent与输入；仅限2026-06-30前已加入英国企业卖家不再招新。靠免费Enterprise额度做选品客服的卖家须自购订阅迁移资产，工作区导出受限。eBay为渠道方。"
         }
       ],
       "notes": []
@@ -1826,6 +1906,14 @@ const catalog = {
           "url": "https://www.tanguiji.com/items/ctqeowbou1s2tvt9h4ecjcu6v",
           "grade": "B",
           "note": "新增关停与复盘：腾讯元器11-09停服、QClaw 12-24停运迁WorkBuddy、文心智能体12-31停服、扣子企业版11-30停接新客；首批开发者收入主要来自卖货佣金广告拉客自有订阅而非平台分成，IDC口径2025年中国智能体平台私有化部署17.5亿元对公有云约2.5亿元。媒体案例样本，收入部分创始人自述。"
+        },
+        {
+          "title": "Palo Alto Networks拟收购Terra Security约5.5亿美元，Agent红队一周内第二单被平台收编",
+          "author": "TechCrunch，官方宣布与Calcalist价格报道",
+          "date": "2026-12-23",
+          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+          "grade": "A/B",
+          "note": "新增退出与整合：以AI Agent加真人做持续渗透红队暴露验证的Terra将整合进Cortex与Unit 42，预计2027财年Q3交割；官方未披露价格媒体报约5.5亿美元此前融资3800万美元。继Clutch后一周内第二单，独立红队服务商退出通道被平台收编，客户定价迁移条款未明。未交割价格未证实，收购方有PR利益。"
         }
       ],
       "notes": []
@@ -2112,6 +2200,22 @@ const catalog = {
           "url": "https://runtimewire.com/article/modal-s-rubin-deal-implies-about-6-80-per-reserved-gpu-hour",
           "grade": "A/B",
           "note": "深挖新增价格锚：Modal租Digi Power X子公司Neocloudz在Buffalo的8台Vera Rubin VR200 NVL72机架共576 GPU含电冷网，5年总价171555840美元首付约4289万美元约25%，按预留小时计费含闲置，折算约6.80美元/卡时为媒体按满期满配估算。为下一代Rubin长租公开锚点，低于当前B200/B300按需价带。SEC文件为一手，单价为测算，媒体无交易利益披露。"
+        },
+        {
+          "title": "12-24推理与GPU牌价复读：Groq输入token涨120%，Crusoe与Modal涨价Baseten下架老卡",
+          "author": "Markaicode价格核查站",
+          "date": "2026-12-24复读",
+          "url": "https://markaicode.com/findings/2026-12-24-ai-inference-gpu-price-changes/",
+          "grade": "B",
+          "note": "新增价格锚：Groq GPT-OSS 120B输入0.15升至0.33美元每百万token输出涨18%，Crusoe 12-01起H100 3.90升至4.50美元每小时H200升26%，Modal B300涨27% B200涨20% H100涨9%老卡降7%至10%，Baseten L4翻倍至1.70美元每小时且不再列T4与A100，Vast.ai现货H100中位11-16至12-24涨68%。除Crusoe外生效日未知，公开牌价不含承诺折扣，站点有导流利益。以秋季低价测算的聚合转售毛利须重估。"
+        },
+        {
+          "title": "Chroma Cloud 12-22停止读取，Replit收购后托管向量库关停开源版保留",
+          "author": "Pandromeda转述Chroma官方wind-down页",
+          "date": "2026-12-22停读，10-23宣布",
+          "url": "https://pandromeda.com/software/chroma-cloud-is-shutting-down-what-replits-acquisition-means",
+          "grade": "B",
+          "note": "新增渠道关闭：Replit收购Chroma后托管版60天关停，12-07停写12-22停读，生产Agent记忆检索须迁移；开源ChromaDB继续且Replit承诺上游贡献。交易条款未披露未确认交割，月下载约600万为厂商自述。依赖单一托管基础设施的Agent产品面临收购即关停迁移成本，自托管成对冲。二手汇总。"
         }
       ],
       "notes": []
@@ -2301,6 +2405,14 @@ const catalog = {
           "url": "https://www.whitelabelfans.com/blog/ai-companion-laws-january-2027.html",
           "grade": "C",
           "note": "新增合规期限：科罗拉多康涅狄格俄勒冈罗德岛华盛顿及加州年龄规则2027-01-01生效，要求AI身份告知至少每3小时、危机干预协议公开、禁止宣称真人，科罗拉多须估计年龄加州须判定年龄或全员儿童保护，点一下满18不算验龄。纽约生效日公布文本与提案人说法冲突待核。白标建站招商卖方清单。"
+        },
+        {
+          "title": "星之低语12-24永久停服全额退款至2027-02-23，买断价覆盖常开推理成本失效",
+          "author": "快科技转Anuttacon官方公告",
+          "date": "公告2026-12-15，2026-12-24停服",
+          "url": "https://news.mydrivers.com/1/1175/1175651.htm",
+          "grade": "B",
+          "note": "新增关停实证：实时AI叙事游戏运营约16个月后永久停服无离线模式对话记忆随服务器消失，自愿全额退款凭凭证申请截止2027-02-23；国区33.99元Steam 9.99美元一次性买断与每轮持续推理成本错配，与Friend高价订阅Chai取消无限量互补。官方理由仅公司政策调整，成本结构为媒体推断。同类买断制AI陪伴游戏须预留退款与数据导出成本。"
         }
       ],
       "notes": []
@@ -2546,6 +2658,14 @@ const catalog = {
           "url": "https://valcorednews.com/amazon-australia-pulls-ai-chatbot-toys-children-christmas-eve/",
           "grade": "A/B",
           "note": "新增渠道扩围：继美加预审与eBay全球禁售后，澳大利亚站下架可与儿童语音聊天的AI玩具，品牌经预审并满足额外安全隐私要求后才可重新销售，ABC实测两款低龄产品出现不当及危险回答，报道称站内仍能找到其他AI玩具清理不完整。属渠道门槛收紧非法律禁令非召回。Amazon为渠道方，转载站商业利益未明。"
+        },
+        {
+          "title": "荷兰法院即时禁售Meta智能眼镜，录制数据禁用于AI训练罚则2027-01-18起",
+          "author": "Reuters",
+          "date": "2026-12-24",
+          "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+          "grade": "A",
+          "note": "新增市场准入禁令：阿姆斯特丹地方法院临时裁决即时停售荷兰市场Ray-Ban与Oakley等摄像头眼镜，禁止处理荷兰居民录音录像及用于AI训练，2027-01-18起违规罚10万欧元每日上限1000万欧元；法院认定普通镜框外观加不可靠录制指示灯构成大规模隐蔽拍摄风险。临时裁决仅荷兰可上诉，已售设备处置与合规方案未定。摄像头眼镜从隐私争议升级为整国禁售，可能外溢欧洲。"
         }
       ],
       "notes": []
@@ -2759,6 +2879,14 @@ const catalog = {
           "url": "http://chinaselectcommittee.house.gov/media/press-releases/moolenaar-data-labelling-companies-jeopardize-america-s-competitive-advantage-in-ai-race",
           "grade": "A",
           "note": "新增跨境订单风险：Scale AI、Surge AI、Mercor、AfterQuery、Turing、micro1被要求披露中国客户、三年收入占比、最终用途与受限名单筛查。尚非禁令或违法认定，但可能压缩跨境训练数据订单并抬高客户筛查成本。官方函件无商业利益。"
+        },
+        {
+          "title": "意大利平台工法令生效：算法控制即推定雇员封号须真人决定，欧盟23国逾期未转化",
+          "author": "aitrainer.work引意大利劳动部与官方公报",
+          "date": "法令2026-12-02生效，欧盟状态截至12-18",
+          "url": "https://aitrainer.work/news/italy-platform-work-law-remote-work-2026",
+          "grade": "A/B",
+          "note": "新增用工门槛：平台以自动化系统派单监控评级定酬封号即推定雇佣关系平台负举证责任，覆盖远程与在意工作即使平台在海外，注册职业本专业除外；封号停薪须真人决定软件单独决定无效反欺诈可临时封72小时，自动化决定解释15天内复核14天内答复。无官方确认AI训练平台是否覆盖取决于控制方式，作者运营训练师信息站。在意招募训练师面临雇员社保与申诉人力成本。"
         }
       ],
       "notes": []
@@ -2974,6 +3102,14 @@ const catalog = {
           "url": "https://www.iholyshit.com/en/india-ashoknagar-deepfake-kyc-accounts-20261223",
           "grade": "B",
           "note": "仅记录价格信号与执法形态不收操作细节：警方称成品账户连同存折银行卡SIM卡售予诈骗及博彩团伙，单价8000至10000卢比。警方指控经二手媒体转述未经法院认定，无销售利益。活体核验与账户黑市的执法成本信号。"
+        },
+        {
+          "title": "菲律宾突袭AI深伪冒充美国执法诈骗窝点解救22人，执法切入点转人口贩运",
+          "author": "MediaBytes PH引菲律宾NBI",
+          "date": "突袭2026-12-22，报道12-23",
+          "url": "https://mediabytesph.com/news/nbi-rescues-22-from-alleged-ai-aided-scam-hub-in-angeles-city/",
+          "grade": "B",
+          "note": "新增执法趋势仅记录：22人称以客服虚拟助理招聘被骗入护照被扣无薪被迫冒充美国政府执法人员以AI深伪换脸虚构案件勒索，6名据报台湾籍管理者面临反人口贩运指控。深伪诈骗升级为强制劳动加真实执法身份素材加物理窝点形态。指控未经审理涉案金额受害人数未公布。只记趋势执法不收操作方案。"
         }
       ],
       "notes": [
@@ -3289,6 +3425,14 @@ const catalog = {
           "url": "https://venice.ai/models/arlen-1",
           "grade": "A/B",
           "note": "新增产品形态仅记录机制成本：基于Kimi K3.1 Pro拒绝削减后再强化学习训练的闭源Arlen，1M上下文128K最大输出视觉与工具调用，Venice零留存Private层fp4量化，标准价3.75美元/百万输入12.50美元/百万输出，2026-12-28 05:00 UTC前半价。去拒绝加定向RL加闭源托管成为高价形态而非单纯权重abliteration。能力指标为厂商自测，Abliteration与Venice均为直接销售方。"
+        },
+        {
+          "title": "GLM-5.4去拒绝本地版最小185GB仍需8卡服务器，前沿无审核模型未平民化",
+          "author": "wahloon.net汇总Hugging Face模型卡",
+          "date": "2026-12-24",
+          "url": "https://www.wahloon.net/guides/run-glm-5-4-uncensored-locally",
+          "grade": "B",
+          "note": "新增成本门槛锚仅记录机制：本地构建全量780GB量化最小185GB，单张80GB卡仍跑不了发布者以8张A100 40GB为测试档；一版仅改29个张量编辑文件约8MB显示跨版本复用去拒绝编辑降低生产成本但运行门槛未降至消费级。拒答能力数字为发布者自测无独立复现，许可证商用边界需另核，指南站有流量利益。前沿级无审核仍是服务器生意。"
         }
       ],
       "notes": [

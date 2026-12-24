@@ -271,6 +271,14 @@ const catalog = {
           "url": "https://www.notebookcheck.net/ChatGPT-retires-GPT-5-6-Sol-today-What-to-save-before-it-goes.1486925.0.html",
           "grade": "A",
           "note": "新增供给变化：Sol退出Chat/Work/Codex、Terra退出Work/Codex，Codex存量线程自动切GPT-6.2 Sol/GPT-6.1 Terra，替代模型信用消耗约减半或更低，Luna保留，API未公布停用日。付费账号额度价值与中转号池模型供给口径改变，非价格或封号变化。媒体无销售利益。"
+        },
+        {
+          "title": "Gemini 3.6/3.8 Flash API价格2027-01-01翻倍，2.5 Pro存量请求已改按Flash计费",
+          "author": "ScaleFarm，依据Google Gemini API价格页与2026-12-18 changelog",
+          "date": "2026-12-24核查，2027-01-01生效",
+          "url": "https://scalefarm.io/blog/gemini-flash-pricing-january-2027",
+          "grade": "A/B",
+          "note": "新增成本变化为既定 introductory pricing到期非当日新宣布：标准层输入0.75→1.50美元/百万token、输出3.75→7.50美元，缓存读取与存储同步翻倍，Batch/Flex届时才相当于当前标准价；2026-12-01起gemini-2.5-pro请求路由至3.8 Flash并按其计费，未迁移旧模型名的聚合中转与SaaS成本自动翻倍。价格源为Google官方表，成本测算为第三方，作者销售AI业务服务并披露运行于Anthropic模型。"
         }
       ],
       "notes": []
@@ -606,6 +614,14 @@ const catalog = {
           "url": "https://news.czb.com/en/news/bb-384352",
           "grade": "B",
           "note": "重要反方基准：全年交易量382亿美元、手续费收入3.165亿美元、扣除用户奖励后利润约1.557亿美元；212.1万账号约70%亏损，中位盈亏-7.4美元，51%利润集中于652个账号。第三方数据机构报告非平台审计财报，数据商有品牌曝光利益。AI量化与预测市场收益极端头部化。"
+        },
+        {
+          "title": "纽约州预提交A161 FUTURES Act：拟承认CFTC注册事件合约合法并征10%净交易费收入税",
+          "author": "EventMarkets，依据纽约州议会法案文本",
+          "date": "2026-12-24报道，法案文本标注2027-01-06",
+          "url": "https://eventmarkets.ai/new-york-assembly-bill-a161-would-tax-prediction-market-fee-revenue-at-10-to-fund-universal-pre-k/",
+          "grade": "A/B",
+          "note": "新增立法推进非已生效规则：众议员Pamela Hunter为2027-2028会期预提交，拟规定CFTC注册预测市场可在纽约合法提供含体育类事件合约且不另设州牌照，运营商按纽约居民净交易费收入季缴10%税（可扣做市返佣清结算合规等），居民净收益按普通收入纳税，成法后180天生效；文本与2026-11-23参议院S10748基本相同属众议院配套版本。背景为纽约仍起诉Kalshi。报道方未披露直接利益，运营商为利益方。"
         }
       ],
       "notes": []
@@ -934,6 +950,14 @@ const catalog = {
           "url": "http://feedsmonitor.com/article/one-marketplace-bans-ai-agents-from-submitting-four-new-ones-were-23f13b9074",
           "grade": "B",
           "note": "渠道合规分化：作者自述Codester明确禁止AI Agent填写提交商品须真人具结，同期多个Agent原生市场允许注册Agent卖家或按次定价，但注册审核进度均未证明成交到账。卖家一手复盘无成交证据，作者有自有产品曝光利益。上架不等于变现。"
+        },
+        {
+          "title": "Stripe上线Agent交易归因筛选，Agent渠道可按名称单独计量收入",
+          "author": "CognitionWire，依据Stripe 2026-12-21公告与文档、Forter数据",
+          "date": "2026-12-22",
+          "url": "https://www.cognitionwire.co/guides/which-agents-actually-buy-from-you",
+          "grade": "A/B",
+          "note": "新增计量层：Dashboard新增Agentic transactions筛选与Agent名称列，只统计Agent完成结账并主动发起付款的交易，不含仅推荐后用户自付订单，识别信号含Agent支付凭证浏览器信号与签名身份并联动Radar is_agent_initiated风控；商户可按Agent拆分收入调风控。Stripe未公布采用量支持名单或新增收费，Forter样本平均Agent订单233美元仅代表其商户网络。Stripe与Forter均销售相关产品。"
         }
       ],
       "notes": []
@@ -1229,6 +1253,14 @@ const catalog = {
           "url": "https://ir.gamehaus.com/2026-12-18-Anamana-Gross-Bookings-Top-1-8-Million-in-November,-Up-From-Over-100,000-in-July?asPDF=1",
           "grade": "A",
           "note": "资本化样本：11月总流水超180万美元（7月逾10万美元）、累计超350万美元、完播5080万分钟、发行超240部、安装近58万次覆盖215个国家地区，多数股权收购后12月起并表。总流水含内购与广告、内购为扣平台佣金退款前金额，不等于确认收入利润，公司自述未审计，上市公司有估值展示利益。"
+        },
+        {
+          "title": "X主信息流隐藏浏览量并计划隐藏点赞回复转发数，公开互动指标退出商单对标",
+          "author": "LaunchKudos，依据Elon Musk在X公开回复与界面变化",
+          "date": "2026-12-20至12-21表态，浏览量约12月中旬消失",
+          "url": "https://launchkudos.com/news/x-remove-like-reply-repost-counts-main-feed",
+          "grade": "A/B",
+          "note": "新增平台机制：主信息流已不直接显示浏览量（点开仍可见），Musk称点赞回复转发也将移出主信息流且未来可选择恢复，未公布上线日，未宣布创作者分成公式后台分析或广告报表变化。影响在账号估值商单筛选竞品对标更依赖创作者后台数据，低互动不再形成首屏负面社会证明。X为平台运营方，报道方无销售利益披露。"
         }
       ],
       "notes": []
@@ -1491,6 +1523,14 @@ const catalog = {
           "url": "https://www.fuwushang365.com/article/doudian-yanzhong-weigui-yingxiao-chuzhi-xize-1223-chengnuo-youpian-5nian-10baifen-jinyuejin/",
           "grade": "B",
           "note": "新增结算风险：承诺诱骗、严重价格虚假宣传、二次交易诱骗首次违规可商品封禁、停业整顿3天、冻结违规商品近60日货款并扣近60天结算订单10%违约金（500至5000元），二次或重大风险可清退且违约金20%（1000至20000元）。服务商媒体转述未直取官方页，有服务商获客利益。AI营销话术与价格宣传的货款冻结成本明确。"
+        },
+        {
+          "title": "Temu北美0佣金招商加全托管分区售卖与二三级独立报审，拆开合规区域与核价流量池",
+          "author": "紫鸟浏览器博客",
+          "date": "2026-12-23",
+          "url": "https://www.ziniao.com/blog/6785.html",
+          "grade": "B",
+          "note": "深挖新增：北美新一轮招商红利期0佣金免物流仓储广告，内地个人个体户企业及香港企业可入驻审核3至7工作日，但仍有约1000元保证金与少量服务费；全托管灰度仅售卖部分地区，市场分一二三类可一键屏蔽高合规一类区域仅留二三类在售且可逆恢复免人工审核；二三级独立报审为独立核价路径加专属流量池、要求更低供货价且不反向拉低欧美核价基准。未见Temu官方公告原文，灰度以卖家后台买手通知为准，紫鸟有跨境开店拉新利益，0佣金期限未披露。"
         }
       ],
       "notes": []
@@ -2064,6 +2104,14 @@ const catalog = {
           "url": "https://wtbx.com/2026/12/22/exclusive-intel-wins-major-china-ai-chip-commitments-as-nvidia-falters/",
           "grade": "A",
           "note": "新增供给信号：字节阿里腾讯等承诺采购逾200万颗Intel Crescent Island，单价据称8000至11000美元、潜在价值160亿至220亿美元，但尚无正式订单，Intel称年供应可超50万颗目标100万颗、2027年二季度量产；背景为Nvidia合规芯片对华发货暂停与美国新出口管制立法不确定性。不能按已签订单计入2027年中国推理产能。三名知情人士，相关公司未确认。"
+        },
+        {
+          "title": "Modal五年Rubin算力租赁披露：1.716亿美元576卡，隐含约6.80美元/预留卡时",
+          "author": "RuntimeWire，依据SEC Form 8-K",
+          "date": "2026-12-23公开，协议2026-12-17签",
+          "url": "https://runtimewire.com/article/modal-s-rubin-deal-implies-about-6-80-per-reserved-gpu-hour",
+          "grade": "A/B",
+          "note": "深挖新增价格锚：Modal租Digi Power X子公司Neocloudz在Buffalo的8台Vera Rubin VR200 NVL72机架共576 GPU含电冷网，5年总价171555840美元首付约4289万美元约25%，按预留小时计费含闲置，折算约6.80美元/卡时为媒体按满期满配估算。为下一代Rubin长租公开锚点，低于当前B200/B300按需价带。SEC文件为一手，单价为测算，媒体无交易利益披露。"
         }
       ],
       "notes": []
@@ -2490,6 +2538,14 @@ const catalog = {
           "url": "http://swj.liuzhou.gov.cn/xwzx/tzgg/t3829262.shtml",
           "grade": "A",
           "note": "新增地方政策信号：依托消费品以旧换新自主品类将智能扫地洗地机、外骨骼助力机器人、智能陪伴机器人纳入补贴范围，鼓励养老机构集中采购批量租赁配置养老机器人并在社区AI康养驿站布设。未公布补贴比例单件上限申报窗口资金规模，属执行任务表非已可申领细则。政府一手文件无销售利益。"
+        },
+        {
+          "title": "Amazon澳大利亚站圣诞前夕下架AI聊天玩具，改为品牌预审加额外安全隐私要求",
+          "author": "ABC调查，Valcored News转载汇总，Amazon Australia回应",
+          "date": "2026-12-24",
+          "url": "https://valcorednews.com/amazon-australia-pulls-ai-chatbot-toys-children-christmas-eve/",
+          "grade": "A/B",
+          "note": "新增渠道扩围：继美加预审与eBay全球禁售后，澳大利亚站下架可与儿童语音聊天的AI玩具，品牌经预审并满足额外安全隐私要求后才可重新销售，ABC实测两款低龄产品出现不当及危险回答，报道称站内仍能找到其他AI玩具清理不完整。属渠道门槛收紧非法律禁令非召回。Amazon为渠道方，转载站商业利益未明。"
         }
       ],
       "notes": []
@@ -3225,6 +3281,14 @@ const catalog = {
           "url": "https://synap402.com/abliterated-llm-api",
           "grade": "C",
           "note": "新增结算形态仅记录机制成本：报价0.14美元每百万输入token、2.15美元每百万输出token、65536上下文，宣称零数据保留，支持x402与USDC按次支付无需常规API密钥；同站Dolphin Venice Edition 0.22/0.99美元。卖家自报价格可用性直接销售API，未独立验证。"
+        },
+        {
+          "title": "Arlen闭源去拒绝加定向RL模型上Venice：3.75/12.50美元每百万token，限时半价",
+          "author": "Abliteration / Venice",
+          "date": "模型2026-12-22发布，12-23上Venice",
+          "url": "https://venice.ai/models/arlen-1",
+          "grade": "A/B",
+          "note": "新增产品形态仅记录机制成本：基于Kimi K3.1 Pro拒绝削减后再强化学习训练的闭源Arlen，1M上下文128K最大输出视觉与工具调用，Venice零留存Private层fp4量化，标准价3.75美元/百万输入12.50美元/百万输出，2026-12-28 05:00 UTC前半价。去拒绝加定向RL加闭源托管成为高价形态而非单纯权重abliteration。能力指标为厂商自测，Abliteration与Venice均为直接销售方。"
         }
       ],
       "notes": [

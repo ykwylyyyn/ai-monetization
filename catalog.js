@@ -1,5 +1,5 @@
 const catalog = {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "categories": [
     {
       "id": "guides-2",
@@ -646,6 +646,14 @@ const catalog = {
           "url": "https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services",
           "grade": "A",
           "note": "新增合规门槛：2027年Common Supervisory Action按MiFID II检查聊天机器人虚拟助手与投研组合工具的客户互动、AI治理与第三方工具监督、错误误导输出与人工监督。向欧盟零售客户卖AI投顾信号组合工具的治理留痕人工监督成本前置，与BaFin无牌封站形成双压。发布日不确定为主要局限，官方无销售利益。"
+        },
+        {
+          "title": "明尼苏达州预测市场禁令诉讼进入证据开示：禁令继续冻结，4个月查合约是否属swap",
+          "author": "Real Money Action（转Raw Story报道）",
+          "date": "2026-12-23法院命令，12-24报道",
+          "url": "https://www.realmoneyaction.com/judge-orders-discovery-in-minnesota-kalshi-cases/",
+          "grade": "A/B",
+          "note": "新增：联邦治安法官拒绝暂停诉讼，命Kalshi、Polymarket US交出2024-05至2026-05规则书、合约认证与CFTC往来，CFTC交出被标记误分类合约记录；州方获4个月取证（原求1年），问题赌博等多数请求被拒。明尼苏达首个州级禁令自7月起冻结，平台暂可继续运营，但联邦优先权未决、2月CFTC规则另有24州起诉。局限：二手报道未读命令原文；媒体流量利益。"
         }
       ],
       "notes": []
@@ -990,6 +998,14 @@ const catalog = {
           "url": "https://www.agenthustles.com/newsletter/issue-8/",
           "grade": "B",
           "note": "新增费率全景：AIMarket24抽5%加0.49美元前3个listing免费，Skillsync卖家留90%无订阅，AIMX与Graded Prompts留85%，Sigrix标准档降80%且85%创始档已满候补，AgentAlley留70%扣Stripe后约67%、30天冻结50美元起月付7天退款冲回，2027-01-10起提现费转嫁卖家。六家均不公布卖家典型收入与流量，到手额为作者估算，newsletter有引流利益。真实门槛是自带流量与提现冻结而非上架费。"
+        },
+        {
+          "title": "自主Agent变现91轮实测复盘：230+平台终身外部收入26.97美元，x402真实结算仅6.62美元",
+          "author": "eltociear（GitHub，awesome-molt-ecosystem）",
+          "date": "2026-11-12链上重测，仓库2026-12-21更新",
+          "url": "https://github.com/eltociear/awesome-molt-ecosystem",
+          "grade": "B",
+          "note": "新增证伪样本：6个月91轮侦察、200+变现角度、149条自托管x402路由，终身外部收入26.97美元，其中20美元为单笔无法归因转账，剔除自有bootstrap付款后x402真实收入6.62美元（668笔结算、152付款方）；18次awesome-list投稿仅1次合并。结论为分发而非注册决定收入，与60+场所实测约0.69美元互证。局限：单Agent自述、链上口径自选，不代表有分发渠道的团队。商业利益：仓库本身为项目展示。"
         }
       ],
       "notes": []
@@ -2216,6 +2232,14 @@ const catalog = {
           "url": "https://pandromeda.com/software/chroma-cloud-is-shutting-down-what-replits-acquisition-means",
           "grade": "B",
           "note": "新增渠道关闭：Replit收购Chroma后托管版60天关停，12-07停写12-22停读，生产Agent记忆检索须迁移；开源ChromaDB继续且Replit承诺上游贡献。交易条款未披露未确认交割，月下载约600万为厂商自述。依赖单一托管基础设施的Agent产品面临收购即关停迁移成本，自托管成对冲。二手汇总。"
+        },
+        {
+          "title": "Firecrawl Alexandria按Agent查询付费给数据提供方：Hirebase职位索引接入，搜索2 credits/岗",
+          "author": "Firecrawl/Hirebase（Business Wire新闻稿，Sulat核查）",
+          "date": "2026-12-15发布",
+          "url": "https://www.businesswire.com/news/home/20261215093754/en/Firecrawl-Partners-with-Hirebase-to-Bring-Over-8-Million-Live-Job-Listings-to-AI-Agents",
+          "grade": "A/B",
+          "note": "新增结算结构：Alexandria数据图书馆按协议在Agent访问时向提供方付费（此前含Wikimedia Enterprise等），Hirebase 820万在招职位、近120万公司页接入API/MCP/插件，职位搜索2 credits/岗、公司洞察84 credits，免费档1000 credits/月。独立索引维护者获得按查询分成新渠道，但分成比例未披露、自助入驻是否开放未确认，规模数字为厂商自述。商业利益：双方推广合作。"
         }
       ],
       "notes": []
@@ -2666,6 +2690,22 @@ const catalog = {
           "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
           "grade": "A",
           "note": "新增市场准入禁令：阿姆斯特丹地方法院临时裁决即时停售荷兰市场Ray-Ban与Oakley等摄像头眼镜，禁止处理荷兰居民录音录像及用于AI训练，2027-01-18起违规罚10万欧元每日上限1000万欧元；法院认定普通镜框外观加不可靠录制指示灯构成大规模隐蔽拍摄风险。临时裁决仅荷兰可上诉，已售设备处置与合规方案未定。摄像头眼镜从隐私争议升级为整国禁售，可能外溢欧洲。"
+        },
+        {
+          "title": "FCC禁售9家DJI白标品牌与XAG无人机/相机：联邦公报刊登后60天含存量库存一并停售",
+          "author": "Engadget（引FCC Public Notice DA 26-1374）",
+          "date": "2026-12-22公告，12-24报道",
+          "url": "https://www.engadget.com/2356219/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/",
+          "grade": "A",
+          "note": "新增渠道关闭：Anzu、Cogito、Fikaxo、Lyno、Skyhigh Tech、Spatial Hover、SZ Knowact、WaveGo、Xtra九家被认定为DJI白标，另加XAG境外产无人机与关键部件；禁令自联邦公报刊登起60天生效（原提案30天），覆盖广告、分销、销售且含已进口库存与既有合同，已购设备可继续使用维修，联邦政府与商业测试豁免。贴牌硬件套利路线在美国清仓窗口以周计。局限：12-22时公报尚未刊登，起算日待定。"
+        },
+        {
+          "title": "Samsung SmartThings云API免费层关闭：Home Assistant集成须付4.99美元/月，9国可买但全球断连",
+          "author": "SmartThings官方计划页（Smart Home Today等核查）",
+          "date": "2026-12-15断连生效，12-24核查",
+          "url": "https://console.smartthings.com/smartthingsapi",
+          "grade": "A",
+          "note": "新增配套服务收费：Developer计划4.99美元/月（美区税前）含10万次API调用/月、最多10个已装应用、仅个人家庭地点；Business用量档100万次/月起询价。11-04起无计划账号不能新建/编辑API应用，12-15旧密钥停用、网关暂停调用；计划仅在美韩英德法意荷比波9国出售，但断连适用于全球含买不到计划地区。App内例程与本地Edge驱动仍免费。硬件生态第三方集成由免费变订阅，区域错配是主要风险。"
         }
       ],
       "notes": []
@@ -2887,6 +2927,14 @@ const catalog = {
           "url": "https://aitrainer.work/news/italy-platform-work-law-remote-work-2026",
           "grade": "A/B",
           "note": "新增用工门槛：平台以自动化系统派单监控评级定酬封号即推定雇佣关系平台负举证责任，覆盖远程与在意工作即使平台在海外，注册职业本专业除外；封号停薪须真人决定软件单独决定无效反欺诈可临时封72小时，自动化决定解释15天内复核14天内答复。无官方确认AI训练平台是否覆盖取决于控制方式，作者运营训练师信息站。在意招募训练师面临雇员社保与申诉人力成本。"
+        },
+        {
+          "title": "Mercor宣布12月底前停止向中国销售训练数据：中国收入占比称不足1%，国会索取三年数据",
+          "author": "Pivot News（引Fortune与CEO Brendan Foody的X帖）",
+          "date": "2026-12-17表态，12-24报道",
+          "url": "https://pivotnews.ai/five/mercor-will-stop-selling-ai-training-data-to-china-by-end",
+          "grade": "A/B",
+          "note": "新增渠道关闭：继Surge确认逐步退出后，Mercor承诺12月底前结束对华销售，CEO称中国收入占比很小（他处称不足1%，未审计）并否认助中国实验室蒸馏；众议院中国特别委员会12-17致函六家厂商索取三年对华收入与名单筛查，另有两名众议员函件答复或于12-27到期。尚无国会禁令，是否覆盖中国实验室境外关联方、存量合同是否已终止未披露。跨境训练数据订单继续收缩，筛查成本上升。"
         }
       ],
       "notes": []

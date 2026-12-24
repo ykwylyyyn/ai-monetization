@@ -263,6 +263,14 @@ const catalog = {
           "url": "https://aitoolsthisweek.com/claude-opus-5-6-data-retention",
           "grade": "B",
           "note": "新增合规门槛：Opus 5.6列为Covered Model，API与云平台提示词输出强制保留30天含多数原ZDR客户，不合规请求返回400；例外为Enterprise Frontier Safeguards、Legacy ZDR内部用途例外、Verification Portal，或停留Opus 5.5，消费档不变，Opus 4.5 API 2027-01-22退役。以零保留为卖点的中转与企业部署在5.6上失效。工具站引流，多源一致引用官方说明。"
+        },
+        {
+          "title": "GPT-5.6 Sol/Terra在ChatGPT与Codex退役生效，替代模型信用消耗约减半",
+          "author": "OpenAI官方发布说明经Notebookcheck转述",
+          "date": "2026-12-23生效，11-23预告",
+          "url": "https://www.notebookcheck.net/ChatGPT-retires-GPT-5-6-Sol-today-What-to-save-before-it-goes.1486925.0.html",
+          "grade": "A",
+          "note": "新增供给变化：Sol退出Chat/Work/Codex、Terra退出Work/Codex，Codex存量线程自动切GPT-6.2 Sol/GPT-6.1 Terra，替代模型信用消耗约减半或更低，Luna保留，API未公布停用日。付费账号额度价值与中转号池模型供给口径改变，非价格或封号变化。媒体无销售利益。"
         }
       ],
       "notes": []
@@ -590,6 +598,14 @@ const catalog = {
           "url": "https://dexsheet.com/changes/2026-12-13-lighter-plus-accounts-pay-1-bp-taker-0-4-bp-maker/",
           "grade": "B",
           "note": "新增成本与准入变化：Plus档maker 0.005%降至0.004%、taker 0.005%升至0.01%翻倍，Standard零费与Advanced不变；条款新增土耳其为禁区即时生效。买API限额的taker型量化做市往返成本翻倍。DexSheet引流，官方文档与API费率交叉核实。"
+        },
+        {
+          "title": "Polymarket 2026年度数据：约70%账号亏损，51%利润集中于0.03%账号",
+          "author": "PolyBeats年度报告经BlockBeats报道",
+          "date": "2026-12-23",
+          "url": "https://news.czb.com/en/news/bb-384352",
+          "grade": "B",
+          "note": "重要反方基准：全年交易量382亿美元、手续费收入3.165亿美元、扣除用户奖励后利润约1.557亿美元；212.1万账号约70%亏损，中位盈亏-7.4美元，51%利润集中于652个账号。第三方数据机构报告非平台审计财报，数据商有品牌曝光利益。AI量化与预测市场收益极端头部化。"
         }
       ],
       "notes": []
@@ -902,6 +918,22 @@ const catalog = {
           "url": "https://emergent.fm/news/669",
           "grade": "B",
           "note": "截止后真新增结算结构：公开OSI许可GitHub仓库维护者可申请无star提交量门槛，入选最高1万美元每月Exa API额度月重置加最高1000美元每月现金，含集成支持与用户折扣码，fork归档禁用仓库不合格。API厂商以额度现金换开源生态集成，降低冷启动搜索API成本，但额度不可提现入选标准未公开。Exa获客生态绑定，聚合站转述未直达原文。"
+        },
+        {
+          "title": "RapidAPI脱离Nokia独立，路线图转向AI Agent API计量与计费",
+          "author": "RapidAPI官方新闻稿（PR Newswire）",
+          "date": "2026-12-23",
+          "url": "https://www.prnewswire.com/news-releases/rapidapi-the-api-marketplace-becomes-an-independent-company-302974187.html",
+          "grade": "A",
+          "note": "新增渠道信号未落地：Jumeau Capital收购Nokia的Public API Marketplace业务，RapidAPI独立运营，现有目录已通过MCP向Agent开放，下一步把访问计量计费延伸到直接调用API的Agent；未公布分成费率上线日，不能当已开通结算渠道。收购方官方宣传，财务条款未披露。"
+        },
+        {
+          "title": "传统代码市场禁止Agent代提交，与Agent原生市场分化",
+          "author": "Daniel（台湾独立开发者，Dev.to）经FeedsMonitor转载",
+          "date": "2026-12-23",
+          "url": "http://feedsmonitor.com/article/one-marketplace-bans-ai-agents-from-submitting-four-new-ones-were-23f13b9074",
+          "grade": "B",
+          "note": "渠道合规分化：作者自述Codester明确禁止AI Agent填写提交商品须真人具结，同期多个Agent原生市场允许注册Agent卖家或按次定价，但注册审核进度均未证明成交到账。卖家一手复盘无成交证据，作者有自有产品曝光利益。上架不等于变现。"
         }
       ],
       "notes": []
@@ -1173,6 +1205,30 @@ const catalog = {
           "url": "https://press.team.blue/278038-otterlyai-joins-team-blue-to-help-businesses-be-discovered-in-the-age-of-ai/",
           "grade": "A",
           "note": "新增渠道整合信号：欧洲SMB软件集团取得OtterlyAI多数股权创始人留任，称逾4万营销用户监测ChatGPT Claude与Google AI Overviews品牌提及引用，公开定价锚约Lite 29欧元每月至Premium 489欧元每月。交易价格持股比例未披露。收购双方官方披露。"
+        },
+        {
+          "title": "抖音小站开放PC端：AI互动小游戏进推荐流，暂无现金分成",
+          "author": "睿奇Re7（X）经好文集转载",
+          "date": "2026-12-23",
+          "url": "https://haowenji.com/articles/x-2135493700881100800",
+          "grade": "B",
+          "note": "深挖新增渠道：抖音小站12-15竖屏、12-21横屏、12-23手册排定PC端开放，首期投稿可申请100至5000元DOU+扶持不可提现；抖音小站、兴趣卡、B站Toy均无普通创作者按播放现金分成，收益主要是获客涨粉商单模板销售与定向合作。小红书小工具付费规则与赞赏API内测、B站包月充电接口为对照。作者查阅官方文档，流量收益案例为转述，有引流利益。"
+        },
+        {
+          "title": "微信小程序短剧2027年一季度激励：优质新剧最高100%、改编剧最高105%",
+          "author": "剧短短转述微信短剧内容中心通知",
+          "date": "2026-12-22报道，活动2027-01-01至03-31",
+          "url": "https://www.juduanduan.com/2026/1222/9962.shtml",
+          "grade": "B",
+          "note": "深挖新增结算：联合发行最高100%收入激励，优质新剧选中后6日享优质分成单部封顶50万元、人均播放时长不低于15分钟；公众号小说改编剧额外5%现金分成，命中优质最高整体105%，小说须上线15天阅读不低于1000并守30天优先发行；流量主最高60%。行业媒体转述未直核官方原文，现金与广告金构成待后台复核。"
+        },
+        {
+          "title": "海外AI短剧Anamana 11月流水超180万美元，12月起并表",
+          "author": "Gamehaus Holdings官方公告与SEC Form 6-K",
+          "date": "2026-12-18发布、12-21提交SEC",
+          "url": "https://ir.gamehaus.com/2026-12-18-Anamana-Gross-Bookings-Top-1-8-Million-in-November,-Up-From-Over-100,000-in-July?asPDF=1",
+          "grade": "A",
+          "note": "资本化样本：11月总流水超180万美元（7月逾10万美元）、累计超350万美元、完播5080万分钟、发行超240部、安装近58万次覆盖215个国家地区，多数股权收购后12月起并表。总流水含内购与广告、内购为扣平台佣金退款前金额，不等于确认收入利润，公司自述未审计，上市公司有估值展示利益。"
         }
       ],
       "notes": []
@@ -1427,6 +1483,14 @@ const catalog = {
           "url": "https://sellthrough.co/insights/tiktok-shop-fbt-full-container-program-december-2026",
           "grade": "B",
           "note": "新增履约门槛结构：FBT整柜入仓计划邀请制、经客户成功或账户经理，非大件首轮示例最低5柜后续3柜、大件3柜后续2柜，公开条款不写折扣仓储或运费补贴，权益可修改撤销且不保证结果，违规可调权益收费罚金直至移出。区别于4-9月按已售件数返10%履约费每件最高1美元的公开激励：库存与跨境物流资金须售前占用，风险由卖家先行承担，参加前应把收益拿到书面。作者为电商服务商。"
+        },
+        {
+          "title": "抖音电商严重违规营销处置细则12-23挂出：冻结60日货款加10%违约金",
+          "author": "服务商365资料编辑组转述规则中心",
+          "date": "2026-12-23挂出、12-24报道",
+          "url": "https://www.fuwushang365.com/article/doudian-yanzhong-weigui-yingxiao-chuzhi-xize-1223-chengnuo-youpian-5nian-10baifen-jinyuejin/",
+          "grade": "B",
+          "note": "新增结算风险：承诺诱骗、严重价格虚假宣传、二次交易诱骗首次违规可商品封禁、停业整顿3天、冻结违规商品近60日货款并扣近60天结算订单10%违约金（500至5000元），二次或重大风险可清退且违约金20%（1000至20000元）。服务商媒体转述未直取官方页，有服务商获客利益。AI营销话术与价格宣传的货款冻结成本明确。"
         }
       ],
       "notes": []
@@ -1714,6 +1778,14 @@ const catalog = {
           "url": "https://arcticwolf.com/resources/press-releases/arctic-wolf-announces-intent-to-acquire-rad-security-to-help-organizations-secure-agentic-ai/",
           "grade": "A",
           "note": "新增企业Agent治理并购：逾1.1万客户的托管安全商收购AgentKeeper的AI应用Agent与MCP发现治理拦截能力，交易价格未披露，收购后存续调价未承诺。AgentKeeper公开价锚免费1工作站、Pro约15美元每月、Team年付23美元每工作站每月。收购方官方披露。"
+        },
+        {
+          "title": "智能体商店关停落地：QClaw 12-24停运，收入靠卖货广告而非平台分成",
+          "author": "钛媒体新眸经碳硅纪转载",
+          "date": "2026-12-22复盘、QClaw 2026-12-24停运",
+          "url": "https://www.tanguiji.com/items/ctqeowbou1s2tvt9h4ecjcu6v",
+          "grade": "B",
+          "note": "新增关停与复盘：腾讯元器11-09停服、QClaw 12-24停运迁WorkBuddy、文心智能体12-31停服、扣子企业版11-30停接新客；首批开发者收入主要来自卖货佣金广告拉客自有订阅而非平台分成，IDC口径2025年中国智能体平台私有化部署17.5亿元对公有云约2.5亿元。媒体案例样本，收入部分创始人自述。"
         }
       ],
       "notes": []
@@ -1976,6 +2048,22 @@ const catalog = {
           "url": "https://datalicensingnews.com/news/kaiwang-data-opens-beijing-physical-ai-data-store-hourly-pricing/",
           "grade": "B",
           "note": "新增公开零售价锚：亦庄实体店办公工业零售家庭物流人类动作数据50至200元每小时，厂商自称2026年采集88.5万小时、9月收入5000万元、单月新订单超1亿元，预售20万小时手套数据计划开源1万小时核心集。收入订单未审计，厂商开业宣传。"
+        },
+        {
+          "title": "B200租赁中位价周涨9.6%至8.39美元每小时，RTX PRO 6000周跌8.3%",
+          "author": "Cheap GPUs价格报告",
+          "date": "2026-12-23",
+          "url": "https://cheap-gpus.com/reports/2026-12-23",
+          "grade": "B",
+          "note": "新增现货价格信号：30至34家供应商386个在架报价口径下B200按需中位8.39美元每小时周涨9.6%、最低5.98美元，RTX PRO 6000中位1.89美元周跌8.3%，H100中位3.26美元周跌1.8%，A100中位1.61美元处30日高位。与2027年1月预留牌价涨价口径不同，中位价受样本构成影响。价格站订阅引流。"
+        },
+        {
+          "title": "Intel Crescent Island获中国云厂商逾200万颗采购承诺，尚无正式订单",
+          "author": "Reuters媒体调查",
+          "date": "2026-12-22",
+          "url": "https://wtbx.com/2026/12/22/exclusive-intel-wins-major-china-ai-chip-commitments-as-nvidia-falters/",
+          "grade": "A",
+          "note": "新增供给信号：字节阿里腾讯等承诺采购逾200万颗Intel Crescent Island，单价据称8000至11000美元、潜在价值160亿至220亿美元，但尚无正式订单，Intel称年供应可超50万颗目标100万颗、2027年二季度量产；背景为Nvidia合规芯片对华发货暂停与美国新出口管制立法不确定性。不能按已签订单计入2027年中国推理产能。三名知情人士，相关公司未确认。"
         }
       ],
       "notes": []
@@ -2394,6 +2482,14 @@ const catalog = {
           "url": "https://www.cihaiai.cn/article/6b2b957b8e9f09561969ca96/",
           "grade": "A/B",
           "note": "新增渠道账本：退货设备经清算商打包折价进二手租赁，闲鱼小米AI眼镜标价1999元挂570元非全新无三包，租赁日租普遍40至120元多为3天起租押金约2000元信用免押，体验价低至9.9元租3天；从业者称折旧磨损电池违约物流吃掉租金。媒体挂牌观察，销量为机构口径。"
+        },
+        {
+          "title": "柳州人工智能加消费任务表：智能陪伴机器人纳入以旧换新补贴、养老机器人批量租赁",
+          "author": "柳州市商务局等8部门",
+          "date": "2026-12-23发布",
+          "url": "http://swj.liuzhou.gov.cn/xwzx/tzgg/t3829262.shtml",
+          "grade": "A",
+          "note": "新增地方政策信号：依托消费品以旧换新自主品类将智能扫地洗地机、外骨骼助力机器人、智能陪伴机器人纳入补贴范围，鼓励养老机构集中采购批量租赁配置养老机器人并在社区AI康养驿站布设。未公布补贴比例单件上限申报窗口资金规模，属执行任务表非已可申领细则。政府一手文件无销售利益。"
         }
       ],
       "notes": []
@@ -2591,6 +2687,22 @@ const catalog = {
           "url": "https://waibaobikeng.com/posts/crowdgen-jiedan-kaopu-ma/",
           "grade": "B",
           "note": "新增中国区准入与价格锚：crowdgen.com已301跳转Appen Experts，证件清单明确接受中国大陆身份证护照驾照，但首页100美元以上每小时、软件工程师最高150美元与中国区普通话上海话转录最高6.97美元每小时落差极大，后者约20小时每周经Upwork月结叠加其费用。资格测试默认无薪、多数项目仅付被接受提交，常规月结45-50天，中国本地银行提现扣1.36美元加1.53%，实名禁VPN失败可能不可重试，平台可无通知停号、累计赔偿上限仅10美元，2024迁移曾大面积延迟付款。未见卖课邀请码，站点以避坑内容获客。"
+        },
+        {
+          "title": "DataAnnotation通用任务时薪据报降至25美元以下、菲律宾项目关闭",
+          "author": "Josh（Breaking Even周报）",
+          "date": "2026-12-21周报覆盖12-14至12-21",
+          "url": "https://breakingeven.online/newsletter/2026-12-21?utm_source=breakingeven&utm_medium=email&utm_campaign=97-new-jobs-126-closed-alignerr-mood-down-26",
+          "grade": "B",
+          "note": "新增时薪与渠道变化：通用任务据报由40美元以上降至25美元或以下、菲律宾被排除于全部项目，Outlier封号波及精英层长期工作者，Alignerr有40至72小时工作未付及账号锁定报告。主要来自Reddit实操者汇总未获平台确认，站点运营训练平台排名与订阅。"
+        },
+        {
+          "title": "美国众议院特别委员会向六家AI数据公司索取对华销售资料",
+          "author": "House Select Committee on China官方函件",
+          "date": "2026-12-17",
+          "url": "http://chinaselectcommittee.house.gov/media/press-releases/moolenaar-data-labelling-companies-jeopardize-america-s-competitive-advantage-in-ai-race",
+          "grade": "A",
+          "note": "新增跨境订单风险：Scale AI、Surge AI、Mercor、AfterQuery、Turing、micro1被要求披露中国客户、三年收入占比、最终用途与受限名单筛查。尚非禁令或违法认定，但可能压缩跨境训练数据订单并抬高客户筛查成本。官方函件无商业利益。"
         }
       ],
       "notes": []
@@ -2790,6 +2902,22 @@ const catalog = {
           "url": "https://egov.eletsonline.com/2026/12/i4c-cyber-fraud-mitigation-centre/",
           "grade": "A",
           "note": "新增执法基础设施量级仅记录趋势：Suspect Registry拦截38,822.08亿卢比可疑交易、封禁1,858,567张SIM与615,250个IMEI、共享3,613,200个一级骡子账户，Samanvaya促成72,548人逮捕，号码设备账户三重黑名单联动抬高接码与骡子账户存活成本。政府累计口径未经独立审计。"
+        },
+        {
+          "title": "Google拟2027年1月禁止Ad Manager及360系列未经授权自主浏览器访问",
+          "author": "Search Engine Roundtable报道Google客户邮件",
+          "date": "2026-12-23",
+          "url": "https://www.newdesigngroup.ca/blog/google-ad-manager-bans-autonomous-browsers-2027/",
+          "grade": "B",
+          "note": "仅记录渠道封禁信号：Ad Manager、Search Ads 360、Display and Video 360、Campaign Manager 360、Authorized Buyers将禁止未经许可AI浏览器Agent操作界面，Google Ads不在名单，官方API与MCP仍为合规路径。媒体转述客户邮件未在公开政策页核到新文本，报道站有营销获客利益。刷量代投与浏览器自动化工具可用性收紧。"
+        },
+        {
+          "title": "印度深伪绕过银行视频KYC团伙被捕，假账户售价约90至112美元",
+          "author": "iHolyShit转述警方通报",
+          "date": "2026-12-22公布、12-23报道",
+          "url": "https://www.iholyshit.com/en/india-ashoknagar-deepfake-kyc-accounts-20261223",
+          "grade": "B",
+          "note": "仅记录价格信号与执法形态不收操作细节：警方称成品账户连同存折银行卡SIM卡售予诈骗及博彩团伙，单价8000至10000卢比。警方指控经二手媒体转述未经法院认定，无销售利益。活体核验与账户黑市的执法成本信号。"
         }
       ],
       "notes": [
@@ -3089,6 +3217,14 @@ const catalog = {
           "url": "https://openuncensored.com/blog/glm-5-4-uncensored",
           "grade": "B/C",
           "note": "截止后真新增合法托管价格锚：754B MoE旗舰去拒绝版权重780GB自托管需4乘B300量级，托管API已上线上下文131,072、输入1.40缓存0.26输出4.40美元每百万token，门槛从自建集群降到按量付费。拒绝92降至0与MMLU变化为卖方自测未独立复核，厂商销售该API。仅记录机制成本风险。"
+        },
+        {
+          "title": "Synap402上架Qwen3.8 27B Abliterated托管API，USDC按次支付",
+          "author": "Synap402卖家页面",
+          "date": "2026-12-23核查在售",
+          "url": "https://synap402.com/abliterated-llm-api",
+          "grade": "C",
+          "note": "新增结算形态仅记录机制成本：报价0.14美元每百万输入token、2.15美元每百万输出token、65536上下文，宣称零数据保留，支持x402与USDC按次支付无需常规API密钥；同站Dolphin Venice Edition 0.22/0.99美元。卖家自报价格可用性直接销售API，未独立验证。"
         }
       ],
       "notes": [

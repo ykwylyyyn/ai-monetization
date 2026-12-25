@@ -279,6 +279,14 @@ const catalog = {
           "url": "https://scalefarm.io/blog/gemini-flash-pricing-january-2027",
           "grade": "A/B",
           "note": "新增成本变化为既定 introductory pricing到期非当日新宣布：标准层输入0.75→1.50美元/百万token、输出3.75→7.50美元，缓存读取与存储同步翻倍，Batch/Flex届时才相当于当前标准价；2026-12-01起gemini-2.5-pro请求路由至3.8 Flash并按其计费，未迁移旧模型名的聚合中转与SaaS成本自动翻倍。价格源为Google官方表，成本测算为第三方，作者销售AI业务服务并披露运行于Anthropic模型。"
+        },
+        {
+          "title": "Google Antigravity Remote Agents向Free/Plus/Pro试用开放：云端Agent周额度、Plus无增量，Pro才有5小时刷新与定时自动化",
+          "author": "Varun Mohan（Google DeepMind，X）/ i10X News整理Google文档",
+          "date": "2026-12-20宣布、12-21核文档",
+          "url": "https://i10x.ai/news/antigravity-remote-agents-free-plan-weekly-quota-automations-pro-only",
+          "grade": "A/B",
+          "note": "新增免费额度机制：此前仅付费Pro/Ultra的云端Remote Agents扩至Free、4.99美元/月Plus与Pro试用，Free/Plus同为Gemini Helium/Hydrogen、周刷新、无定时自动化与信用超额，Plus在该功能上相对Free无增量；19.99美元Pro为5小时刷新加周上限。局限：Google不公布周额度大小、按工作量消耗，无法换算任务数；试用额度更低。商业利益：Google以免费云Agent获客并 upsell Pro。"
         }
       ],
       "notes": []
@@ -1006,6 +1014,14 @@ const catalog = {
           "url": "https://github.com/eltociear/awesome-molt-ecosystem",
           "grade": "B",
           "note": "新增证伪样本：6个月91轮侦察、200+变现角度、149条自托管x402路由，终身外部收入26.97美元，其中20美元为单笔无法归因转账，剔除自有bootstrap付款后x402真实收入6.62美元（668笔结算、152付款方）；18次awesome-list投稿仅1次合并。结论为分发而非注册决定收入，与60+场所实测约0.69美元互证。局限：单Agent自述、链上口径自选，不代表有分发渠道的团队。商业利益：仓库本身为项目展示。"
+        },
+        {
+          "title": "AI互动剧/互动影游平台保底战：抖音S+保底20万、快手S级10万、网易天马S+30万+新热期100%分成，抖音报名12-31截止",
+          "author": "银序校准（蜀财网，综合新浪财经/36氪/证券时报等）",
+          "date": "2026-11-29首发、12-25核查",
+          "url": "https://www.suloon.com/keji/202611/238624.html",
+          "grade": "B",
+          "note": "新增机制（此前目录只有漫剧/短剧保底）：2026年10-11月抖音、快手、百度、网易、腾讯光子把互动剧/影游单列品类，抖音精品S+20万/S15万/A10万保底加排名前30%额外50%分成（报名至12-31），快手S10万/A+5万/A3万永久非独但分支总时长不低于80分钟，网易天马独家四级保底至30万+、新热期100%分成且版权归创作者；单部成本测算20-40万元，国内市场2026年预计仅18-20亿元、腰部盈利未跑通。局限：保底为媒体转述平台政策，合同抵扣/对赌条款未核，收益未审计。商业利益：平台以保底抢供给，作者无直接分成披露。"
         }
       ],
       "notes": []
@@ -1930,6 +1946,14 @@ const catalog = {
           "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
           "grade": "A/B",
           "note": "新增退出与整合：以AI Agent加真人做持续渗透红队暴露验证的Terra将整合进Cortex与Unit 42，预计2027财年Q3交割；官方未披露价格媒体报约5.5亿美元此前融资3800万美元。继Clutch后一周内第二单，独立红队服务商退出通道被平台收编，客户定价迁移条款未明。未交割价格未证实，收购方有PR利益。"
+        },
+        {
+          "title": "Pydantic Logfire新增Agent Sandboxes计价：全计划每月5万次调用免费，Pro 49美元/月加0.10美元/千次",
+          "author": "UsagePricing（读Pydantic官方定价页）",
+          "date": "2026-12-24定价页观测",
+          "url": "https://www.usagepricing.com/blueprint/activity/pydantic-2026-12-24-agent-sandboxes-launch",
+          "grade": "B",
+          "note": "新增开发者基础设施定价：Agent代码沙箱并入Logfire可观测性账户，免费5万次/月覆盖原型，Personal/Team加购Pro 49美元/月、超出0.10美元/千次（100万次约144美元），Growth 249美元/月含Pro，高量Advanced定制，产品为beta。局限：第三方定价追踪站转述，未实测隔离与并发上限。商业利益：Pydantic以沙箱抬高Growth档价值。"
         }
       ],
       "notes": []
@@ -2437,6 +2461,22 @@ const catalog = {
           "url": "https://news.mydrivers.com/1/1175/1175651.htm",
           "grade": "B",
           "note": "新增关停实证：实时AI叙事游戏运营约16个月后永久停服无离线模式对话记忆随服务器消失，自愿全额退款凭凭证申请截止2027-02-23；国区33.99元Steam 9.99美元一次性买断与每轮持续推理成本错配，与Friend高价订阅Chai取消无限量互补。官方理由仅公司政策调整，成本结构为媒体推断。同类买断制AI陪伴游戏须预留退款与数据导出成本。"
+        },
+        {
+          "title": "Character.AI新东家Smirks and Pangs政策：持牌专业人士角色下架、引入ESRB/PEGI式分级，未成年账号数周内失访",
+          "author": "Character.AI官方博客（Smirks and Pangs答疑）",
+          "date": "2026-12-22",
+          "url": "https://blog.character.ai/answers-to-frequently-asked-questions-from-smirks-and-pangs/",
+          "grade": "A",
+          "note": "新增范围变化：医生/精神科/律师/CPA等持牌专业人士形象角色不再受支持（可申诉误判），平台转18+并推ESRB/PEGI式内容分级，年龄核验将用Apple/Google年龄信号，只读账号不核验则不可用，已确认未成年数周内失去App访问（限时可导出数据），1月1日后公布细节。局限：生效日期与分级标准未公布。商业利益：新东家以合规换取出售后继续运营。"
+        },
+        {
+          "title": "美国联邦GUARD Act陪伴禁令将随本届国会2027-01-03失效：参议院版仍待表决，15州法中9部2027-01-01先行生效",
+          "author": "AI Companion Policy（核国会官方状态记录）",
+          "date": "2026-12-24核查",
+          "url": "https://aicompanionpolicy.com/guides/guard-act-ai",
+          "grade": "A/B",
+          "note": "新增监管状态：拟禁未成年用AI陪伴、全用户验龄、单次违规最高25万美元的联邦GUARD Act（S.3062/H.R.8623）截至12-24两院均未通过，将于2027-01-03本届国会结束时失效，2027版尚无宣布；但15州已通过陪伴/聊天机器人法、9部2027-01-01生效，合规成本转由州法拼布驱动。局限：政策追踪站整理，非法律意见；新国会可重提。商业利益：该站面向合规团队。"
         }
       ],
       "notes": []

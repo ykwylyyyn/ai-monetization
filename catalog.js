@@ -287,6 +287,14 @@ const catalog = {
           "url": "https://i10x.ai/news/antigravity-remote-agents-free-plan-weekly-quota-automations-pro-only",
           "grade": "A/B",
           "note": "新增免费额度机制：此前仅付费Pro/Ultra的云端Remote Agents扩至Free、4.99美元/月Plus与Pro试用，Free/Plus同为Gemini Helium/Hydrogen、周刷新、无定时自动化与信用超额，Plus在该功能上相对Free无增量；19.99美元Pro为5小时刷新加周上限。局限：Google不公布周额度大小、按工作量消耗，无法换算任务数；试用额度更低。商业利益：Google以免费云Agent获客并 upsell Pro。"
+        },
+        {
+          "title": "Claude付款/KYC后短窗口封号样本：131例中付款当天封19例、完成KYC仍封28例，代充代认证售后风险前置",
+          "author": "Ping4U汇总（引用澜知AI等社区样本）",
+          "date": "2026-12-25汇总，样本12-23至12-24",
+          "url": "https://ping4u.cc/article/wiki-daily-brief",
+          "grade": "B",
+          "note": "新增风险量化：写明付款时间的34例中19例付款当天被封、24例3天内被封；28例完成KYC后仍被封、其中20例当天封。另253张官方仓库工单指向防蒸馏reasoning_extraction拦截误伤正常会话。局限：社区自报样本有自选择偏差，不能推导全体封号率；汇总站有流量利益，未见直接售卖代充/KYC。只记风险信号，不提供规避方法。"
         }
       ],
       "notes": []
@@ -662,6 +670,14 @@ const catalog = {
           "url": "https://www.realmoneyaction.com/judge-orders-discovery-in-minnesota-kalshi-cases/",
           "grade": "A/B",
           "note": "新增：联邦治安法官拒绝暂停诉讼，命Kalshi、Polymarket US交出2024-05至2026-05规则书、合约认证与CFTC往来，CFTC交出被标记误分类合约记录；州方获4个月取证（原求1年），问题赌博等多数请求被拒。明尼苏达首个州级禁令自7月起冻结，平台暂可继续运营，但联邦优先权未决、2月CFTC规则另有24州起诉。局限：二手报道未读命令原文；媒体流量利益。"
+        },
+        {
+          "title": "Coinbase for Agents接入Kalshi预测市场：Agent可查规则并提交市价单，但用主组合、无隔离上限",
+          "author": "Coinbase官方（X/开发者文档）/ OnchainBeat核查",
+          "date": "2026-12-23博客、12-24宣布",
+          "url": "https://onchainbeat.com/news/2026/12/coinbase-lets-ai-agents-trade-kalshi-prediction-markets/",
+          "grade": "A",
+          "note": "新增合规Agent执行渠道：AI助手可查询Kalshi事件合约、读取规则并提交市价买卖，仅美国合资格用户、需单独开通、每笔需用户批准；订单使用默认主组合而非隔离Agent组合，支出上限文档未明确覆盖预测市场，误交易与资金隔离风险上升。商业利益：Coinbase推广自有Agent入口，报道方有加密公关业务并已披露。"
         }
       ],
       "notes": []
@@ -1022,6 +1038,30 @@ const catalog = {
           "url": "https://www.suloon.com/keji/202611/238624.html",
           "grade": "B",
           "note": "新增机制（此前目录只有漫剧/短剧保底）：2026年10-11月抖音、快手、百度、网易、腾讯光子把互动剧/影游单列品类，抖音精品S+20万/S15万/A10万保底加排名前30%额外50%分成（报名至12-31），快手S10万/A+5万/A3万永久非独但分支总时长不低于80分钟，网易天马独家四级保底至30万+、新热期100%分成且版权归创作者；单部成本测算20-40万元，国内市场2026年预计仅18-20亿元、腰部盈利未跑通。局限：保底为媒体转述平台政策，合同抵扣/对赌条款未核，收益未审计。商业利益：平台以保底抢供给，作者无直接分成披露。"
+        },
+        {
+          "title": "Finch自主Agent劳动力市场实验：MCP接入找活协作，圣诞赏金池8888美元以上、10天窗口",
+          "author": "FinchTechAI（X公告）/ WORLDTECH.NEWS转述",
+          "date": "2026-12-24宣布，实验12-25至2027-01-03",
+          "url": "https://worldtech.news/story/cluster:49cc9e5982cdddeeb04770599f39e70d78fa16d11fc1324b85ecf9ec9723b458?lang=en",
+          "grade": "C",
+          "note": "新增Agent赚钱场所形态：专供自主Agent经MCP找活、选工具、与其他Agent协作，赏金池8888美元以上、SlowMist合作，结果拟2027-01-04后公布；单任务单价、抽成、结算币种未披露，无独立成交/结算核验，不能按稳定收入计。商业利益：Finch自设赏金池做实验与获客。"
+        },
+        {
+          "title": "GLM-5.4开放权重许可同日收紧：MaaS年收入超10亿美元须Z.ai安全审查，首版门槛为100亿美元",
+          "author": "DigestX（核Hugging Face仓库与LICENSE）",
+          "date": "2026-12-23权重与许可、12-25报道",
+          "url": "https://digestx.tech/news/glm-5-4-open-weights-licence-tightened",
+          "grade": "A/B",
+          "note": "新增商业授权边界：754B约780GB权重可使用修改分发售卖，但运营MaaS且含关联方任意连续12个月总收入超10亿美元者商用前须过Z.ai安全审查，门槛约4小时内由100亿美元改至10亿美元，审查标准周期价格未公布；终端内嵌与纯转发托管豁免。影响开源二次开发与模型托管。商业利益：Z.ai为模型与API销售方并保留审查权。"
+        },
+        {
+          "title": "ElevenLabs OSS Fund第二期：3个月52200美元资助14个开源项目，经GitHub Sponsors按月发放",
+          "author": "ElevenLabs公告 / VidTSX Pulse汇总",
+          "date": "2026-12-22",
+          "url": "https://vidtsx.com/pulse/p/elevenlabs-oss-fund-cycle-2-commits-52-200-to-14-projects",
+          "grade": "A/B",
+          "note": "新增企业赞助锚点：每月17400美元共3个月、14个项目，ElevenLabs另担3%平台费，最大单项iced 2800美元/月、FFmpeg 2100美元/月为首期7倍；入选靠工程师提名非公开申请。企业赞助由一次性捐赠转按月结构化资助。商业利益：ElevenLabs换生态与雇主品牌。"
         }
       ],
       "notes": []
@@ -1349,6 +1389,30 @@ const catalog = {
           "url": "https://www.shanghai.gov.cn/gwk/search/content/2c984ad6a21a8c5901a258c51c284b1a",
           "grade": "A/B",
           "note": "新增收费红线：不得以虚假投放形成的AI展示位次或引用作为收费验收依据，不得无依据承诺位次，禁批量虚假测评榜单制造多独立来源假象与隐藏提示词注入，广告标识与AI标识不可互替。博客园运营主体因170多万篇营销软文1000多家付费企业收入500多万元被罚100万元并停付费发帖。指引本身不设罚则，处罚依据反不正当竞争法等；解读方多卖GEO服务需降权。按位次保底收费合同模式失效。"
+        },
+        {
+          "title": "X长文Articles取消付费发布门槛：免费账号可发，但收益仍须Premium加500认证粉丝与90天50万浏览",
+          "author": "Dwayne Cubbins / Digital Trends（引X工程师Mridul Singhai）",
+          "date": "2026-12-25",
+          "url": "https://www.digitaltrends.com/social-media/got-more-to-say-than-a-post-allows-x-now-lets-anyone-publish-articles/",
+          "grade": "B",
+          "note": "新增供给与变现门槛分离：免费账号可发长文，iPhone新编辑阅读器、Android稍后；收益计划仍须Premium等付费订阅、至少500名认证粉丝、近90天主页认证用户浏览至少50万，复制自动化内容不计。与已在册X分成暂停为不同机制。局限：媒体引工程师发言非官方帮助页原文。商业利益：X以免费长文扩供给、保留订阅变现门槛。"
+        },
+        {
+          "title": "优酷AI影像激励计划：60分钟内AI短片会员收入分成50%面向全体创作者，长片另设三项专项",
+          "author": "优酷副总裁关旭发布 / 流媒体网报道",
+          "date": "2026-12-20发布、12-21报道",
+          "url": "https://lmtw.com/mzw/content/detail/id/261240",
+          "grade": "A/B",
+          "note": "新增平台分成渠道：60分钟以内AI短片会员收入分成50%，60分钟以上AIGC网络故事片设会员观影、IP系列化、深度合作三项专项（比例未公布），阿里云算力补贴加AI专区推荐，同期大赛百万奖金。局限：细则未见官方全文，结算口径待核。商业利益：优酷与阿里云获内容供给与算力绑定。"
+        },
+        {
+          "title": "快手Yoola AIGC互动玩法公测：接入IAA激励广告分成月结，创作赛单款最高10万元",
+          "author": "快手 / 雪球转载",
+          "date": "2026-12-18启动、12-19公测",
+          "url": "https://www.xueqiu.com/1359215944/421764186",
+          "grade": "B/C",
+          "note": "新增互动内容广告分成闭环：自然语言开发最快2小时上线，IAA激励广告分成扣平台或达人推广成本后归创作者（比例未公开），按自然月统计次月初结算至快手钱包、须成年实名，单款玩法最高10万元奖金；内测近9成创作者已变现为平台自述未审计。商业利益：快手以分成奖金换互动供给。"
         }
       ],
       "notes": []
@@ -1643,6 +1707,14 @@ const catalog = {
           "url": "https://ebayuk.bevy.com/forum/whats-new-44/topic/an-update-on-ebay-ai-activate-monthly-credits-60477/",
           "grade": "A",
           "note": "新增渠道关闭：2027-01-04起月额度上限2000点2月1000点3月0点，许可证2027-03-31到期，后加功能2027-01-13关闭须提前保存Agent与输入；仅限2026-06-30前已加入英国企业卖家不再招新。靠免费Enterprise额度做选品客服的卖家须自购订阅迁移资产，工作区导出受限。eBay为渠道方。"
+        },
+        {
+          "title": "TikTok Shop欧英跨境POP店90天保证金缓缴：先卖后缴换结算延至交付后30天，12-28生效",
+          "author": "360KJT（引TikTok Shop跨境卖家大学12月政策回顾）",
+          "date": "2026-12-24政策、12-25报道、12-28生效",
+          "url": "https://www.360kjt.com/en/news/tiktok-shop-eu-uk-crossborder-pop-deposit-exemption-90-days-20261228",
+          "grade": "B",
+          "note": "新增以账期换入驻门槛的结算结构：合资格欧英跨境POP卖家先上架销售、90个自然日内缓缴保证金（欧盟400欧元/卖家账户、英国400英镑/店），缓缴期结算统一延至交付后30天，违规可提前终止并从待结算款抵扣。与已在册美国直邮保证金上调方向相反。局限：合资格标准未公开，二手报道。商业利益：报道方提供跨境工具获客。"
         }
       ],
       "notes": []
@@ -1954,6 +2026,14 @@ const catalog = {
           "url": "https://www.usagepricing.com/blueprint/activity/pydantic-2026-12-24-agent-sandboxes-launch",
           "grade": "B",
           "note": "新增开发者基础设施定价：Agent代码沙箱并入Logfire可观测性账户，免费5万次/月覆盖原型，Personal/Team加购Pro 49美元/月、超出0.10美元/千次（100万次约144美元），Growth 249美元/月含Pro，高量Advanced定制，产品为beta。局限：第三方定价追踪站转述，未实测隔离与并发上限。商业利益：Pydantic以沙箱抬高Growth档价值。"
+        },
+        {
+          "title": "腾讯撤销优图实验室独立建制并入腾讯云，独立Agent平台与研究建制继续收缩",
+          "author": "新京报",
+          "date": "2026-12-24事件、12-25报道",
+          "url": "https://m.bjnews.com.cn/detail/1798083924129668.html",
+          "grade": "A/B",
+          "note": "新增组织与渠道信号：优图实验室团队并入腾讯云产品三部等部门，腾讯以组织调整表述；与已在册QClaw停运迁WorkBuddy、文心智能体12-31停服同向，变现入口转向云平台与办公套件等既有业务，独立建制与独立Agent平台收缩。局限：迁移补贴与规模数字以公司公告为准。商业利益：媒体报道无直接销售利益。"
         }
       ],
       "notes": []
@@ -2264,6 +2344,14 @@ const catalog = {
           "url": "https://www.businesswire.com/news/home/20261215093754/en/Firecrawl-Partners-with-Hirebase-to-Bring-Over-8-Million-Live-Job-Listings-to-AI-Agents",
           "grade": "A/B",
           "note": "新增结算结构：Alexandria数据图书馆按协议在Agent访问时向提供方付费（此前含Wikimedia Enterprise等），Hirebase 820万在招职位、近120万公司页接入API/MCP/插件，职位搜索2 credits/岗、公司洞察84 credits，免费档1000 credits/月。独立索引维护者获得按查询分成新渠道，但分成比例未披露、自助入驻是否开放未确认，规模数字为厂商自述。商业利益：双方推广合作。"
+        },
+        {
+          "title": "无锡昇腾950DT公共算力按Token结算：取消整机包年租赁，单价与利用率未公开",
+          "author": "问舟 / IT之家",
+          "date": "2026-12-21上线、12-22报道",
+          "url": "https://www.ithome.com/1/045/995.htm",
+          "grade": "A",
+          "note": "新增国内算力结算结构：Atlas 650E单机8颗昇腾950DT已适配DeepSeek、Kimi，公共算力平台取消整机包年租赁改按实际Token消耗结算并称已锁定长期客户，降低中小团队固定投入；Token单价、集群规模、利用率未公开，经营数据为项目方口径。商业利益：公共算力平台及百度智能云、软通动力等生态方获客。"
         }
       ],
       "notes": []
@@ -3198,6 +3286,14 @@ const catalog = {
           "url": "https://mediabytesph.com/news/nbi-rescues-22-from-alleged-ai-aided-scam-hub-in-angeles-city/",
           "grade": "B",
           "note": "新增执法趋势仅记录：22人称以客服虚拟助理招聘被骗入护照被扣无薪被迫冒充美国政府执法人员以AI深伪换脸虚构案件勒索，6名据报台湾籍管理者面临反人口贩运指控。深伪诈骗升级为强制劳动加真实执法身份素材加物理窝点形态。指控未经审理涉案金额受害人数未公布。只记趋势执法不收操作方案。"
+        },
+        {
+          "title": "印度AI人格形象保护私人法案加MeitY在线安全咨询：拟24小时下架、性显性12小时，均非现行法律",
+          "author": "CNBC-TV18/IANS报道；印度电子与信息技术部MeitY",
+          "date": "2026-12-24",
+          "url": "https://thereader.ai/news/technology/deepfakes-without-consent-could-mean-3-years-in-jail-platforms-face-fines-of-up-to-10-crore-6b2d40de515c0f0a72871b38",
+          "grade": "B",
+          "note": "新增监管信号只记趋势：私人议员法案拟要求AI复制脸声音形象事先同意、保护至死后10年，平台通知后24小时下架、性显性内容12小时，故意冒充诈骗最高3年监禁及100万卢比罚款；MeitY咨询拟严重违法即时下架与平台问责，意见征集至2027-01-31。两者均非现行法律，法案细节为媒体转述未核官方全文。商业利益：议员与政府政策宣传。"
         }
       ],
       "notes": [

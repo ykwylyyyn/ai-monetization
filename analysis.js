@@ -483,7 +483,8 @@ const sections = [
           "2026-12-24下午补充：Gemini 3.6/3.8 Flash API价格2027-01-01翻倍且2.5 Pro存量请求已改按Flash计费；纽约州预提交A161拟承认CFTC注册事件合约合法并征10%净交易费收入税（配套版本未成法）；Stripe上线Agent交易归因筛选可按Agent名称计量收入；X主信息流隐藏浏览量并计划隐藏互动数；Temu北美0佣金招商加全托管分区售卖与二三级独立报审；Modal五年Rubin租赁1.716亿美元576卡隐含约6.80美元/预留卡时；Amazon澳大利亚站下架AI聊天玩具改品牌预审；Arlen闭源去拒绝加定向RL托管API定价3.75/12.50美元每百万token。",
           "2026-12-24晚间补充：Polymarket US taker系数上调至0.11/0.10/0.09且国际站类别费率重定；BaFin点名177个AI加密交易诈骗站Consob年封400站，ESMA 2027年联合检查AI投资服务；Skills市场六家分成最高留90%至92.6%且AgentAlley明年提现费转嫁；红果拦截下架8.5万部并上线AI虚拟形象确权，即梦可灵现金档位拆解，上海GEO指引否定按位次收费且博客园罚100万元；Amazon买X赠Y收费与TikTok东南亚AHR成文，eBay AI Activate退场；Palo Alto拟购Terra约5.5亿美元；Groq输入涨120%等牌价复读与Chroma Cloud停读；星之低语停服全额退款；荷兰法院禁售Meta智能眼镜；意大利平台工算法控制推定雇员；菲律宾深伪诈骗窝点执法转人口贩运；GLM-5.4去拒绝本地最小185GB仍需服务器。",
           "2026-12-25凌晨补充：明尼苏达预测市场禁令诉讼进入4个月证据开示、禁令继续冻结；自主Agent91轮实测终身外部收入26.97美元、x402真实结算6.62美元，证伪无分发Agent变现；Firecrawl Alexandria按Agent查询向数据提供方付费、Hirebase职位索引接入；FCC禁售9家DJI白标品牌与XAG设备、公报后60天含库存停售，Samsung SmartThings云API免费层12-15关闭改4.99美元/月且9国可买全球断连；Mercor承诺12月底前停止向中国销售训练数据。",
-          "2026-12-25上午补充：Google Antigravity Remote Agents向Free/Plus/Pro试用开放周额度、Plus无增量；AI互动剧/影游平台保底战（抖音S+20万报名12-31截止、快手S10万、网易天马S+30万+新热期100%分成）单列品类；Pydantic Logfire Agent Sandboxes每月5万次免费、Pro 49美元/月加0.10美元/千次；Character.AI持牌专业人士角色下架并推内容分级，联邦GUARD Act将于2027-01-03失效而9部州法2027-01-01先行生效。"
+          "2026-12-25上午补充：Google Antigravity Remote Agents向Free/Plus/Pro试用开放周额度、Plus无增量；AI互动剧/影游平台保底战（抖音S+20万报名12-31截止、快手S10万、网易天马S+30万+新热期100%分成）单列品类；Pydantic Logfire Agent Sandboxes每月5万次免费、Pro 49美元/月加0.10美元/千次；Character.AI持牌专业人士角色下架并推内容分级，联邦GUARD Act将于2027-01-03失效而9部州法2027-01-01先行生效。",
+          "2026-12-25下午补充：Claude付款/KYC后短窗口封号样本量化代充代认证售后前置；Coinbase for Agents接入Kalshi但用主组合无隔离上限；Finch自主Agent劳动力市场8888美元赏金实验、GLM-5.4许可MaaS年收入10亿美元审查门槛、ElevenLabs OSS Fund第二期52200美元；X长文免费发布但收益门槛保留、优酷AI短片会员分成50%、快手Yoola IAA广告分成；TikTok欧英POP店90天保证金缓缴换30天账期；腾讯优图建制撤销并入云；无锡昇腾公共算力按Token结算；印度AI人格法案与MeitY咨询均未生效。"
         ]
       }
     ]

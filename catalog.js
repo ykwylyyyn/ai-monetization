@@ -295,6 +295,14 @@ const catalog = {
           "url": "https://ping4u.cc/article/wiki-daily-brief",
           "grade": "B",
           "note": "新增风险量化：写明付款时间的34例中19例付款当天被封、24例3天内被封；28例完成KYC后仍被封、其中20例当天封。另253张官方仓库工单指向防蒸馏reasoning_extraction拦截误伤正常会话。局限：社区自报样本有自选择偏差，不能推导全体封号率；汇总站有流量利益，未见直接售卖代充/KYC。只记风险信号，不提供规避方法。"
+        },
+        {
+          "title": "Devin借ChatGPT订阅免费30天：模型耗自有额度、Cognition另给200美元云额度，2027-01-03前兑换",
+          "author": "Cognition官方公告/定价页，Sulat转述核查",
+          "date": "2026-12-23宣布，2027-01-03前兑换",
+          "url": "https://news.sulat.com/2026/12/24/devin-chatgpt-free/",
+          "grade": "A/B",
+          "note": "新增跨订阅捆绑结算：Devin免费档与新用户连接ChatGPT Go/Plus/Pro或管理员允许的Business并绑GitHub，免绑卡得30天最高Devin Max档用量与200美元Devin Cloud额度（含Bots与标准Linux机），但GPT模型消耗自有ChatGPT额度、非新增模型额度；ChatGPT Free与Enterprise不支持，30天自兑换起算。订阅由单一产品额度变成第三方Agent的燃料加云额度补贴。商业利益：Cognition以假期补贴获客并绑定GitHub与ChatGPT账号。"
         }
       ],
       "notes": []
@@ -1715,6 +1723,46 @@ const catalog = {
           "url": "https://www.360kjt.com/en/news/tiktok-shop-eu-uk-crossborder-pop-deposit-exemption-90-days-20261228",
           "grade": "B",
           "note": "新增以账期换入驻门槛的结算结构：合资格欧英跨境POP卖家先上架销售、90个自然日内缓缴保证金（欧盟400欧元/卖家账户、英国400英镑/店），缓缴期结算统一延至交付后30天，违规可提前终止并从待结算款抵扣。与已在册美国直邮保证金上调方向相反。局限：合资格标准未公开，二手报道。商业利益：报道方提供跨境工具获客。"
+        },
+        {
+          "title": "Shopee阿根廷跨境直邮佣金2027-01-01由16%升至21%（含税），12-24至01-06调价缓冲",
+          "author": "360KJT（引Shopee中国跨境卖家教育中心12-17通知）",
+          "date": "2026-12-17通知，2027-01-01生效",
+          "url": "https://www.360kjt.com/en/news/shopee-argentina-crossborder-commission-20270101",
+          "grade": "B",
+          "note": "新增平台抽成上调：阿根廷跨境直邮店佣金含税16%升至21%（+5个百分点），按商品价加平台补贴减卖家折扣计、不含运费，仅2027-01-01后创建订单；12-24至01-06不超过费率涨幅的调价不按夸大折扣处置。AI选品/详情页/客服降本须先覆盖5个百分点抽成。局限：二手转述官方通知，激励细则未公开。商业利益：报道方提供跨境工具获客，Shopee称用于买家激励与营销投入。"
+        },
+        {
+          "title": "Shopee马来FBS官方海外仓基础设施费补贴2027-01-01取消：每单实收0.54林吉特",
+          "author": "360KJT（引Shopee中国跨境卖家教育中心12-18更新）",
+          "date": "2026-12-18更新，2027-01-01生效",
+          "url": "https://www.360kjt.com/en/news/shopee-malaysia-fbs-platform-infrastructure-fee-subsidy-end-20270101",
+          "grade": "B",
+          "note": "新增海外仓固定成本：马来FBS店此前平台基础设施费先扣后于每月第三周退回，2027-01-01起取消补贴、完成订单每单实收0.54林吉特含税，部分退货仍收、全退取消不收。低客单海外仓模型每单固定成本由0变正。局限：二手转述，适用店型以卖家后台为准。商业利益：报道方跨境工具获客。"
+        },
+        {
+          "title": "Lazada印尼Free Shipping Max参与费上调：1%-8%升至1.5%-11%、单件上限6万印尼盾，LazMall 2027-01-01跟进",
+          "author": "360KJT（引Lazada University印尼课程与卖家中心费率汇总）",
+          "date": "Marketplace 2026-12-07生效，LazMall 2027-01-01生效",
+          "url": "https://www.360kjt.com/en/news/lazada-indonesia-free-shipping-max-fees-20261207",
+          "grade": "B",
+          "note": "新增可选流量计划涨价：免邮计划参与费按类目1.5%-11%乘计费商品价、单件上限6万印尼盾含税（旧1%-8%、上限4万），报名后至少承诺15天；非基础佣金、非每单处理费，未参加不收。AI选品铺货的免邮曝光成本上限与费率带双升。局限：逐类目费率表未公开核读。商业利益：报道方跨境工具获客。"
+        },
+        {
+          "title": "Shopify Promoted Placements：AI购物Agent搜索付费位给开发者0.3%基础佣金，商家加价仅Shop内结账生效",
+          "author": "The Keyword（核Shopify开发者文档）",
+          "date": "2026-12-05报道，邀请制开发者预览",
+          "url": "https://www.thekeyword.co/news/shopify-catalog-promoted-placements",
+          "grade": "A/B",
+          "note": "新增Agent渠道分成结构：Global Catalog搜索结果混入付费推广商品，Shopify向Agent开发者付归因购买0.3%基础佣金（7天最后非直接点击、订单内全部合资格商品计佣）；商家经Shop Campaigns加价仅美国美元订单且在Shop应用/shop.com完成结账时生效，商家站或Cart/Checkout MCP只得0.3%。与已在册Agentic Checkout零佣金不同，这是开发者侧获客分成。局限：预览期费率与接口可变、邀请制，佣金是否影响排名未披露。商业利益：Shopify抽取渠道并导流Shop结账。"
+        },
+        {
+          "title": "Amazon 2027-01-19起上架实时图片合规检测并尝试AI修正主图，非白底与文字水印两类",
+          "author": "Amazon Seller Central官方公告（印度站论坛同文）",
+          "date": "2026-12-09宣布，2027-01-19生效",
+          "url": "https://sellercentral.amazon.in/seller-forums/discussions/t/455ab22a-33ec-4452-8cbe-3f52f23dff59",
+          "grade": "A",
+          "note": "新增平台免费AI修正压缩详情页服务空间：创建或编辑listing时实时反馈图片问题，主图非白底或含文字标志图形水印时Amazon尝试提供AI生成修正图，卖家可接受或另传；覆盖Manage Your Inventory、Image Manager、List Your Product等工具，未提批量模板与API上传。AI商品图服务价值从基础修图转向真实性审核与批量合规。局限：仅两类缺陷有AI修正，接受前须核与实物一致。商业利益：Amazon以免费工具降低图片抑制与退货。"
         }
       ],
       "notes": []
@@ -2352,6 +2400,22 @@ const catalog = {
           "url": "https://www.ithome.com/1/045/995.htm",
           "grade": "A",
           "note": "新增国内算力结算结构：Atlas 650E单机8颗昇腾950DT已适配DeepSeek、Kimi，公共算力平台取消整机包年租赁改按实际Token消耗结算并称已锁定长期客户，降低中小团队固定投入；Token单价、集群规模、利用率未公开，经营数据为项目方口径。商业利益：公共算力平台及百度智能云、软通动力等生态方获客。"
+        },
+        {
+          "title": "GPU云牌价2026年9月至12-23系统普涨：22家118个价格61涨3跌，H100 SXM中位3.93升至4.48美元/时",
+          "author": "LowCostGPU（自有比价，卖GPU租赁）",
+          "date": "2026-12-23复读，2026-09初基线",
+          "url": "https://lowcostgpu.com/guides/gpu-cloud-price-changes",
+          "grade": "C",
+          "note": "新增系统化价格证据：22家云118个可比公开价中61涨、54平、3跌，无一家下调H100/H200/B200/B300；H100 SXM中位3.93升至4.48美元/卡时（+14%），B200中位6.74升至8.75（+30%），Verda H100涨75%、CoreWeave七价全涨。算力出租与转售毛利须按现牌价重算，不能沿用9月成本。局限：作者自售低价GPU有直接利益，牌价非成交价、未含预留折扣。"
+        },
+        {
+          "title": "企业数据授权买家公开价带汇总：39家收购企业记录，单包10万美元至数百万美元为营销区间非报价",
+          "author": "AI Data Buddy（核各买家公开页）",
+          "date": "2026-12-24更新，2026年12月核查",
+          "url": "https://www.aidatabuddy.app/blog-ai-training-data-companies.html",
+          "grade": "B",
+          "note": "新增数据变现价格锚：跟踪79家AI数据公司中39家直接收购或授权企业记录，Handshake称已付2.5亿美元、Protege超1.5亿美元、Mercor超5000万美元（均为自述）；micro1单包10万至超300万美元、Handshake 10万至超400万美元、Scale 1万至超100万美元，Pangea公开代码约100美元/百万token。门槛多为20-40名以上员工与多年经营记录。局限：公开区间是获客营销非成交报价，实际须审数据权利与质量。商业利益：目录站可能有推荐收益。"
         }
       ],
       "notes": []
@@ -3294,6 +3358,14 @@ const catalog = {
           "url": "https://thereader.ai/news/technology/deepfakes-without-consent-could-mean-3-years-in-jail-platforms-face-fines-of-up-to-10-crore-6b2d40de515c0f0a72871b38",
           "grade": "B",
           "note": "新增监管信号只记趋势：私人议员法案拟要求AI复制脸声音形象事先同意、保护至死后10年，平台通知后24小时下架、性显性内容12小时，故意冒充诈骗最高3年监禁及100万卢比罚款；MeitY咨询拟严重违法即时下架与平台问责，意见征集至2027-01-31。两者均非现行法律，法案细节为媒体转述未核官方全文。商业利益：议员与政府政策宣传。"
+        },
+        {
+          "title": "印度IT法修正案2026拟重罚数字逮捕与深伪冒充：平台24小时停号、银行冻结后10个工作日退款流程",
+          "author": "TeamLease RegTech（法案摘要）",
+          "date": "2026-12-24联邦院提出（Bill No. LX of 2026）",
+          "url": "https://teamleaseregtech.com/updates/article/62524/information-technology-amendment-bill-2026/",
+          "grade": "B",
+          "note": "新增执法与平台义务信号只记趋势：拟定义数字逮捕诈骗，深伪视频与AI人格纳入身份冒用，刑期由3年升至5年、罚金上限升至50万卢比；数字逮捕勒索5至7年、累犯7至10年；电子平台须24小时内停用涉案账号并保存IP与设备指纹至少180天，银行收到警报冻结收款账户并在10个工作日内走部分或全额退款。局限：法案未成法律，摘要未核官方全文，与已在册人格法案及MeitY咨询为不同文件。商业利益：合规服务商获客。"
         }
       ],
       "notes": [
@@ -3617,6 +3689,14 @@ const catalog = {
           "url": "https://www.wahloon.net/guides/run-glm-5-4-uncensored-locally",
           "grade": "B",
           "note": "新增成本门槛锚仅记录机制：本地构建全量780GB量化最小185GB，单张80GB卡仍跑不了发布者以8张A100 40GB为测试档；一版仅改29个张量编辑文件约8MB显示跨版本复用去拒绝编辑降低生产成本但运行门槛未降至消费级。拒答能力数字为发布者自测无独立复现，许可证商用边界需另核，指南站有流量利益。前沿级无审核仍是服务器生意。"
+        },
+        {
+          "title": "Venice上架DeepSeek V4.1 Flash 1214 Unrestricted：限时0.075/0.30、标准价0.15/0.60美元每百万token",
+          "author": "Venice API Docs（官方模型页）",
+          "date": "2026-12-22上架，限时价至12-23，12-25核查",
+          "url": "https://docs.venice.ai/models/deepseek-v4-1-flash-1214-unrestricted",
+          "grade": "A",
+          "note": "新增合法托管无审核成本锚下移：OBLITERATUS去拒绝版1M上下文、131K最大输出、FP8 Private层，限时输入0.075输出0.30美元/百万token（缓存0.0037），标准价输入0.15输出0.60，远低于已在册Arlen 3.75/12.50与GLM-5.4 Uncensored 1.40/4.40；同期18个无审核/角色模型限时降价50%。只记机制成本与合规托管，不收操作教程。局限：Private与零留存为商家自述，地区支付与条款可变，能力指标为作者自测。商业利益：Venice为直接销售方。"
         }
       ],
       "notes": [

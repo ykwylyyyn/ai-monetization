@@ -1,5 +1,5 @@
 const catalog = {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "categories": [
     {
       "id": "guides-2",
@@ -303,6 +303,22 @@ const catalog = {
           "url": "https://news.sulat.com/2026/12/24/devin-chatgpt-free/",
           "grade": "A/B",
           "note": "新增跨订阅捆绑结算：Devin免费档与新用户连接ChatGPT Go/Plus/Pro或管理员允许的Business并绑GitHub，免绑卡得30天最高Devin Max档用量与200美元Devin Cloud额度（含Bots与标准Linux机），但GPT模型消耗自有ChatGPT额度、非新增模型额度；ChatGPT Free与Enterprise不支持，30天自兑换起算。订阅由单一产品额度变成第三方Agent的燃料加云额度补贴。商业利益：Cognition以假期补贴获客并绑定GitHub与ChatGPT账号。"
+        },
+        {
+          "title": "意大利AGCM立案调查Google AI订阅限额透明度与单方改计量",
+          "author": "AGCM官方公告/TechTimes报道（媒体）",
+          "date": "2026-12-21立案、12-22报道",
+          "url": "https://www.techtimes.com/articles/332851/20261222/gemini-usage-limits-xbox-cloud-caps-face-first-test-italys-free-exit-rule.htm",
+          "grade": "A",
+          "note": "新增监管层信号：AGCM首次适用意大利消费者法典新条文，审查Gemini付费档限额信息不透明及单方由按提示词计数改为算力计量（5小时刷新+周上限）是否通知不足、未给免费退出；实质不利变更可触发30天免费退出。尚无违法认定、罚款或退款令。订阅额度可被单方缩水首次被监管立案，代充/合租对额度含金量的定价假设承压。商业利益：媒体流量，无销售利益。"
+        },
+        {
+          "title": "ChatGPT Business首月免费双通道：定向最高5席位与公开1席位链接",
+          "author": "OpenAI帮助中心条款/Ximilo核查、DealCredo实测（优惠聚合站）",
+          "date": "2026-12-17核查、12-25更新",
+          "url": "https://dealcredo.com/updates/2026-12-25-chatgpt-business-free-for-a-month-who-gets-it-and-what-to-ch/",
+          "grade": "B",
+          "note": "新增团队席位免费入口：定向邀约新工作区最高5个Standard席位首月0美元（25美元/席/月，最高值125美元），须绑卡自动续费、无公布截止日；公开流传链接仅1席位抵扣、无近期付费记录才可能通过且多人实测被拒，无官方页面列明随时失效。与个人Plus/Pro促销不同。商业利益：优惠站引流，促销码不转载。"
         }
       ],
       "notes": []
@@ -684,8 +700,16 @@ const catalog = {
           "author": "Coinbase官方（X/开发者文档）/ OnchainBeat核查",
           "date": "2026-12-23博客、12-24宣布",
           "url": "https://onchainbeat.com/news/2026/12/coinbase-lets-ai-agents-trade-kalshi-prediction-markets/",
-          "grade": "A",
-          "note": "新增合规Agent执行渠道：AI助手可查询Kalshi事件合约、读取规则并提交市价买卖，仅美国合资格用户、需单独开通、每笔需用户批准；订单使用默认主组合而非隔离Agent组合，支出上限文档未明确覆盖预测市场，误交易与资金隔离风险上升。商业利益：Coinbase推广自有Agent入口，报道方有加密公关业务并已披露。"
+          "grade": "A/B",
+          "note": "新增合规Agent执行渠道：AI助手可查询Kalshi事件合约、读取规则并提交市价买卖，仅美国合资格用户、需单独开通、每笔需用户批准；订单使用默认主组合而非隔离Agent组合，支出上限文档未明确覆盖预测市场，误交易与资金隔离风险上升。商业利益：Coinbase推广自有Agent入口，报道方有加密公关业务并已披露。 2026-12-25修订：BlockTempo引Coinbase官方公告称可为每个Agent建专属投资组合并锁定权限、逐笔确认、可一键断连、不能提币转出，x402数据付费单笔上限5美元、每日50美元；与原无隔离口径冲突，待直核官方文档。"
+        },
+        {
+          "title": "Polymarket vs Kalshi同场NBA实盘比价：含费成本、深度与跨所套利证伪",
+          "author": "Dev.to作者/FeedsMonitor转载（实操复盘）",
+          "date": "2026-12-25",
+          "url": "https://feedsmonitor.com/article/polymarket-vs-kalshi-fees-i-priced-the-same-bet-on-both-2c10817358",
+          "grade": "B",
+          "note": "新增可复现账本：12-25同步读5场NBA，1000美元买热门方含费成本Polymarket全胜、平均便宜0.81美分（费率0.05对0.07，50美分处每份1.25对1.75美分，maker免费对taker四分之一）；但最优价深度Kalshi全胜，1万美元量级Polymarket只胜4/5；跨所对冲最优成本102.73美分/1美元赔付，套利为负。单日单品类样本。商业利益：转载站流量，无卖课披露。"
         }
       ],
       "notes": []
@@ -1070,6 +1094,14 @@ const catalog = {
           "url": "https://vidtsx.com/pulse/p/elevenlabs-oss-fund-cycle-2-commits-52-200-to-14-projects",
           "grade": "A/B",
           "note": "新增企业赞助锚点：每月17400美元共3个月、14个项目，ElevenLabs另担3%平台费，最大单项iced 2800美元/月、FFmpeg 2100美元/月为首期7倍；入选靠工程师提名非公开申请。企业赞助由一次性捐赠转按月结构化资助。商业利益：ElevenLabs换生态与雇主品牌。"
+        },
+        {
+          "title": "n8n Labs开源Werk：Apache 2.0自有harness的Agent工作区直连订阅",
+          "author": "n8n-io/werk（GitHub官方仓库）",
+          "date": "2026-12-21发布、12-24上Product Hunt",
+          "url": "https://github.com/n8n-io/werk",
+          "grade": "A/B",
+          "note": "新增主流自动化厂商全开源Agent工作区：免费Apache 2.0桌面端、自有harness非套壳，可直连Anthropic/OpenAI订阅或API、Gemini与本地模型，无账号要求、无付费档，模型费自付；内部60+人日用。压低Agent部署与二次开发门槛，并把订阅额度被第三方harness消耗扩到通用开源层。局限：research preview、基准宣称无方法、遥测默认开。商业利益：n8n以免费开源获客导向其生态。"
         }
       ],
       "notes": []
@@ -1421,6 +1453,22 @@ const catalog = {
           "url": "https://www.xueqiu.com/1359215944/421764186",
           "grade": "B/C",
           "note": "新增互动内容广告分成闭环：自然语言开发最快2小时上线，IAA激励广告分成扣平台或达人推广成本后归创作者（比例未公开），按自然月统计次月初结算至快手钱包、须成年实名，单款玩法最高10万元奖金；内测近9成创作者已变现为平台自述未审计。商业利益：快手以分成奖金换互动供给。"
+        },
+        {
+          "title": "红果保底逐季退场：短剧分账改观看时长乘广告单价乘版权系数",
+          "author": "duanjuu.com引时代周报、钛媒体（行业站）",
+          "date": "2026-12-24",
+          "url": "https://duanjuu.com/duanju/2026/12/hongguo-guarantee-phase-out-revenue-share-formula-short-drama-2026.html",
+          "grade": "B",
+          "note": "新增结算结构时间线：年初取消中小团队20-35万元保底、有效播放须达30%-50%时长、结算1个月延至3个月且首期回款35%；二季度取消AI仿真人剧保底改纯分成；8月底S+剧本保底4万降至1万、A级取消，整体降75%；分账公式中广告单价与版权系数对内容方不透明。未见红果官方文本。商业利益：行业站流量。"
+        },
+        {
+          "title": "初代AI超创系统复盘：红利期2024年底至2026年4月，约90%同行淡出",
+          "author": "FoST未来叙事专访周鹏/丁一，36氪刊发（媒体）",
+          "date": "2026-12-24",
+          "url": "https://www.ai-club.cn/news-article/89325",
+          "grade": "B",
+          "note": "重要博主系统复盘：红利期约一年半，同行留存不足10%，去向为大厂、AI加3D打印IP、扩团队后倒闭等；头部全年纯利自述不足300万元与约100万元（未审计），单笔商单最高近39万元，判断长片非未来形态。支撑内容方向衰退定级。商业利益：受访者刚任WAIFF中国区负责人，有行业话语权利益，无卖课链接。"
         }
       ],
       "notes": []
@@ -1763,6 +1811,30 @@ const catalog = {
           "url": "https://sellercentral.amazon.in/seller-forums/discussions/t/455ab22a-33ec-4452-8cbe-3f52f23dff59",
           "grade": "A",
           "note": "新增平台免费AI修正压缩详情页服务空间：创建或编辑listing时实时反馈图片问题，主图非白底或含文字标志图形水印时Amazon尝试提供AI生成修正图，卖家可接受或另传；覆盖Manage Your Inventory、Image Manager、List Your Product等工具，未提批量模板与API上传。AI商品图服务价值从基础修图转向真实性审核与批量合规。局限：仅两类缺陷有AI修正，接受前须核与实物一致。商业利益：Amazon以免费工具降低图片抑制与退货。"
+        },
+        {
+          "title": "Amazon与Meta、OpenAI谈判开放AI购物Agent，佣金与数据成焦点",
+          "author": "Financial Times报道/TechSparkle转载（媒体）",
+          "date": "2026-12-25",
+          "url": "https://www.techsparkle.com/amazon-meta-openai-ai-shopping-agents-talks/",
+          "grade": "B",
+          "note": "新增扩围谈判信号：Instinct首个外部Agent接入后，Amazon正与Meta、OpenAI谈同类接入，顾虑对方索取购物数据及未来收取交易佣金；无已确认协议、三方未确认，结账是否仍留Amazon未定。外部Agent获客分成结构是否成立取决于此。商业利益：转载站流量，FT为订阅媒体。"
+        },
+        {
+          "title": "泰国跨境直邮包裹取消关税减免：2027-01-01起按税则征税、上限30%",
+          "author": "泰国财政部公告/海关总署转发，物流简讯整理（官方）",
+          "date": "2026-12-14签署、12-21整理",
+          "url": "https://www.feituxd.com/tw/news/daily-20261221/",
+          "grade": "A",
+          "note": "新增到岸成本重算：三类跨境包裹不再适用2021年减免，税则税率超30%封顶30%，如通讯设备0%升至30%、耳机音箱10%升至30%；进口VAT 7%税基含关税；FTA优惠能否用于快递小包待公告。官方估算包裹关税年收48亿升至110亿泰铢。商业利益：物流服务商引流。"
+        },
+        {
+          "title": "外汇局汇发〔2026〕55号：支付机构外汇业务扩至市场采购与外贸综合服务",
+          "author": "国家外汇管理局公布，bizviews解析（官方）",
+          "date": "2026-12-23公布、2027-02-01施行",
+          "url": "https://www.bizviews.cn/industry/1672",
+          "grade": "A",
+          "note": "新增境内结算通道扩围：支付机构经合作银行的外汇业务由电子商务扩至市场采购贸易、外贸综合服务等新业态，须客户身份识别、逐笔采集交易电子信息与真实性审核；跨境贸易高水平开放便利化全国推广。影响跨境卖家收款费率与小微商户触达。商业利益：解析站流量，无卖课。"
         }
       ],
       "notes": []
@@ -2082,6 +2154,14 @@ const catalog = {
           "url": "https://m.bjnews.com.cn/detail/1798083924129668.html",
           "grade": "A/B",
           "note": "新增组织与渠道信号：优图实验室团队并入腾讯云产品三部等部门，腾讯以组织调整表述；与已在册QClaw停运迁WorkBuddy、文心智能体12-31停服同向，变现入口转向云平台与办公套件等既有业务，独立建制与独立Agent平台收缩。局限：迁移补贴与规模数字以公司公告为准。商业利益：媒体报道无直接销售利益。"
+        },
+        {
+          "title": "加州AB 1609等七州AI法2027-01-01生效：客服机器人禁冒充真人、须可转人工",
+          "author": "artificialintelligenceregulations.com法规登记册（合规资讯）",
+          "date": "2026-12-24更新",
+          "url": "https://artificialintelligenceregulations.com/ai-laws-january-1-2027.html",
+          "grade": "B",
+          "note": "新增合规成本项：加州AB 1609覆盖年营收超5亿美元的客服聊天机器人提供者，禁冒充真人、用户要求时须能联系真人；CCPA自动化决策规则同日生效；科罗拉多SB 26-189要求重大决策通知解释与人工复核；纽约训练数据法要求2027-01-01前公布训练数据摘要。法条多为早前签署，属生效临近汇总。商业利益：合规资讯站流量。"
         }
       ],
       "notes": []
@@ -2416,6 +2496,38 @@ const catalog = {
           "url": "https://www.aidatabuddy.app/blog-ai-training-data-companies.html",
           "grade": "B",
           "note": "新增数据变现价格锚：跟踪79家AI数据公司中39家直接收购或授权企业记录，Handshake称已付2.5亿美元、Protege超1.5亿美元、Mercor超5000万美元（均为自述）；micro1单包10万至超300万美元、Handshake 10万至超400万美元、Scale 1万至超100万美元，Pangea公开代码约100美元/百万token。门槛多为20-40名以上员工与多年经营记录。局限：公开区间是获客营销非成交报价，实际须审数据权利与质量。商业利益：目录站可能有推荐收益。"
+        },
+        {
+          "title": "纽约数据中心法签署：36MW起每MW至少缴100万美元社区基金",
+          "author": "纽约州长办公室（官方）",
+          "date": "2026-12-24宣布签署",
+          "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
+          "grade": "A",
+          "note": "新增选址法定成本门槛：20MW起2040年前70%可再生能源并取消州销售税优惠；36MW起为hyperscale，须社区听证、具约束力社区收益协议，向社区投资基金缴至少100万美元/MW（36MW至少3600万美元）；暂停期在环境审查后延长6个月。chapter amendment待2027年1月，最终文本未公布。商业利益：州政府政策宣传。"
+        },
+        {
+          "title": "美国先进AI芯片出口管制成文法两院通过，总统称将签署",
+          "author": "AP/NBC News报道经WVLT转载（媒体）",
+          "date": "2026-12-20至12-24",
+          "url": "https://www.wvlt.tv/2026/12/25/trump-says-he-will-sign-bill-curbing-chinas-access-advanced-us-computing-chips/",
+          "grade": "A/B",
+          "note": "新增供给管制成文法信号：Export Controls Modernization Act of 2026参议院一致同意、众议院331比0通过，将先进AI芯片对华等限制写入成文法，受管制出口须商务部许可并通知国会、要求防走私功能，部分报道称Blackwell级禁令至少18个月；截至12-25尚未宣布签署。抬高算力供给与转售合规门槛。商业利益：无直接销售利益。"
+        },
+        {
+          "title": "BIS远程访问先进半导体规则已生效：超1200万aggregate TPP须许可",
+          "author": "Arnold & Porter律所解读BIS规则，FastGPU价格复核（律所/价格站）",
+          "date": "2026-11-19生效、12-25复核",
+          "url": "https://www.arnoldporter.com/en/perspectives/advisories/2026/12/bis-interim-final-rule-restricts-remote-access-to-advanced-semiconductors?pdf=1",
+          "grade": "A/B",
+          "note": "漏收实质渠道风险：海外数据中心向总部在中国等D:5地区的企业提供超1200万aggregate TPP（约200颗最先进GPU量级，关联数据中心合并计算）须许可，已超阈值者90天内取得许可至2027-02-17；巴西、印尼、马来西亚、新加坡、泰国新增目的地许可；同时撤销AI Diffusion Rule。远程租用本身被纳入出口管制。商业利益：律所合规获客，价格站流量。"
+        },
+        {
+          "title": "上海沪十条词元补贴：OPC每月最高5000元、累计最高5万元",
+          "author": "上海市政府文件经河北省科技厅转载（官方）",
+          "date": "2026-12-23发布、12-25报道",
+          "url": "https://kjt.hebei.gov.cn/hebkjt/xwzx15/tszs42/265259/2026122511133247589/index.html",
+          "grade": "A/B",
+          "note": "新增模型API成本补贴结算结构：面向OPC社区AI初创微型企业，市区两级在市级平台发词元额度，每月最高5000元、每家累计最高5万元，市区按1比1.5分担；额度只能平台内调用、不能提现，自有API账单未必可报销，社区名单与条件待通知。商业利益：地方招商与社区培育，平台模型厂商获调用绑定。"
         }
       ],
       "notes": []
@@ -2629,6 +2741,22 @@ const catalog = {
           "url": "https://aicompanionpolicy.com/guides/guard-act-ai",
           "grade": "A/B",
           "note": "新增监管状态：拟禁未成年用AI陪伴、全用户验龄、单次违规最高25万美元的联邦GUARD Act（S.3062/H.R.8623）截至12-24两院均未通过，将于2027-01-03本届国会结束时失效，2027版尚无宣布；但15州已通过陪伴/聊天机器人法、9部2027-01-01生效，合规成本转由州法拼布驱动。局限：政策追踪站整理，非法律意见；新国会可重提。商业利益：该站面向合规团队。"
+        },
+        {
+          "title": "数字分身Delphi取消月付与低价档：付费5000美元/年起且无内置收款",
+          "author": "David Riha博客核Delphi官方帮助中心（博客）",
+          "date": "2026-12-22核查",
+          "url": "https://davidriha.com/blog/delphi-pricing-5000-a-year-break-even-subscribers-2027/",
+          "grade": "B",
+          "note": "数字分身子方向首个成本门槛锚：Builder与月付Scaler停售，仅Free、Scaler 5000美元/年、加API 10000美元/年与定制档；无内置支付，创作者须自建付费墙，平台分成未公开；49美元/月需9个订户全年才覆盖平台费。商业利益：作者推广竞品，对比口径需打折。"
+        },
+        {
+          "title": "AI热量应用周付陷阱：年化155-200美元对年付29.99美元",
+          "author": "LLMs Blog（内容站）",
+          "date": "2026-12-25",
+          "url": "https://www.llms.blog/posts/29-99-or-200-a-year-the-ai-calorie-app-price-list",
+          "grade": "B",
+          "note": "健身饮食子方向首个付费墙定价复盘：Cal AI周付2.99-3.99美元年化约155-200美元，年付29.99美元，同功能价差最高7倍；Lose It! Premium涨至79.99美元/年；Cal AI被收购前月毛利约140万美元、广告约77万美元/月（2025-09文件口径）；NIH测试平均每餐低估345千卡。商业利益未明。"
         }
       ],
       "notes": []
@@ -2898,6 +3026,14 @@ const catalog = {
           "url": "https://console.smartthings.com/smartthingsapi",
           "grade": "A",
           "note": "新增配套服务收费：Developer计划4.99美元/月（美区税前）含10万次API调用/月、最多10个已装应用、仅个人家庭地点；Business用量档100万次/月起询价。11-04起无计划账号不能新建/编辑API应用，12-15旧密钥停用、网关暂停调用；计划仅在美韩英德法意荷比波9国出售，但断连适用于全球含买不到计划地区。App内例程与本地Edge驱动仍免费。硬件生态第三方集成由免费变订阅，区域错配是主要风险。"
+        },
+        {
+          "title": "京东拟注资追觅：投前估值约50亿元，折价采购库存",
+          "author": "同花顺引接近交易人士/晚点LatePost（媒体）",
+          "date": "2026-12-22宣布、12-24报道条款",
+          "url": "https://news.10jqka.com.cn/20261224/c683216369.shtml",
+          "grade": "B",
+          "note": "新增头部消费机器人厂商整合机制：据接近交易人士，京东按约50亿元投前估值（半年前喊价700亿元）拟投20-30亿元，首期约10亿元可能以可转债到账，另折价采购约6亿元库存；追觅股权冻结57条约49.51亿元，Q3出货环比降41.8%。金额与估值未获官方确认。商业利益：京东为渠道方入股，兼采购铺货协同。"
         }
       ],
       "notes": []
@@ -3127,6 +3263,22 @@ const catalog = {
           "url": "https://pivotnews.ai/five/mercor-will-stop-selling-ai-training-data-to-china-by-end",
           "grade": "A/B",
           "note": "新增渠道关闭：继Surge确认逐步退出后，Mercor承诺12月底前结束对华销售，CEO称中国收入占比很小（他处称不足1%，未审计）并否认助中国实验室蒸馏；众议院中国特别委员会12-17致函六家厂商索取三年对华收入与名单筛查，另有两名众议员函件答复或于12-27到期。尚无国会禁令，是否覆盖中国实验室境外关联方、存量合同是否已终止未披露。跨境训练数据订单继续收缩，筛查成本上升。"
+        },
+        {
+          "title": "Upwork客户费2027-01-14上调：卡付5%升7%、银行3%升5%",
+          "author": "Paul Olabiyi/In-Right核双方官方页（内容站）",
+          "date": "2026-12-24",
+          "url": "https://in-right.com/journal/upwork-vs-fiverr/",
+          "grade": "B",
+          "note": "自由职业子方向首个费率条目：Upwork Basic新合同客户费上调、旧合同不变，另有0.99-14.99美元/合同启动费，自由职业者费0%-15%、Connects 0.15美元/个；对照Fiverr卖家固定抽20%、买家5.5%加小额附加，Fiverr Pro Advanced 129美元/月2026-12-31终止。商业利益：内容站流量。"
+        },
+        {
+          "title": "TikTok Shop美国千粉以下开放联盟链接分享，挂车仍须千粉",
+          "author": "Affiverse Media引TikTok Shop官方指南（联盟营销媒体）",
+          "date": "2026-12-15指南更新、12-16报道",
+          "url": "https://www.affiversemedia.com/tiktok-shop-affiliate-link-sharing/",
+          "grade": "B",
+          "note": "新增创作者准入门槛下放：18岁以上、美国注册、审核通过的千粉以下创作者可分享商品联盟链接赚佣金（卖家定1%-80%），但视频挂车、LIVE与橱窗仍须1000粉；5000粉以下自动进Pilot限量。与在册卖家侧保证金条目不同。商业利益：联盟营销媒体流量。"
         }
       ],
       "notes": []
@@ -3366,6 +3518,22 @@ const catalog = {
           "url": "https://teamleaseregtech.com/updates/article/62524/information-technology-amendment-bill-2026/",
           "grade": "B",
           "note": "新增执法与平台义务信号只记趋势：拟定义数字逮捕诈骗，深伪视频与AI人格纳入身份冒用，刑期由3年升至5年、罚金上限升至50万卢比；数字逮捕勒索5至7年、累犯7至10年；电子平台须24小时内停用涉案账号并保存IP与设备指纹至少180天，银行收到警报冻结收款账户并在10个工作日内走部分或全额退款。局限：法案未成法律，摘要未核官方全文，与已在册人格法案及MeitY咨询为不同文件。商业利益：合规服务商获客。"
+        },
+        {
+          "title": "新加坡拟起诉Megaspeed处理犯罪所得，涉约120亿美元芯片流向",
+          "author": "Engadget引WSJ法庭文件（媒体）",
+          "date": "2026-12-24报道、拟12-28起诉",
+          "url": "https://www.engadget.com/2356265/singapore-plans-charges-against-megaspeed/",
+          "grade": "B",
+          "note": "新增公司级执法信号：新加坡拟以处理犯罪所得提出2项指控，公司定罪每项最高罚款100万新元或犯罪所得2倍；WSJ称其2024-03至2025-06安排约120亿美元Nvidia芯片进入中国，美国已将其列入实体清单。指控尚未提出、未经审理，涉事公司否认违法。只记执法信号，不记转运方法。商业利益：无销售利益。"
+        },
+        {
+          "title": "中国人工智能法草案12-28至12-31首次提请全国人大常委会审议",
+          "author": "新华社/全国人大英文站（官方）",
+          "date": "2026-12-21决定议程",
+          "url": "http://en.npc.gov.cn.cdurl.cn/2026-12/21/c_1238806.htm",
+          "grade": "A",
+          "note": "新增立法程序节点：国务院提请的人工智能法草案列入十四届全国人大常委会第二十六次会议建议议程，文本、适用范围、义务与罚则均未公布；一般经三次审议并公开征求意见，2027年才可能表决（分析口径）。只有议程无条文，不应当作现行义务。商业利益：无，政策信号。"
         }
       ],
       "notes": [
@@ -3697,6 +3865,14 @@ const catalog = {
           "url": "https://docs.venice.ai/models/deepseek-v4-1-flash-1214-unrestricted",
           "grade": "A",
           "note": "新增合法托管无审核成本锚下移：OBLITERATUS去拒绝版1M上下文、131K最大输出、FP8 Private层，限时输入0.075输出0.30美元/百万token（缓存0.0037），标准价输入0.15输出0.60，远低于已在册Arlen 3.75/12.50与GLM-5.4 Uncensored 1.40/4.40；同期18个无审核/角色模型限时降价50%。只记机制成本与合规托管，不收操作教程。局限：Private与零留存为商家自述，地区支付与条款可变，能力指标为作者自测。商业利益：Venice为直接销售方。"
+        },
+        {
+          "title": "RedRouter去拒绝模型API基准数据集：跨宿主最便宜与最快路由实测",
+          "author": "RedRouter（Hugging Face数据集）",
+          "date": "2026-12-24",
+          "url": "https://huggingface.co/datasets/redrouter/abliterated-benchmarks",
+          "grade": "B/C",
+          "note": "新增跨模型可比价层：每24小时从美国东西两区实测去拒绝开放权重模型API延迟、速度、可靠性与目录价，示例最便宜路由GLM 5.3去拒绝1.25美元/百万token、DeepSeek V4.1 Flash去拒绝变体0.147美元、Venice Uncensored 1.2为0.375美元；不测质量与拒答率，单日快照。市场由谁先上架转入路由比价。商业利益：发布方为路由器，有导流利益。"
         }
       ],
       "notes": [

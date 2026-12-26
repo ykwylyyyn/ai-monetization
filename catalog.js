@@ -710,6 +710,14 @@ const catalog = {
           "url": "https://feedsmonitor.com/article/polymarket-vs-kalshi-fees-i-priced-the-same-bet-on-both-2c10817358",
           "grade": "B",
           "note": "新增可复现账本：12-25同步读5场NBA，1000美元买热门方含费成本Polymarket全胜、平均便宜0.81美分（费率0.05对0.07，50美分处每份1.25对1.75美分，maker免费对taker四分之一）；但最优价深度Kalshi全胜，1万美元量级Polymarket只胜4/5；跨所对冲最优成本102.73美分/1美元赔付，套利为负。单日单品类样本。商业利益：转载站流量，无卖课披露。"
+        },
+        {
+          "title": "CNN调查：体育预测市场占业务约80%，47州推动关停、3个巡回法院站队各州",
+          "author": "Marshall Cohen（CNN Business，媒体调查）",
+          "date": "2026-12-25",
+          "url": "https://www.cnn.com/2026/12/25/business/prediction-markets-gambling-trading-debate?cid=external-feeds_iluminar_meta",
+          "grade": "A",
+          "note": "新增监管格局量化：体育合约占Kalshi/Polymarket业务约80%，被攻击的正是收入主体；47州推动关停体育预测市场，3个覆盖全美40%人口的联邦巡回法院站队各州（第九巡回12-22发mandate）；首例内幕交易审判多数罪名无罪；3件体育预测请愿+Kalshi内华达请愿列入2027-01-08最高法院会议。做市/套利/信号工具收入基础面临品类级关停风险而非单州退出。局限：局势判断非裁决，47州/80%为CNN口径。商业利益：CNN披露与Kalshi有数据合作、员工禁玩预测站点。"
         }
       ],
       "notes": []
@@ -1469,6 +1477,14 @@ const catalog = {
           "url": "https://www.ai-club.cn/news-article/89325",
           "grade": "B",
           "note": "重要博主系统复盘：红利期约一年半，同行留存不足10%，去向为大厂、AI加3D打印IP、扩团队后倒闭等；头部全年纯利自述不足300万元与约100万元（未审计），单笔商单最高近39万元，判断长片非未来形态。支撑内容方向衰退定级。商业利益：受访者刚任WAIFF中国区负责人，有行业话语权利益，无卖课链接。"
+        },
+        {
+          "title": "Twinly Lab AI分身付费对话：平台固定抽3.50美元/场而非比例分成",
+          "author": "Faceless AI Guide（引流指南，核官网定价页未实测）",
+          "date": "2026-12-25上线、12-26核查",
+          "url": "https://facelessaiguide.com/guides/twinly-lab-ai-twin-explained-faceless-creators",
+          "grade": "C",
+          "note": "新增数字分身结算结构：创作者自定价3.50至999美元/场，平台固定留3.50美元；Pro 119美元/月或年付99美元/月含内置Stripe收款，会话最长10分钟，免费档2分钟不可收费。对照Delphi 5000美元/年起且无内置收款，门槛大幅下压；但仅美国创作者可提现、须真人自拍验脸。未实测付费与质量，25美元/场约6场覆盖月费为作者测算。商业利益：指南站引流，Twinly自卖订阅。"
         }
       ],
       "notes": []
@@ -1835,6 +1851,22 @@ const catalog = {
           "url": "https://www.bizviews.cn/industry/1672",
           "grade": "A",
           "note": "新增境内结算通道扩围：支付机构经合作银行的外汇业务由电子商务扩至市场采购贸易、外贸综合服务等新业态，须客户身份识别、逐笔采集交易电子信息与真实性审核；跨境贸易高水平开放便利化全国推广。影响跨境卖家收款费率与小微商户触达。商业利益：解析站流量，无卖课。"
+        },
+        {
+          "title": "京东开放平台商家违规总则修订：红灯/黄灯店铺分层，红灯可加收风险保证金",
+          "author": "京东官方公示（蘑菇hot转载）",
+          "date": "2026-12-25至12-31公示，预计2027-01-01生效",
+          "url": "https://www.yzmg.com/items/i7pxdkyegs3fhqknomytjofnz",
+          "grade": "B",
+          "note": "新增治理结构：综合认定违规以店铺红灯/黄灯替代不良经营，红灯可加收风险保证金、暂停订购服务市场服务、暂停货源平台供应商资格；从单次处罚转为店铺级信用分层加保证金杠杆。风险保证金金额未披露。局限：聚合站转载公示原文，未取得京东规则中心直链。商业利益：转载站引流，京东为规则制定方。"
+        },
+        {
+          "title": "微信小店服饰领航激励：货架交易技术服务费降至1%，单店减佣结算额上限800万元",
+          "author": "Digital Marketing Observer（行业媒体）",
+          "date": "2026-12-17公告、12-21报名，至2027-01-31",
+          "url": "https://www.digitalmarketingobserver.com/2026/12/wechat-cuts-apparel-shelf-fees-to-1-and-opens-to-rival-platforms/",
+          "grade": "B",
+          "note": "漏收实质费率变化：服饰类目货架交易技术服务费降至1%，单店减佣结算额上限800万元，激励期至2027-01-31；类目级佣金下调直接改变服饰商家渠道毛利与跨平台迁移动机。局限：媒体转述，未直核微信小店后台规则原文，报名资格细节待核。商业利益：行业媒体流量。"
         }
       ],
       "notes": []
@@ -2162,6 +2194,14 @@ const catalog = {
           "url": "https://artificialintelligenceregulations.com/ai-laws-january-1-2027.html",
           "grade": "B",
           "note": "新增合规成本项：加州AB 1609覆盖年营收超5亿美元的客服聊天机器人提供者，禁冒充真人、用户要求时须能联系真人；CCPA自动化决策规则同日生效；科罗拉多SB 26-189要求重大决策通知解释与人工复核；纽约训练数据法要求2027-01-01前公布训练数据摘要。法条多为早前签署，属生效临近汇总。商业利益：合规资讯站流量。"
+        },
+        {
+          "title": "Actively AI发布ACT-1销售专用模型：从卖成品Agent下沉到卖垂直模型",
+          "author": "Actively AI官方新闻稿（PR Newswire，Morningstar转载）",
+          "date": "2026-12-24发布",
+          "url": "https://www.morningstar.com/news/pr-newswire/20261224ny26672/actively-ai-releases-act-1-the-first-specialized-model-for-sales-and-customer-facing-work-that-outperforms-frontier-models",
+          "grade": "A/B",
+          "note": "新增结算层变化：原卖成品销售Agent的厂商转卖底层垂直模型，设计伙伴测试中，数周内经自有渠道与推理服务商GA，开发者可自建销售/GTM Agent；基于开源GLM-5.3-Flash后训练。正式售价未公布，SalesBench 58%、约0.033美元/任务为厂商自建基准自测（非账单价），未经第三方复现。商业利益：Actively自卖模型与Agent，基准叙事服务获客。"
         }
       ],
       "notes": []
@@ -3034,6 +3074,22 @@ const catalog = {
           "url": "https://news.10jqka.com.cn/20261224/c683216369.shtml",
           "grade": "B",
           "note": "新增头部消费机器人厂商整合机制：据接近交易人士，京东按约50亿元投前估值（半年前喊价700亿元）拟投20-30亿元，首期约10亿元可能以可转债到账，另折价采购约6亿元库存；追觅股权冻结57条约49.51亿元，Q3出货环比降41.8%。金额与估值未获官方确认。商业利益：京东为渠道方入股，兼采购铺货协同。"
+        },
+        {
+          "title": "显示类AI眼镜品类价下探2000元以内，东莞占全球约半数产量满产赶单",
+          "author": "央视财经（每经网转载）",
+          "date": "2026-12-25",
+          "url": "https://www.nbd.com.cn/articles/2026-12-25/4687958.html",
+          "grade": "A",
+          "note": "新增品类价带信号：电商采销称显示类AI眼镜过去大多3000元以上、如今下探2000元以内（品类门槛非单品降价）；东莞产全球约半数AI眼镜、年底满产，单企销量同比增超四成，1至11月东莞眼镜及零配件出口96.2亿元同比增4.4%。价格带整体下移压缩经销毛利，与在册退货转租赁账本互补。销量为企业自述未审计。商业利益：媒体报道，无销售利益。"
+        },
+        {
+          "title": "OpenAI首款硬件建自有零售与第三方渠道，首发价传300至400美元",
+          "author": "首尔经济日报英文版（引Business Insider）",
+          "date": "2026-12-25",
+          "url": "https://en.sedaily.com/business/2026/12/25/openai-builds-retail-network-before-first-ai-device-hires",
+          "grade": "B",
+          "note": "新增渠道结构：OpenAI招channel lead（年薪上限42.3万美元）与visual merchandiser（上限31.8万美元）负责线下零售与店内陈列，首尔/东京招硬件营销；首款无屏AI音箱预计2027年3至4月发布、售价传300至400美元。模型厂商自建线下体验零售对第三方AI硬件经销/贴牌形成品牌与渠道挤压。局限：职位未点名产品，OpenAI未确认，价格形态为媒体传闻。商业利益：媒体流量，招聘为一手信号。"
         }
       ],
       "notes": []
@@ -3534,6 +3590,22 @@ const catalog = {
           "url": "http://en.npc.gov.cn.cdurl.cn/2026-12/21/c_1238806.htm",
           "grade": "A",
           "note": "新增立法程序节点：国务院提请的人工智能法草案列入十四届全国人大常委会第二十六次会议建议议程，文本、适用范围、义务与罚则均未公布；一般经三次审议并公开征求意见，2027年才可能表决（分析口径）。只有议程无条文，不应当作现行义务。商业利益：无，政策信号。"
+        },
+        {
+          "title": "抖音账号买卖年度治理：配合警方抓获38人、处置涉案账号3万余个",
+          "author": "IT之家（转述抖音公告）",
+          "date": "2026-12-25",
+          "url": "https://www.ithome.com/1/047/727.htm",
+          "grade": "A",
+          "note": "新增量化执法：2026年以来配合警方抓获嫌疑人38名、处置涉案账号3万余个、清理收号卖号引流内容2.7万条；批量注册后境外出售、境内下游加价转售的跨境链条已有3人被刑事强制。治理扩展到违规获取、估值报价引流、境外出售、境内加价转售全链条。处置数字为平台自报未独立审计。仅记录执法趋势，不收渠道与操作方式。商业利益：抖音展示治理成效，IT之家为行业媒体。"
+        },
+        {
+          "title": "米哈游初始号黑灰产专项：首起刑事案判刑1年5个月，向20余家交易平台发函下架",
+          "author": "中关村在线游戏频道（转述米哈游法务部通报）",
+          "date": "2026-12-25通报、12-26报道",
+          "url": "https://game.zol.com.cn/1288/12885700.html",
+          "grade": "B",
+          "note": "新增渠道关闭信号：刑事打击加民事诉讼加向20余家账号交易及电商平台发函要求下架且不再上架三轨并行；首起已审结初始号案非法出售公民个人信息逾3万条、违法所得22.7万元，被判1年5个月并处罚金23万元；安徽团伙案7人被刑事强制。厂商直接压交易平台下架，账号交易渠道可用性收紧。量刑金额为厂商口径，未见判决书原文。仅记录执法。商业利益：米哈游为维权方。"
         }
       ],
       "notes": [
@@ -3873,6 +3945,14 @@ const catalog = {
           "url": "https://huggingface.co/datasets/redrouter/abliterated-benchmarks",
           "grade": "B/C",
           "note": "新增跨模型可比价层：每24小时从美国东西两区实测去拒绝开放权重模型API延迟、速度、可靠性与目录价，示例最便宜路由GLM 5.3去拒绝1.25美元/百万token、DeepSeek V4.1 Flash去拒绝变体0.147美元、Venice Uncensored 1.2为0.375美元；不测质量与拒答率，单日快照。市场由谁先上架转入路由比价。商业利益：发布方为路由器，有导流利益。"
+        },
+        {
+          "title": "JFrog披露45个HF恶意模型仓库，12-25复查40个已被禁用",
+          "author": "On The Wire（汇总JFrog报告并复查HF页面）",
+          "date": "2026-12-23报告、12-25复查",
+          "url": "https://onthewire.ai/article/jfrog-says-more-than-40-hugging-face-repositories-were-testing-attacks-on-system",
+          "grade": "B",
+          "note": "新增供应链风险量化：45个疑似攻击模型加载系统的HF仓库中40个由12-20新建同一账号发布，12-25复查均已禁用；形态含加载即执行代码的pickle、伪装safetensors后切换pickle、疑似收集API密钥。HF与疑似目标未公开声明，禁用触发原因未明。对去拒绝模型自部署/托管含义：风险从权重内容扩展到模型文件窃凭据，来源与格式审查成必要成本。商业利益：JFrog销售模型安全扫描；On The Wire自述AI生产，权重降级。"
         }
       ],
       "notes": [

@@ -1,5 +1,5 @@
 const catalog = {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "categories": [
     {
       "id": "guides-2",
@@ -1174,6 +1174,14 @@ const catalog = {
           "url": "https://gravity.fast/blog/n8n-hobbyist-to-ai-agent-income/",
           "grade": "B",
           "note": "纠正常见误解：n8n模板库14431个工作流，3个过审成verified creator后可上架付费模板，但n8n不处理支付不抽佣，卖家自备Gumroad/Stripe/PayPal并负责交付退款，交付失败可封号；抽样前294个中12个付费、定价3至59美元中位22.50。唯一直接付钱为Cloud联盟推荐净收入30%付12个月。官方库只给流量不给结算，与Skills/MCP市场抽成对照。商业利益：作者推广自家按运行分成路线。"
+        },
+        {
+          "title": "Dify免费档收紧：Sandbox执行上限500次/月，新旧工作区分批生效",
+          "author": "TEZERO（引Dify官方定价）",
+          "date": "2026-12-26更新，价格核于12-04",
+          "url": "https://tezero.tech/articles/dify-vs-n8n/",
+          "grade": "B",
+          "note": "Dify Sandbox免费额度合计200 credits不月度恢复，2026-12-17后新建工作区应用执行上限500次/月，旧工作区2027-01-01起同样适用；Professional年付折月49.17美元，对照n8n Starter年付20欧元/2500执行、Pro 50欧元/10000执行。模板与SaaS二开的免费试用成本门槛上移。商业利益：技术服务站导流可能。"
         }
       ],
       "notes": []
@@ -2011,6 +2019,30 @@ const catalog = {
           "url": "https://www.yunlogin.com/news/6278",
           "grade": "B",
           "note": "拼多多基础保证金500元，部分类目按近30日成交额加收（如二手手机等超50万元收19500元、高危类目固定2万元、多类目取高），3日内补缴逾期可屏蔽降权下架；京东0元开店试运营结算D+15拉长至D+21、结束试运营门槛1万元降至5000元、仍冻钱包1000元上限500 SPU，预计12-29生效；抖音全球购飞鸽12-24起响应时长与不满意率考核扩至人工加智能全部接待，AI客服从免考核变同口径计分。另Ozon小卖家降佣测试0.25%-15%、TikTok Shop印尼联盟佣金代扣口径冲突、Shopee新加坡考核拆分同页汇总，单源待官方复核。商业利益：指纹浏览器厂商引流。"
+        },
+        {
+          "title": "TikTok Shop新加坡佣金12-28上调至11.99%，Shopee新卖家免佣缩短",
+          "author": "Emma.com.sg（费率取自各平台卖家页）",
+          "date": "2026-12-21发布，12-28生效",
+          "url": "https://emma.com.sg/shopee-vs-lazada-vs-tiktok-shop-fees-compared",
+          "grade": "A/B",
+          "note": "一般非电子类目标准佣金9.81%升至11.99%（含GST），BXP佣金7.085%升至8.72%，交易费维持3.27%，电子类目佣金上限50新元同日生效；50新元订单总扣费6.55升至7.64新元、占售价13.1%升至15.3%，与Shopee 8.73新元的费率优势由2.18缩至1.09新元。逐项标注平台卖家页来源并给出算式。商业利益：站内免费费率计算器引流。同页Shopee新加坡：新卖家免佣2027-01-04前注册120天、之后90天或300单；12-28起广告积分有效期180天；2027-01-18起NFR拆为SFCR/SFRR（链知12转公告）。"
+        },
+        {
+          "title": "欧盟合规成本集中到期：EUDR 12-30强制、Temu/TikTok授权代表核验、eBay SpeedPAK逐件申报",
+          "author": "链知12；AMZ123",
+          "date": "2026-12-23/26",
+          "url": "https://lianzhi12.com/news/2026-12-23-cross-border-ecommerce.html",
+          "grade": "B",
+          "note": "欧盟EUDR 12-30强制适用（牛肉可可咖啡棕榈油大豆木材天然橡胶及衍生品），大中型企业须在TRACES提交尽职调查声明，FSC认证不能替代；Temu商品须备案英国/欧盟授权代表，TikTok Shop欧盟授权代表12-21核验升级须提交明确涵盖TikTok Shop的授权合同；eBay 12-24起SpeedPAK Express发欧盟27国管控商品逐件提交DDS参考号或TARIC编码、无价值门槛，未提交可扣留退运罚没费用卖家承担。跨境合规从类目资质扩到逐件申报成本。商业利益：跨境咨询获客。"
+        },
+        {
+          "title": "电商规则组12-21至26：Yandex Market费率改革修订、巴西勒令下架2486条广告、Amazon广告监管费延期",
+          "author": "AMZ123早报汇总",
+          "date": "2026-12-26（事件12-21/22）",
+          "url": "https://www.amz123.com/zb",
+          "grade": "B",
+          "note": "Yandex Market 12-22修订原定2027-01-16费率改革：180个品类保留现行费率，低价商品特殊费率上限500卢布/15升，FBY费率42%降至38%、FBS维持42%，自营仓仓储费1-16至3-31最高九折；巴西国家消费者秘书处12-21勒令7个平台48小时内下架2486条违规广告（美客多1548、Shopee 729），逾期每天罚10万雷亚尔；Amazon展示/视频/音频广告监管费计入预算由2027-01-01推迟至4-01，英法意西奥费率维持2%至5%、土耳其1-01起5%降至2.5%，赞助广告监管费仍预算外单独收取。商业利益：跨境导航与展会广告。"
         }
       ],
       "notes": []
@@ -2378,6 +2410,14 @@ const catalog = {
           "url": "https://heyapoyo.com/guides/ai-customer-service-pricing",
           "grade": "B",
           "note": "Sierra/Decagon不公开价，Sierra在AWS Marketplace私有报价100万美元/12个月；Ada 0.55美元/会话，Freshworks Freddy 49美元/100会话不论解决；2.5万会话/月同负载总价3800美元（Copilot Studio信用包）至5万美元（Agentforce 2美元/会话）。补高端不公开价与低端会话价两极，与在册Zendesk/Fin单价对照。商业利益：核价方自售按解决计费客服，有竞品利益降权。"
+        },
+        {
+          "title": "Microsoft Copilot Studio容量包涨价25%：预购折扣消失、渠道收窄至EA新购",
+          "author": "Microsoft Copilot Studio Licensing Guide 2026年12月版（官方）",
+          "date": "2026-12月版，2027-01-01生效",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2320995&clcid=0x409&culture=en-us&country=us",
+          "grade": "A",
+          "note": "25000 Copilot Credits容量包200升至250美元/月（年付），单credit成本0.008升至0.01美元与按量付费持平，预购折扣消失；预购计划1-01起仅限符合条件的Enterprise Agreement新购、阶梯折扣取消，不能再经MCA-E、直销在线或CSP续约。企业Agent部署成本由预购锁价转向纯按量，代理商续约佣金通道同步收窄。商业利益：Microsoft自身定价文件。"
         }
       ],
       "notes": []
@@ -2792,6 +2832,14 @@ const catalog = {
           "url": "https://www.anchorterminal.com/sunsets/",
           "grade": "B",
           "note": "Baseten 12-23下线DeepSeek v4.1 Flash等5个Model API须切替代ID；Nebius Token Factory 12-24移除2个Nemotron模型（专用端点不受影响）；fal Decart端点12-27移除；Inception Mercury API加控制台12-28后停服含已提交数据；Composio 12-31旧套餐迁移。年末批量模型ID下线，聚合商中转须预留迁移成本。局限：聚合厂商通知未逐个打开厂商页。"
+        },
+        {
+          "title": "GPU成交价一周普跌与挂牌背离：Ornn H100跌7.7%至2.63美元，RunPod Community从定价页下架",
+          "author": "JouleMath周度指数（Ornn结算至12-20）",
+          "date": "2026-12-21",
+          "url": "https://joulemath.com/gpu/",
+          "grade": "B",
+          "note": "Ornn成交指数12-13至20日H100 2.85降至2.63美元（-7.7%）、H200 5.73降至5.21（-9.1%）、B200 8.53降至7.87（-7.7%）、A100 0.92降至0.87；Vast.ai单卡中位同步走低（H100 SXM 2.36美元仅6个报价样本薄）；RunPod 12-15定价页不再列Community Cloud（Secure维持H100 4.39、B200 8.99），但12-26仍可追踪到Community报价，只能确认定价页下架不能确认渠道关闭；Lambda新增B300 SXM6 9.50美元/GPU小时。算力出租续约议价锚下移而大厂挂牌未动。商业利益：GPU价格内容站。"
         }
       ],
       "notes": []
@@ -3647,6 +3695,14 @@ const catalog = {
           "url": "https://aitrainingboard.com/pay",
           "grade": "B",
           "note": "5717个在招岗位取3835个小时标价：通用任务中位24.50美元（n=216）、专家80美元（n=3619）、全部75美元但单平台占逾40%标价，平台等权中位51美元；法律105、金融100、医疗97.50、软件87.50、语言28；平台中位micro1 90、Mercor 69、Outlier 20、Wake 6，价差15倍。标价非实付、无工时保障，每月更新。商业利益：岗位聚合站免费数据引流。"
+        },
+        {
+          "title": "AI训练岗位时薪中位区间12月上移至70至100美元，作者明示由岗位结构驱动",
+          "author": "Jobs for Experts",
+          "date": "2026-12-21发布，12-26更正",
+          "url": "https://jobsforexperts.com/blog/how-pay-changed-in-december-2026/",
+          "grade": "B",
+          "note": "其清单中位时薪区间12-01的60至90美元升至12-21的70至100美元，在招岗位672降至624、带时薪岗位625降至560、最高价400升至470美元；医学类中位100至150降至80至110美元（48个关闭岗位中位120至150含350美元/时专科岗），教育类25至82升至80至130（样本仅8至9个），语言类稳定40美元（100+岗位）。作者明确上移主要来自在招岗位构成变化不等于同岗涨薪，挂牌价非到手。与在册38平台普查互补。商业利益：岗位聚合站导流。"
         }
       ],
       "notes": []

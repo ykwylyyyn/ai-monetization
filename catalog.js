@@ -294,7 +294,7 @@ const catalog = {
           "date": "2026-12-25汇总，样本12-23至12-24",
           "url": "https://ping4u.cc/article/wiki-daily-brief",
           "grade": "B",
-          "note": "新增风险量化：写明付款时间的34例中19例付款当天被封、24例3天内被封；28例完成KYC后仍被封、其中20例当天封。另253张官方仓库工单指向防蒸馏reasoning_extraction拦截误伤正常会话。局限：社区自报样本有自选择偏差，不能推导全体封号率；汇总站有流量利益，未见直接售卖代充/KYC。只记风险信号，不提供规避方法。"
+          "note": "新增风险量化：写明付款时间的34例中19例付款当天被封、24例3天内被封；28例完成KYC后仍被封、其中20例当天封。另253张官方仓库工单指向防蒸馏reasoning_extraction拦截误伤正常会话。局限：社区自报样本有自选择偏差，不能推导全体封号率；汇总站有流量利益，未见直接售卖代充/KYC。只记风险信号，不提供规避方法。 12-25/26触发面扩张（@澜知AI复盘，Ping4U 12-26栏）：跑数月号仅因让Claude Code读Clash代理信息、会话出现http_proxy等关键字即按地区政策秒封；claude.ai的WebRTC漏代理默认组IP，主站与遥测出口不一致等于自曝。反例：5x号30天按API价烧6204美元、16并发会话未扣分，真正连坐是死号设备直接切登备用号；12月下旬异常暂停审核约10天、违规封号拒退。社区实测单一样本为主，无官方说明。"
         },
         {
           "title": "Devin借ChatGPT订阅免费30天：模型耗自有额度、Cognition另给200美元云额度，2027-01-03前兑换",
@@ -319,6 +319,30 @@ const catalog = {
           "url": "https://dealcredo.com/updates/2026-12-25-chatgpt-business-free-for-a-month-who-gets-it-and-what-to-ch/",
           "grade": "B",
           "note": "新增团队席位免费入口：定向邀约新工作区最高5个Standard席位首月0美元（25美元/席/月，最高值125美元），须绑卡自动续费、无公布截止日；公开流传链接仅1席位抵扣、无近期付费记录才可能通过且多人实测被拒，无官方页面列明随时失效。与个人Plus/Pro促销不同。商业利益：优惠站引流，促销码不转载。"
+        },
+        {
+          "title": "ChatGPT Pro/Business订阅附带API额度规则：Pro三档每月等额赠100/200/500美元，须生效满7天",
+          "author": "OpenAI官方开发者文档；@MUMI社区复盘经Ping4U汇总",
+          "date": "2026-12-25社区复盘，12-26核查官方页",
+          "url": "https://developers.openai.com/zh-Hans/api/docs/guides/chatgpt-api-credits",
+          "grade": "A/B",
+          "note": "新增免费额度机制：Pro 100/200/500美元档每月等额赠API点数，Business标准席20美元/高级席100美元、工作空间月上限500美元（年付一次6000美元）；须付费订阅生效满7天、免费试用与赠送订阅不合资格、ChatGPT与API组织同邮箱且两边均为所有者；首期按剩余天数折算、周期末到期清零不结转、解绑收回未用额度，Codex经API密钥使用不在覆盖内。社区反馈转卖给蒸馏台基本必封，7天等待加首期折算使开Pro卖赠额的套利成本端不成立。官方规则为一手，转卖必封为社区自述。商业利益：OpenAI以赠额绑定API生态，Ping4U为流量汇总。"
+        },
+        {
+          "title": "Gemini Team双线收紧：试用砍至1席、1.6美元非企业域名Premium 5x被清算连域名注册停",
+          "author": "@MUMI、@Mashiro、@jackluos等社区实测实录，经Ping4U汇总",
+          "date": "2026-12-20清算，12-23试用实测，12-25汇总",
+          "url": "https://ping4u.cc/article/wiki-daily-brief#2026-12-25",
+          "grade": "B",
+          "note": "新增试用收紧：新开Gemini Team试用许可上限实测由5席砍成1席，Antigravity周限仅约120美元共享池且只给氢/氦两模型；封号后管理员申诉死循环；个人Gmail升级工作账户几乎不可逆，已有主号升级1天被封、连主号/GCP/50美元余额一起没。试用拼车与席位转售的单位经济被直接砍掉约80%。另12-20下午大批1.6美元域名开的Gemini Team Premium 5x在Antigravity集体掉线，重登提示违反Workspace政策停用、管理员收订阅中止邮件，有人同一分钟连域名注册服务也被停、有人已遭扣费；Gemini Team官方定位为直购自动账单企业客户，非企业拼车与0刀组合首当其冲，与在册黑五半价年付清退、SheerID学生复核是不同机制。局限：社区实测与多帖互证样本，Google无公开公告。商业利益：汇总站流量。"
+        },
+        {
+          "title": "iOS内购绕Google Payments的1个月Google AI Pro加5TB流入渠道高价出号",
+          "author": "@jackluos社区帖，经Ping4U汇总",
+          "date": "2026-12-25",
+          "url": "https://ping4u.cc/article/wiki-daily-brief#2026-12-26",
+          "grade": "B/C",
+          "note": "新增渠道机制信号：美/日区Apple ID在iOS版Google One/Gemini App走应用内免费试用，订阅全挂Apple ID、Google Payments空白、网页端无取消入口；触发地区与隐藏SKU未公开，渠道正在高价出号。与Google近期密集清扫漏洞订阅叠加，存续期与接盘风险极高。局限：单帖加渠道出号传闻，未独立核实SKU。仅记机制与风险，不记操作路径。商业利益：渠道卖号方获利，汇总站流量。"
         }
       ],
       "notes": []
@@ -718,6 +742,14 @@ const catalog = {
           "url": "https://www.cnn.com/2026/12/25/business/prediction-markets-gambling-trading-debate?cid=external-feeds_iluminar_meta",
           "grade": "A",
           "note": "新增监管格局量化：体育合约占Kalshi/Polymarket业务约80%，被攻击的正是收入主体；47州推动关停体育预测市场，3个覆盖全美40%人口的联邦巡回法院站队各州（第九巡回12-22发mandate）；首例内幕交易审判多数罪名无罪；3件体育预测请愿+Kalshi内华达请愿列入2027-01-08最高法院会议。做市/套利/信号工具收入基础面临品类级关停风险而非单州退出。局限：局势判断非裁决，47州/80%为CNN口径。商业利益：CNN披露与Kalshi有数据合作、员工禁玩预测站点。"
+        },
+        {
+          "title": "FundingRadar扩至8场所永续资金费率数据API/MCP，新增Polymarket Perps 89合约",
+          "author": "Moni73（Hugging Face Space）",
+          "date": "2026-12-25更新",
+          "url": "https://huggingface.co/spaces/Moni73/defi-funding-yield-radar",
+          "grade": "C",
+          "note": "新增卖数据API结构样本：跨Hyperliquid、Polymarket Perps、Binance、Bybit、Lighter、dYdX v4、Aster、Bitget、Gate的现金-持有与跨所永续价差，按扣taker费后净APR、回本天数、OI排名；Polymarket Perps 89市场含Pre-IPO AI（OPENAI/DATABRICKS/STRIPE）、GPU商品（H100至B300）、股指永续的1小时资金费率；免费层加Pro key、MCP与x402计费、非托管再平衡导流。免费榜引流加Pro付费墙的变现结构。局限：作者自推广，数据未审计。商业利益：Pro订阅与跨链工具导流。"
         }
       ],
       "notes": []
@@ -786,10 +818,10 @@ const catalog = {
         {
           "title": "卖AI Skills市场对比（8家）",
           "author": "AgentHustles",
-          "date": "2026-12-08更新",
+          "date": "2026-12-08首版，12-26更新（扩至11家）",
           "url": "https://www.agenthustles.com/answers/sell-ai-skills/",
           "grade": "B",
-          "note": "分成、审核、收款门槛对比。"
+          "note": "分成、审核、收款门槛对比。 12-26扩容至11家新增三家结算结构：SkillHQ卖Claude Code/Agent技能，Starter留净价80%、Pro留85%（扣Stripe费，Starter另扣结账VAT），免费上架、最低价2欧元，Starter即时发布无前置KYC，Pro需Stripe Express KYC直付银行（45+国家）；Swfte企业工作流/数据集/微调模型/Agent标准留85%（精选80%、白标92%、自托管版税70%），月结Stripe Connect、50美元起提，须过5点验证；UTIM脚本miniagent留95%算力积分收入、30天滚动无最低额，但积分兑现口径未公布。另AIMarket24现口径留85%、前50名上架卖家6个月留95%，与此前抽5%加0.49美元不一致，疑费率已变待复核其fees页。作者自承九家均不公布典型卖家收入，可能有联盟利益未披露。"
         },
         {
           "title": "OpenAI全面下线Custom GPTs，GPT Store变现终止",
@@ -1110,6 +1142,14 @@ const catalog = {
           "url": "https://github.com/n8n-io/werk",
           "grade": "A/B",
           "note": "新增主流自动化厂商全开源Agent工作区：免费Apache 2.0桌面端、自有harness非套壳，可直连Anthropic/OpenAI订阅或API、Gemini与本地模型，无账号要求、无付费档，模型费自付；内部60+人日用。压低Agent部署与二次开发门槛，并把订阅额度被第三方harness消耗扩到通用开源层。局限：research preview、基准宣称无方法、遥测默认开。商业利益：n8n以免费开源获客导向其生态。"
+        },
+        {
+          "title": "MCP服务器变现三路结算对比：MCPize抽20%含支付费、MCPRush抽12%净额、Apify留80%事件收入扣运行成本",
+          "author": "Startupik（内容站）",
+          "date": "2026-12复核",
+          "url": "https://startupik.com/mcp-server-monetization-marketplace-or-direct/",
+          "grade": "B",
+          "note": "新增托管型市场抽成口径：MCPize新变现服务器抽毛交易额20%（含支付处理，2026-06-10前变现者保留15%创始费率），Pro托管29美元/月仅20算力小时免费档，余额50美元起提现，不公布卖家收入；MCPRush抽净销售额12%（退款拒付后计，支付费另扣），托管非常驻、闲置停机需重试；Apify按事件付费留合格收入80%再扣平台运行成本，免费计划请求不产生发布者收入。1000美元订阅收入测算：直连Stripe留949美元、MCPRush留836美元、MCPize留800美元，市场需多带7至10个客户才追平直连。收入为情景假设非实测。商业利益：内容站流量，无平台分成披露。"
         }
       ],
       "notes": []
@@ -1485,6 +1525,30 @@ const catalog = {
           "url": "https://facelessaiguide.com/guides/twinly-lab-ai-twin-explained-faceless-creators",
           "grade": "C",
           "note": "新增数字分身结算结构：创作者自定价3.50至999美元/场，平台固定留3.50美元；Pro 119美元/月或年付99美元/月含内置Stripe收款，会话最长10分钟，免费档2分钟不可收费。对照Delphi 5000美元/年起且无内置收款，门槛大幅下压；但仅美国创作者可提现、须真人自拍验脸。未实测付费与质量，25美元/场约6场覆盖月费为作者测算。商业利益：指南站引流，Twinly自卖订阅。"
+        },
+        {
+          "title": "抖音同质化AI短剧账号月度上传限额：额度等于上月上架数减严重同质化数，12-28首批通知",
+          "author": "新浪科技（转抖音集团短剧创作者中心公告）",
+          "date": "2026-12-26",
+          "url": "https://finance.sina.cn/tech/2026-12-26/detail-inkfmpue6675545.d.html?vt=4",
+          "grade": "A",
+          "note": "新增账号级产能限额机制：平台每月识别严重同质化内容集中的账号（含关联主体关联账号）站内信通知，当月可上传新剧数等于上月上架剧数减其中严重同质化剧数，达额后原则上不再接受当月AI短剧上传，首批通知12-28发送；禁止换主体/新开/借用账号规避。背景：广电总局12-01会议披露全网下线有害低俗微短剧19.5万部次、清理同质化28万部次；DataEye统计10月抖音端原生AI短剧播放增量样本约23.59万部，月新增播放不超100万占91.6%、破亿仅727部（0.31%）。治理从作品审核与流量延伸到生产能力，批量跑量模式被公式化封顶。局限：媒体转述公告，未见公告原文。商业利益：行业媒体。"
+        },
+        {
+          "title": "南都AI剧变调查：培训80天高级班1.8万元、红果编剧S级保底1.5万元/A级20%净收益分账",
+          "author": "南方都市报、南都大数据研究院（南方网）",
+          "date": "2026-12-26",
+          "url": "https://news.southcn.com/node_17a07e5926/96d88b5502.shtml",
+          "grade": "A",
+          "note": "新增卖课成本与编剧结算锚点：实地探访广州培训机构，明码标价两天剪辑班680元、30天全能班8000元、80天高级班18000元并捆绑推荐就业；学员个案5980元全能班承诺接单200至500元/集、课程多为网上免费教程、退款被拒分期照扣，另一例39元体验课后连环收费500加3680加2980元。平台侧：2026年11月生效的红果AI剧编剧合作政策按前30集评级，S级剧本保底1.5万元，A级无保底进分本池、按AI剧全渠道免付费净收益20%分账，须过审核/签约/交付/上线才兑现；抖音活跃编剧超2万人，2026上半年抖音端新增AI剧/漫剧22.19万部、破亿仅1055部；招聘月薪2000至70000元，高薪岗要可验证爆款成绩。商业利益：媒体调查，无卖课利益。"
+        },
+        {
+          "title": "TikTok Shop美区12-18规则：直播禁用AI语音非实时互动、动画人物占屏不超50%、美妆健康类禁AI展示功效",
+          "author": "TK极光（引TikTok Shop美国站规则）",
+          "date": "2026-12-23数据，规则12-18更新",
+          "url": "https://www.91jiguang.com/guides/tiktok-shop-ai-video-voice-still-frame-avatar-rules",
+          "grade": "B",
+          "note": "新增数字人直播带货量化收口：直播禁止非实时口头互动（AI生成语音/录音/广播），须实时讲话或手语；直播静态图/幻灯片、动画人物或动画内容均不得占屏超50%；10-19起美妆个护与健康类短视频不得用AI展示核心功效或使用过程（含AI手部涂抹、试妆、前后对比），违规可移除内容、限制账号；带货短视频每日上限30条，新绑官方号/渠道号及粉丝少于5000联盟达人至少30天新手期每日不超3条；处置含扣健康分、移除商品链接、限制佣金、关号，AI欺诈可永久封禁。AI配音/翻译/字幕在短视频仍属允许用法。局限：服务商逐条引官方规则文本，未附官方原文链接。商业利益：TikTok Shop服务商内容引流。"
         }
       ],
       "notes": []
@@ -1858,7 +1922,7 @@ const catalog = {
           "date": "2026-12-25至12-31公示，预计2027-01-01生效",
           "url": "https://www.yzmg.com/items/i7pxdkyegs3fhqknomytjofnz",
           "grade": "B",
-          "note": "新增治理结构：综合认定违规以店铺红灯/黄灯替代不良经营，红灯可加收风险保证金、暂停订购服务市场服务、暂停货源平台供应商资格；从单次处罚转为店铺级信用分层加保证金杠杆。风险保证金金额未披露。局限：聚合站转载公示原文，未取得京东规则中心直链。商业利益：转载站引流，京东为规则制定方。"
+          "note": "新增治理结构：综合认定违规以店铺红灯/黄灯替代不良经营，红灯可加收风险保证金、暂停订购服务市场服务、暂停货源平台供应商资格；从单次处罚转为店铺级信用分层加保证金杠杆。风险保证金金额未披露。局限：聚合站转载公示原文，未取得京东规则中心直链。商业利益：转载站引流，京东为规则制定方。 12-25细则补充：去掉分数改店铺风险诊断；黄灯整改经平台确认后次日（T+1）恢复绿灯，恢复观察期按黄灯次数第1次7天、第2次15天、第3次及以上60天；第二次红灯或售假/恶意倒卖/食品安全等严重违规为永久红灯；绿灯每月1次轻微违规违约金豁免（观察期不适用）。来源同为京东公示转载（蘑菇hot，2026-12-25公示，预计2027-01-01生效）。"
         },
         {
           "title": "微信小店服饰领航激励：货架交易技术服务费降至1%，单店减佣结算额上限800万元",
@@ -1867,6 +1931,22 @@ const catalog = {
           "url": "https://www.digitalmarketingobserver.com/2026/12/wechat-cuts-apparel-shelf-fees-to-1-and-opens-to-rival-platforms/",
           "grade": "B",
           "note": "漏收实质费率变化：服饰类目货架交易技术服务费降至1%，单店减佣结算额上限800万元，激励期至2027-01-31；类目级佣金下调直接改变服饰商家渠道毛利与跨平台迁移动机。局限：媒体转述，未直核微信小店后台规则原文，报名资格细节待核。商业利益：行业媒体流量。"
+        },
+        {
+          "title": "京东开放平台类目资费修订：保证金按GMV四档最高10万元，运营支持服务费调整",
+          "author": "京东官方公示（蘑菇hot转载）",
+          "date": "2026-12-24公示，至12-31，预计2027-01-01生效",
+          "url": "https://www.yzmg.com/items/ou8m36wzb1sb2nrn55klrr4cx",
+          "grade": "B",
+          "note": "新增资费结构：部分类目保证金按GMV四档（小于5万/5至10万/10至30万/不小于30万），如办公耗材硒鼓/墨盒/色带/墨粉3000至30000至50000至100000元，汽车装饰赠品/补差价500至20000至30000至50000元，多类目补差价/赠品类目保证金统一抬至5万。运营支持服务费调整后：营养保健多类目7%、宠物健康服务10%、宠物活体10%、酒类特殊商品补差价50%、家具多类目6%、汽车用品补差价/赠品8%。原文为调整后费率，未给调整前对照，不能写涨幅。直接改变京东商家资金占用与类目毛利。局限：聚合站转载公示原文，未取得京东规则中心直链。商业利益：转载站引流，京东为规则制定方。"
+        },
+        {
+          "title": "电商AI客服11工具真实成本核查：Shopify Inbox免费AI销售员对第三方按会话收费",
+          "author": "Agent Column（独立站）",
+          "date": "2026-12-26核价",
+          "url": "https://agentcolumn.com/blog/ai-chatbots-for-ecommerce",
+          "grade": "B",
+          "note": "新增平台免费原生客服成本锚：Shopify Inbox 0美元、无每聊/每答/每单费、App页未印聊天上限（不等于承诺无限），2026年新增AI agent读目录/库存/政策、推荐商品、聊天内发起结账，仅限Shopify站内、无邮件/WhatsApp/Instagram。第三方对照：Chatty免费50会话/月，Basic 19.99美元/100会话、Pro 68.99美元/500、Plus 199美元/1000，超额0.40美元/会话、翻译超额0.04美元/条；Tidio Lyro 50会话39美元、200会话140美元、500会话350美元、1000会话700美元，人工回复同样计费、达95%自动升档（可关），价格适用于2026-11-16后新账号。平台免费原生客服压缩付费客服插件与代运营收费空间。局限：实操核价未实测产品，Inbox部分因Shopify帮助中心拒绝访问而据其他官方页。商业利益：内容站流量，声明排序非排名、无付费入选。"
         }
       ],
       "notes": []
@@ -2193,7 +2273,7 @@ const catalog = {
           "date": "2026-12-24更新",
           "url": "https://artificialintelligenceregulations.com/ai-laws-january-1-2027.html",
           "grade": "B",
-          "note": "新增合规成本项：加州AB 1609覆盖年营收超5亿美元的客服聊天机器人提供者，禁冒充真人、用户要求时须能联系真人；CCPA自动化决策规则同日生效；科罗拉多SB 26-189要求重大决策通知解释与人工复核；纽约训练数据法要求2027-01-01前公布训练数据摘要。法条多为早前签署，属生效临近汇总。商业利益：合规资讯站流量。"
+          "note": "新增合规成本项：加州AB 1609覆盖年营收超5亿美元的客服聊天机器人提供者，禁冒充真人、用户要求时须能联系真人；CCPA自动化决策规则同日生效；科罗拉多SB 26-189要求重大决策通知解释与人工复核；纽约训练数据法要求2027-01-01前公布训练数据摘要。法条多为早前签署，属生效临近汇总。商业利益：合规资讯站流量。 科罗拉多补充（2026-12-25，Kortex Labs博客引Bloomberg Law）：DOJ与xAI于12-23撤销对SB 26-189的联邦诉讼、无判决终结，2027-01-01 ADMT义务确定落地：就业/借贷/住房/保险/医疗/教育/公共福利等重大决策用ADMT须事前告知、不利决定后30天内解释、提供人工复核、记录保留3年；州总检察长经消费者保护法执法，无私人诉权。作者为合规工具厂商创始人，有获客利益，未直核法院文件。"
         },
         {
           "title": "Actively AI发布ACT-1销售专用模型：从卖成品Agent下沉到卖垂直模型",
@@ -2202,6 +2282,14 @@ const catalog = {
           "url": "https://www.morningstar.com/news/pr-newswire/20261224ny26672/actively-ai-releases-act-1-the-first-specialized-model-for-sales-and-customer-facing-work-that-outperforms-frontier-models",
           "grade": "A/B",
           "note": "新增结算层变化：原卖成品销售Agent的厂商转卖底层垂直模型，设计伙伴测试中，数周内经自有渠道与推理服务商GA，开发者可自建销售/GTM Agent；基于开源GLM-5.3-Flash后训练。正式售价未公布，SalesBench 58%、约0.033美元/任务为厂商自建基准自测（非账单价），未经第三方复现。商业利益：Actively自卖模型与Agent，基准叙事服务获客。"
+        },
+        {
+          "title": "Zendesk无席位费按已解决问题计费测试，人工解决也收费0.99美元起",
+          "author": "Switch Labs《The AI Support Pricing Index 2027》",
+          "date": "2026-12-25发布并核价，Zendesk计划2026-11宣布",
+          "url": "https://www.switchlabs.dev/post/ai-support-pricing-index-2027",
+          "grade": "B",
+          "note": "新增第四种计量单位：无席位费、每个已解决问题0.99美元起，自己团队人工解决的工单也计入计量，经销售早期访问、未上主定价页；以2000工单全解决计约1980美元/月。同指数价格锚：Front解决0.89美元/转人工0.39美元、Re:amaze 0.85美元、Help Scout 0.75美元、Gorgias年付0.90美元/月付1.00美元/超包1.50美元且AI解决同时消耗一张工单额度（Pro超限单会话合计1.86美元）；Zendesk Enterprise套件不再公开标价（8月约169美元）。对照在册HubSpot 0.50美元/Fin 0.99美元/Zendesk 1.50至2.00美元的AI解决加席位费模式。局限：逐家读厂商定价/帮助页，Zendesk新计划费率细节经销售、无公开平台费与最低消费。商业利益：发布方卖自家Relay（9/19/39美元席位制），已自报，读结论须扣除该利益。"
         }
       ],
       "notes": []
@@ -2568,6 +2656,30 @@ const catalog = {
           "url": "https://kjt.hebei.gov.cn/hebkjt/xwzx15/tszs42/265259/2026122511133247589/index.html",
           "grade": "A/B",
           "note": "新增模型API成本补贴结算结构：面向OPC社区AI初创微型企业，市区两级在市级平台发词元额度，每月最高5000元、每家累计最高5万元，市区按1比1.5分担；额度只能平台内调用、不能提现，自有API账单未必可报销，社区名单与条件待通知。商业利益：地方招商与社区培育，平台模型厂商获调用绑定。"
+        },
+        {
+          "title": "Hyperbolic上线预留GPU转售：卖家留90%平台积分，平台抽10%",
+          "author": "Hyperbolic官方博客",
+          "date": "2026-12-22",
+          "url": "https://www.hyperbolic.ai/blog/resell-unused-gpu-hours",
+          "grade": "A",
+          "note": "新增闲置预留变库存结构：预留实例挂Spot转售，平台定价找租客，卖家得90%积分（非现金，可抵GPU/存储/推理）、平台抽10%；仅整机8卡预留VM、最多64台、预留须剩至少5小时、最短挂4小时、取回提前约1小时通知租客30分钟、上架即删盘、K8s实例不可转售、出租不保证。对照在册Nebius预留转售与GPU长租预付40%至50%，非现金积分结算为关键差异。商业利益：Hyperbolic自卖算力与积分生态。"
+        },
+        {
+          "title": "Fireworks Flex/Spot推理GA：各为Standard五折，叠加至75% off",
+          "author": "Fireworks AI官方博客",
+          "date": "2026-12-22 GA",
+          "url": "https://fireworks.ai/blog/flex-spot-generally-available",
+          "grade": "A",
+          "note": "新增可中断/慢速推理标准档：Flex（慢速不抢占）与Spot（余量容量、best-effort、吞吐可降至零、不自动回落Standard）各50% off，Flex Spot叠加至75% off；Spot限Tier 3+（500美元消费门槛）与Enterprise、覆盖15个模型，Flex覆盖4个模型；DeepSeek V4.1 Flash 1214 Flex缓存输入免费。11-19至12-10预览期处理逾110万亿token、190+团队过1亿token（厂商自述）。直接压低后台Agent与合成数据/标注的推理成本。商业利益：Fireworks自卖推理。"
+        },
+        {
+          "title": "Meta新闻授权年支出逾1亿美元，实时使用与训练权分开计价",
+          "author": "Data Licensing News（引法院文件与Business Insider）",
+          "date": "文件2026-12-23重交，报道12-25",
+          "url": "https://datalicensingnews.com/news/meta-licensing-lead-news-deals-north-of-100-million-a-year/",
+          "grade": "B",
+          "note": "新增买方总盘子与拆分定价锚：Meta授权负责人证词称新闻deal年化逾1亿美元；一未具名出版方2024-10协议实时AI使用1120万美元/年（明确排除训练），档案训练/微调权另付439万美元/年且已行权；另有约1000万美元/年量级杂志deal在谈。听证2027-02-25。局限：原告Entrepreneur Media单方文件引证词，非法院认定，出版方名涂黑。商业利益：原告诉讼叙事，媒体流量。"
         }
       ],
       "notes": []
@@ -2797,6 +2909,14 @@ const catalog = {
           "url": "https://www.llms.blog/posts/29-99-or-200-a-year-the-ai-calorie-app-price-list",
           "grade": "B",
           "note": "健身饮食子方向首个付费墙定价复盘：Cal AI周付2.99-3.99美元年化约155-200美元，年付29.99美元，同功能价差最高7倍；Lose It! Premium涨至79.99美元/年；Cal AI被收购前月毛利约140万美元、广告约77万美元/月（2025-09文件口径）；NIH测试平均每餐低估345千卡。商业利益未明。"
+        },
+        {
+          "title": "Zeta 12-21取消Safe/Unlimited模式，成人显性内容亦受限",
+          "author": "AI Companions Index（引Zeta官方页）",
+          "date": "2026-12-21生效，12-25补记",
+          "url": "https://aicompanionsindex.com/reports/2026-12",
+          "grade": "B",
+          "note": "新增陪伴产品政策反转：取消用户自选Safe/Unlimited、改按年龄统一规则，成人显性内容亦被限制；此前Zeta 12-11以18+定位回归App Store，条款仍允许13+（家长同意）。成人内容作为付费卖点被主动放弃，换取分发与未成年合规。局限：独立索引站引官方页，未直接打开官方页复核。商业利益：索引站流量。"
         }
       ],
       "notes": []
@@ -3090,6 +3210,30 @@ const catalog = {
           "url": "https://en.sedaily.com/business/2026/12/25/openai-builds-retail-network-before-first-ai-device-hires",
           "grade": "B",
           "note": "新增渠道结构：OpenAI招channel lead（年薪上限42.3万美元）与visual merchandiser（上限31.8万美元）负责线下零售与店内陈列，首尔/东京招硬件营销；首款无屏AI音箱预计2027年3至4月发布、售价传300至400美元。模型厂商自建线下体验零售对第三方AI硬件经销/贴牌形成品牌与渠道挤压。局限：职位未点名产品，OpenAI未确认，价格形态为媒体传闻。商业利益：媒体流量，招聘为一手信号。"
+        },
+        {
+          "title": "2026年中国人形机器人出货量占全球九成以上，全年产量预计破10万台",
+          "author": "清源（IT之家，援引央视新闻与中国电子信息产业发展研究院报告）",
+          "date": "2026-12-26",
+          "url": "https://www.ithome.com/1/047/869.htm",
+          "grade": "B",
+          "note": "新增全国产量与出口量级锚：2026上半年人形机器人整机产品突破400款、产量超4万台，预计全年产量突破10万台，出货量占全球九成以上；前9个月智能仿生机器人出口近1.7万台、价值14.17亿元（折算约8.3万元/台）；赛迪称2027年进入算经济账阶段、工业制造/仓储物流有望率先盈利，2030年后商业化爆发。局限：媒体转述研究院报告，产量不等于销量/激活，出口口径为智能仿生机器人非纯人形。商业利益：媒体流量，研究院报告有产业推广语境。"
+        },
+        {
+          "title": "AI眼镜均价腰斩与品牌退潮：拍摄眼镜Q3均价877元、全年预测下调至205万至215万台",
+          "author": "定焦One 王璐（界面新闻）",
+          "date": "2026-12-25至26",
+          "url": "https://www.jiemian.com/article/15490928.html",
+          "grade": "B",
+          "note": "新增品类经营结构证据：洛图科技称中国智能眼镜零售销量增速Q1加96%、Q2加77.9%、Q3降至加14.3%，全年预测由年初258万台下调至205万至215万台；Q3拍摄眼镜全渠道均价由Q2的1907元降至877元（此前三季度1724至1908元）；华强北白牌单机成本压至100元以内、Q2出货约100万台（Wellsenn XR）；音频眼镜在售品牌2025Q3峰值132家后回落，拍摄类2025Q4的90家降至2026Q2的64家；AR（含AI显示）为Q3唯一销量份额扩大品类、均价2817元；Q3无屏眼镜线上华为14.8%销量份额拿30.1%销额，清野16.5%销量仅6.0%销额。品类从走量转显示溢价。商业利益：媒体流量。"
+        },
+        {
+          "title": "Rainbow Robotics RB-Y1获美国安全审查豁免，外国机器人Covered List通道跑通首例",
+          "author": "So-yeon Jung（East Asia Brief）",
+          "date": "决定2026-12-23至24，报道12-25",
+          "url": "https://eastasiabrief.com/robotics/fcc-clears-rainbow-robotics-humanoid-us-sale-embargo-2654",
+          "grade": "B",
+          "note": "新增渠道恢复机制：美国国防部12-23有条件批准、FCC将RB-Y1移出Covered List，为首家获豁免的韩国人形机器人厂商；背景是2026-07-28起外国先进机器人新设备授权冻结（或美国本土制造且本土零部件成本不低于65%），Rainbow美国子公司营收由Q2的44.46亿韩元（约330万美元）跌至Q3的1895万韩元（约1.4万美元），跌99.6%；豁免仅覆盖RB-Y1，不含2027年中量产的工业版RB-Y2与四足机器人（须另行申请）；射频测试已完成、最终FCC设备认证还需2至4周，认证前仍不能出货销售，企业试点交付拟2027年1月重启；豁免以履行美国本土生产转移计划加持续审查为条件，可撤销。局限：多家媒体一致报道引首尔经济日报与公司披露，未直接核到FCC原文。商业利益：媒体流量，Rainbow/三星有恢复销售宣传利益。"
         }
       ],
       "notes": []
@@ -3953,6 +4097,38 @@ const catalog = {
           "url": "https://onthewire.ai/article/jfrog-says-more-than-40-hugging-face-repositories-were-testing-attacks-on-system",
           "grade": "B",
           "note": "新增供应链风险量化：45个疑似攻击模型加载系统的HF仓库中40个由12-20新建同一账号发布，12-25复查均已禁用；形态含加载即执行代码的pickle、伪装safetensors后切换pickle、疑似收集API密钥。HF与疑似目标未公开声明，禁用触发原因未明。对去拒绝模型自部署/托管含义：风险从权重内容扩展到模型文件窃凭据，来源与格式审查成必要成本。商业利益：JFrog销售模型安全扫描；On The Wire自述AI生产，权重降级。"
+        },
+        {
+          "title": "Knostic披露108个假Llama仓库借模型加载执行代码，HF已全部禁用",
+          "author": "Daniel Geyshis，Knostic（一手研究报告）",
+          "date": "2026-12-24披露，12-16起上传，12-21举报",
+          "url": "https://www.knostic.ai/blog/fake-llama-models-comfyui-model-loader-shell",
+          "grade": "A",
+          "note": "新增供应链攻击面：单账号108个冒充Llama的公开仓库、无真实权重，累计下载3137次；扫描98个中38个critical、49个medium；影响面从单个恶意GGUF扩大到托管ComfyUI/GPU平台加载用户自选HF仓库，平台云密钥与用户数据库被读取（研究方称是否成功外泄未全知）；12-24前108个全部禁用。防御信号：禁用远程代码加载、白名单固定commit、GPU pod不放长效云密钥。商业利益：Knostic卖AgentMesh扫描产品，扫描结论为自家工具。"
+        },
+        {
+          "title": "成人/AI陪伴支付通道31家核查：主流处理器明文封禁、成人通道费率13%至17.4%",
+          "author": "AI Afterdark Wire（逐家读官方政策页）",
+          "date": "2026-12-25更新核查",
+          "url": "https://aiafterdarkwire.com/guides/high-risk-merchant-accounts-for-ai-companion-sites",
+          "grade": "B",
+          "note": "新增支付成本门槛锚：31家中19家称接成人业务，仅10家书面写明对成人AI/陪伴的态度（3家接、1家限制、6家封禁/限制）；Stripe/Polar/Creem/Dodo明文封成人AI，Creem/Polar/Dodo连非成人AI关系服务也封；Helcim明确拒绝销售uncensored/unfiltered模型；公开费率锚Verotel 13.0%至15.5%（订阅再加1.5点）、Epoch 15%降至13.25%、年注册费Visa 950美元加Mastercard 1000美元、储备金Verotel 10%/Segpay 5%押6个月。无审核陪伴产品的支付成本首次有系统锚点，与应用商店18+条目构成商店加支付双封堵。局限：系统核查官方页非官方汇总，费率须以处理器合同为准。商业利益：页面标注partner mentions，有导流利益。"
+        },
+        {
+          "title": "Apple年龄保证框架12-23更新：加州2027-01-01自动共享年龄类别，阿拉巴马暂停",
+          "author": "Apple Developer官方支持页；JV Mobile Development解读",
+          "date": "2026-12-23 Apple发布，解读12-24",
+          "url": "https://developer.apple.com/support/age-assurance/",
+          "grade": "A/B",
+          "note": "新增商店侧年龄信号落地时间表：加州AB 1043自2027-01-01起，新建未成年Apple账户须家长确认年龄，开发者经Declared Age Range API自动获年龄类别（需iOS/iPadOS/macOS 27.3+）；阿拉巴马HB161同日生效但Apple因规则未定暂停合规方案上线；印尼、阿联酋即将适用无日期；API只回信号不构成验证，确认方式被合并为不透明的confirmed值，开发者仍自负合规责任。与在册2027-01-12的18+申报截止叠加。商业利益：解读方为移动开发服务商。"
+        },
+        {
+          "title": "Oathbreaker上架GLM-5.4去拒绝托管API：3.00/4.00美元，会员2.25/3.00",
+          "author": "Oathbreaker AI团队（HF博客，卖家自述）",
+          "date": "2026-12-23上架，博客12-25更新",
+          "url": "https://huggingface.co/blog/Oathbreaker-AI/uncensored-glm-5-4-api",
+          "grade": "C",
+          "note": "新增前沿去拒绝模型第二托管锚：1048576上下文加图像输入，输入3.00美元/缓存0.30美元/输出4.00美元每百万token，会员价2.25/0.225/3.00美元；与在册OpenUncensored同模型1.40/4.40美元形成价差锚（输入贵114%、输出便宜9%），本地版最小185GB需8卡，托管溢价结构清晰。局限：卖家一手定价，性能自测未独立验证。商业利益：直接售卖该API。"
         }
       ],
       "notes": [

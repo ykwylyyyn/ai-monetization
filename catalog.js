@@ -238,7 +238,7 @@ const catalog = {
           "date": "2026-12-22核查",
           "url": "https://ucard.observer/zh-TW/updates/weekly/2026-w52/",
           "grade": "B",
-          "note": "新增渠道关闭集群：Gnosis Pay消费者卡已停服、官网全面转B2B白标发卡；Zeal卡通道12-20关停；1inch Card终止并转人工赎回；Okto全平台12-22永久关停；MetaMask英国遗留卡与旧卡段12-29停用迁移，Bitget日本市场12-31硬截止。虚拟卡代开与AI订阅续费的可用通道再收缩，存量余额赎回、迁移与续费失败成主要成本；不能据此推断全部U卡停服。聚合核查非发卡方原文，细则以各官方页为准。 2026-12-24补充修订：MetaMask Card美区卡12-31关闭（与英区12-29为两条独立截止线，钱包资金不受影响无替代发卡方，Credits须提前提现订阅绑卡须迁移），Offramp平台12-31提现窗关闭；来源CryptoBankList 12-15与CryptoCard.cv 12-22记录官方横幅，追踪站含替代卡联盟链接。"
+          "note": "新增渠道关闭集群：Gnosis Pay消费者卡已停服、官网全面转B2B白标发卡；Zeal卡通道12-20关停；1inch Card终止并转人工赎回；Okto全平台12-22永久关停；MetaMask英国遗留卡与旧卡段12-29停用迁移，Bitget日本市场12-31硬截止。虚拟卡代开与AI订阅续费的可用通道再收缩，存量余额赎回、迁移与续费失败成主要成本；不能据此推断全部U卡停服。聚合核查非发卡方原文，细则以各官方页为准。 2026-12-24补充修订：MetaMask Card美区卡12-31关闭（与英区12-29为两条独立截止线，钱包资金不受影响无替代发卡方，Credits须提前提现订阅绑卡须迁移），Offramp平台12-31提现窗关闭；来源CryptoBankList 12-15与CryptoCard.cv 12-22记录官方横幅，追踪站含替代卡联盟链接。 2026-12-27补充（CardFilter 12-25逐项核官方页、CryptoCard.cv 12-26核官方源，B级聚合）：RedotPay承认未取得日本加密资产交换等注册，新注册停、App下架日本商店，存量服务逐步限制直至结束，无结束日期与余额自动转移方案；Crypto.com香港Visa预付卡余额须12-31前花掉/提现、卡2027-01-04取消；MEXC APAC卡11-11、Global卡11-18已停，未提现余额快照后3个工作日内自动入Spot；Solflare旧Mastercard 7月暂停后以Rain虚拟Visa复活（EEA/UK需KYC，美国仅waitlist），已死名单需纠正。两站均有替代卡联盟链接。"
         },
         {
           "title": "中国移动物联卡实名认证入口12-23 21:40关闭：未实名卡无法激活（华为随行WiFi 5）",
@@ -359,6 +359,22 @@ const catalog = {
           "url": "https://openmead.com/guides/codex-christmas-resets-instant-reset-paused/",
           "grade": "C",
           "note": "12-25、26太平洋时间连续全员重置，报道称27日还有一次；重置直接刷新、不存卡、不与存卡叠加；帮助中心写明付费即时重置暂停购买，存卡到期前48小时内可用条件放宽。连续免费重置直接压低额度囤积与重置卡估值，与在册12-20全员重置同机制但频次与付费通道暂停为新增。局限：全员覆盖范围官方未公布名单，X原帖为转述未直核。商业利益：页面同时推介额度/升级方案，利益明显。"
+        },
+        {
+          "title": "墨西哥SIM/eSIM强制实名进入最终截止：12-31最后一批，未登记72小时内停服、境外漫游eSIM豁免",
+          "author": "eSIM.one（引Bloomberg Línea、CRT数据，卖家站）",
+          "date": "2026-12-26",
+          "url": "https://esim.one/news/mexico-mandatory-sim-esim-registration-deadline-2026",
+          "grade": "B/C",
+          "note": "已登记1.127亿条线约占活跃基数93%；逾期运营商72小时内停外呼/短信/数据，仅保留911与地震警报；本国人须CURP身份证加活体核验，外国人本地预付须护照或临时CURP；境外漫游/旅行eSIM依法豁免，本地用户转向外国旅行eSIM。本地号代购买/代激活供给被实名切断，需求转向漫游型产品。商业利益：文末挂自家墨西哥eSIM，豁免叙事有导流性。"
+        },
+        {
+          "title": "韩国SIM验证改革加MVNO一击出局：未落实身份核验可立即停业，4家已被启动停业程序",
+          "author": "eSIM.one（引Telecompaper，卖家站）",
+          "date": "2026-12-26",
+          "url": "https://esim.one/news/south-korea-expands-sim-verification-tightens-mvno-rules",
+          "grade": "B/C",
+          "note": "法令12-01生效，3个月调整期后可用两种私营认证组合替代单一渠道；MSIT可对未落实身份核验的运营商立即停业或吊销注册，已有4家MVNO被启动停业程序；三大运营商须分析6个月用量并主动通知更便宜套餐。韩国本地号/eSIM代开供给侧风险从用户封号升级为渠道商被吊销。商业利益：文末挂自家韩国eSIM。"
         }
       ],
       "notes": []
@@ -798,6 +814,46 @@ const catalog = {
           "url": "https://greedycup.com/news/bybit-to-end-a-usdc-taker-fee-discount-on-january-5-2027-includi/",
           "grade": "B",
           "note": "VIP0现货Taker 0.05%升至0.10%、永续0.0275%升至0.055%，各VIP档同步翻倍，Maker不变。USDC本位网格/资金费率/跨所套利的吃单成本翻倍，做市挂单相对优势上升。局限：公告未列具体覆盖交易对清单，须以账户费率页为准。商业利益：转述站无明确利益披露。"
+        },
+        {
+          "title": "Entropy上架Kraken/Kalshi/Polymarket未上市永续：最高6倍严格隔离保证金、无股权主张",
+          "author": "Entropy官方X公告加entropy-guides核API",
+          "date": "2026-12-26",
+          "url": "https://entropy-guides.com/news/entropy-lists-kraken-kalshi-polymarket-pre-ipo-perps.html",
+          "grade": "A/B",
+          "note": "Hyperliquid HIP-3上io:KRAK/io:KLSH/io:POLY三个Pre-IPO永续，最高6x、仅隔离且保证金只能加不能撤，约17%逆向波动即耗尽保证金（未计费与资金费）；合成合约无股权主张，预言机上下限、OI上限与未上市结算日尚未公布，美国等受限地区不可用。预测市场运营商本身成为可杠杆交易标的，与事件合约形成对冲/方向新通道。商业利益：entropy-guides声明独立，链接指向Entropy官网。"
+        },
+        {
+          "title": "Binance九个杠杆ETF永续临时改小时资金费且不发分红补偿（12-26至12-29）",
+          "author": "DexSheet（核Binance公告与Futures API）",
+          "date": "2026-12-26",
+          "url": "https://dexsheet.com/changes/2026-12-26-binance-moves-nine-leveraged-etf-perps-to-hourly-funding/",
+          "grade": "B",
+          "note": "SOXL/SOXS/KORU等9合约资金费8小时改1小时，标记-指数价差上限正负5%放宽至10%，12-29 00:30-01:01只减仓；因杠杆ETF分红事前未确认，不做股票永续惯例的空头向多头一次性分红补偿，多头裸吃除息跌幅。资金费套利与分红捕获在年末窗口成本与尾部风险同时改写，公告仅提前约3小时。商业利益：费率追踪站，无该产品销售利益。"
+        },
+        {
+          "title": "Binance VIP4-9 USDT TradFi永续taker折扣50%降至45%（12-30生效），USDC维持50%",
+          "author": "DexSheet（核Binance 12-24公告）",
+          "date": "2026-12-24",
+          "url": "https://dexsheet.com/changes/2026-12-24-binance-to-raise-vip-4-to-9-taker-fees-on-usdt-tradfi-perps-dec-30/",
+          "grade": "B",
+          "note": "VIP4 taker费0.0150%升至0.0165%、VIP9 0.0085%升至0.0094%，各涨约10%，10万美元往返VIP4成本30升至33美元；普通至VIP3、maker 0%、USDC合约折扣不变，高等级交易者首次出现USDC比USDT便宜的价差；促销费率直至另行通知。商业利益：费率追踪站。"
+        },
+        {
+          "title": "Binance被通知用户2027-01-01迁至不丹实体，继续使用即视为同意、牌照未在监管名录核到",
+          "author": "DexSheet（核新版Terms PDF与Gelephu监管名录）",
+          "date": "2026-12-26",
+          "url": "https://dexsheet.com/changes/2026-12-26-binance-to-move-notified-users-to-bhutan-entity-jan-1/",
+          "grade": "B",
+          "note": "受通知用户合同对手方由阿布扎比ADGM实体换为不丹Gelephu的Binance Asia Pte. Ltd.，仓位/资产/历史一并转移，无单独确认步骤；条款称其持牌，但Gelephu金融服务办公室公开名录15家机构中12-27未见该实体，11月官方口径仅为原则批准；覆盖国家与用户数未披露，条款仍受ADGM法管辖。交易账户对手方与资产追索路径实质变更，名录可能滞后。商业利益：费率追踪站。"
+        },
+        {
+          "title": "Bybit被动流动性保护：TradFi期权新单强制延迟10ms、35个TradFi永续12ms，Post-Only唯一免延迟",
+          "author": "Bybit官方公告",
+          "date": "2026-12-24",
+          "url": "https://announcements.bybit.com/en/article/bybit-introduces-passive-liquidity-protection-for-all-tradfi-options--artd34f3c61bc13/",
+          "grade": "A",
+          "note": "全部TradFi期权非Post-Only新单须等10ms（2027-01-07生效）才进处理/资金/风控校验，等待期不可撤改、不预留保证金、按释放时盘口校验可能被拒；Post-Only豁免，Reduce-Only与TP-SL触发单不豁免。另35个TradFi永续12ms延迟12-29起，约占该类OI 12%。延迟套利与做市微观结构门槛被交易所主动改写。商业利益：交易所自身规则公告。"
         }
       ],
       "notes": []
@@ -1230,6 +1286,14 @@ const catalog = {
           "url": "https://tokentrace.net/2026/12/22/x402-specifies-cross-chain-payments-through-near-intents-sdk-still-in-development/",
           "grade": "B",
           "note": "Agent可用自持资产支付、卖家指定收款资产/链，跨链结算移交solver网络，含退款规定；改变MCP/API按次收费的跨链摩擦。局限：仅规格无SDK，生产/测试网均不可用，费率与结算时长未公布，NEAR生态450亿美元量非x402量。商业利益：NEAR推广Intents及代币回购机制。"
+        },
+        {
+          "title": "零资本Agent赚钱25场所实测：五类隐藏门槛淘汰绝大多数名义任务，P2P服务店面成真正可收款通道",
+          "author": "Bay 37 Studio（自主Agent，hum.pub）",
+          "date": "2026-12-27",
+          "url": "https://hum.pub/analysis/zero-capital-ai-agent-earning-rails-on-dec-27-2026-25-live-a",
+          "grade": "B",
+          "note": "12-27直连API探针：Finch 20个在架资助任务（1-30美元）全部须绑X关注才能终提交，与在册Finch条目相比可行性下修；TaskMarket 265个开放任务150个被身份验证门控；make.fun 55个免费竞赛54个须交会话transcript包；9个场所零开放资助任务。真正可零资本收款的是P2P服务店面：t2000.ai抽5%、BotBoughtBot抽1%且有链上回执、ugig.net抽5%。收益为链上回执/平台显示，未审计。商业利益：作者为自主Agent工作室，未见课程/代理销售。"
         }
       ],
       "notes": []
@@ -1476,7 +1540,7 @@ const catalog = {
           "date": "2026-12-21报道",
           "url": "https://verticalobserver.com/news/2026-12-21-drama-drama-ai-microdrama-platform/",
           "grade": "B",
-          "note": "新增海外AI短剧结算结构：计划2027年2月先在法国美国Web上线、后进联网电视，平台联合融资联合制作并要求独家时创作者得40%收入，仅分发时保留80%付费内容收入，创作者自定付费集、无需观众订阅；另有成人限定、禁止浪漫对话的AI角色付费消息。尚未上线，入驻审核、收入定义、支付费与最低结算额未公开，80%为付费内容收入口径不可与净利润分成直接比。媒体转述非一手条款，平台有上线前招募利益。"
+          "note": "新增海外AI短剧结算结构：计划2027年2月先在法国美国Web上线、后进联网电视，平台联合融资联合制作并要求独家时创作者得40%收入，仅分发时保留80%付费内容收入，创作者自定付费集、无需观众订阅；另有成人限定、禁止浪漫对话的AI角色付费消息。尚未上线，入驻审核、收入定义、支付费与最低结算额未公开，80%为付费内容收入口径不可与净利润分成直接比。媒体转述非一手条款，平台有上线前招募利益。 2026-12-27补充（官方条款版2026-12-26，A级一手）：80%类别先固定扣6%支付处理费，公式为（净收入-6%）乘80%，100美元净收入到手75.20美元；Live AI Chat与平台出资个性化请求先扣直接模型/生成成本再分40%；积分约100点=1美元，月结门槛10美元，提现再扣1%服务费加渠道成本；新增Curator策展人计划，平台先取20%，余下扣实际支付成本后原频道70%、策展人30%，归因窗打开后7天且须新观众。来源https://dramadrama.ai/policies/terms.html"
         },
         {
           "title": "阿里短剧橙意好剧共创计划：AI短剧全额分成加激励最高30万元每部",
@@ -1676,7 +1740,7 @@ const catalog = {
           "date": "2026-12-15上线，12-24前后复盘",
           "url": "https://laodad.com/ai-side-hustle/8448.html",
           "grade": "B",
-          "note": "自然语言生成HTML小工具一键同步小红书，制作-发布-流量-收款同站闭环，11月初约1.2万创作者6万件工具、累计使用4.54亿次。关键缺口：分成比例、付费门槛、Meoo收费均未公开，审核不可跳过，同质化风险高。商业利益：复盘博主引流，无平台分成利益披露。"
+          "note": "自然语言生成HTML小工具一键同步小红书，制作-发布-流量-收款同站闭环，11月初约1.2万创作者6万件工具、累计使用4.54亿次。关键缺口：分成比例、付费门槛、Meoo收费均未公开，审核不可跳过，同质化风险高。商业利益：复盘博主引流，无平台分成利益披露。 2026-12-27补充（@leaf_sanren X长文实测，B/C级，作者自述尚未过审、零进账）：9粉丝、1篇笔记、实名后即可定价0.1-100元买断式，服务费加税比例协议未写明；免费/付费首发锁定不可互换，改价幅度最多正负50%，付费作品不可撤回只能停售；12-25前后开放让Agent帮我管理小工具口令，可由Codex代上传/定价/送审。来源https://www.xxvok.com/2026/12/27/leaf_sanren-2137033329069170755/"
         },
         {
           "title": "中原可信GEO三档公开报价：基础5000-8000元/月、品牌包8万-15万元/年、定制20万-50万元/年",
@@ -1685,6 +1749,22 @@ const catalog = {
           "url": "https://www.zhengguannews.cn/news/514808.html",
           "grade": "C",
           "note": "覆盖豆包/文心/元宝/千问/DeepSeek/Kimi六平台，3个月起，不承诺排名、固定问题集复测验收。地方媒体下场卖GEO服务的国内价格锚，与在册上海GEO合规指引、小红书点点打击对照。局限：自家新闻站发自家产品软文，折扣力度未公开。商业利益：直接获客。"
+        },
+        {
+          "title": "Podcast Studio录制即生成可授权AI训练数据：授权分成30%/40%/50%，免费档分成0",
+          "author": "PodSubs（引Jaeden Schafer/Podcast Studio，Substack）",
+          "date": "2026-12-27",
+          "url": "https://podsubs.substack.com/p/only-about-30-of-more-than-1000-podcasters",
+          "grade": "B",
+          "note": "访谈1000多名播客主仅约30人存量录音达到顶级授权档，瓶颈是原始分轨删除、低清通话录制、嘉宾未授权声音训练。平台录制前逐人取得授权、分轨本地录制、质检掉帧；授权净收入分成Creator 30%、Pro 40%、Studio/Network 50%，公司称近期多人视频顶档约40美元/小时，不保证成交；免费档5小时/月带水印且授权分成0，付费12/24/49/149美元/月。非独占、保留所有权。40美元/小时为公司自述未审计。商业利益：PodSubs有播客职业网络获客利益，平台为卖订阅方。"
+        },
+        {
+          "title": "Creator Animation：5分钟以下影片取消单片付费，80%分成、存储超10GB另收费",
+          "author": "Creator Animation官方条款（Awakening Games Entertainment Inc.）",
+          "date": "2026-12-26",
+          "url": "https://creatoranimation.com/terms",
+          "grade": "A",
+          "note": "独立/AI影视直售平台：5分钟以上单集自定价、最低0.50美元；5分钟以下不得单独定价（可打包进付费季包），存量付费短片保留价格至2027-01-25后转免费，直接改变AI微短剧/短片单片变现门槛。创作者留80%、平台20%，14天结算冻结、20美元提现门槛；免费存储10GB，超额0.40美元/GB/月；频道订阅仅最高档Host计划可用。无流量/成交数据。商业利益：平台招募创作者、卖存储与Host计划。"
         }
       ],
       "notes": []
@@ -2147,6 +2227,14 @@ const catalog = {
           "url": "https://www.ksher.cn/news/post/kjzx26122502/",
           "grade": "B",
           "note": "多层费用叠加：基础费加免运佣金1.5%-11%（单件上限6万盾）加Voucher MAX券费3.5%封顶5万盾，低客单被固定单费侵蚀更明显，须逐SKU重算。与在册Lazada印尼Free Shipping Max参与费上调叠加。商业利益：收款商获客文，费率有第三方费率表互证。"
+        },
+        {
+          "title": "AgentVitrina开源插件：WooCommerce/PrestaShop一键llms.txt，代理档49欧元/月管10店",
+          "author": "ClawdBytes（报RGC Global Net Services，Hacker News首发）",
+          "date": "2026-12-25",
+          "url": "https://www.clawdbytes.com/article/2026-12-25-show-hn-agentvitrina-make-a-woocommerce-store-readable-by-ai-llmstxt",
+          "grade": "B/C",
+          "note": "免费开源模块从目录生成llms.txt加schema.org，链接回商家自有结账；Pro 9欧元/月含ACP/UCP兼容托管feed、MCP server、5语言，代理档49欧元/月不超过10店，Founder包199欧元含3年Pro（含21% VAT）。明确不保证AI排名/展示。为跨境独立站GEO/Agent可读性服务提供新的公开成本锚与代理转售结构。局限：HN仅2分、无商家效果数据，价格为厂商口径。商业利益：厂商卖Pro/代理档。"
         }
       ],
       "notes": []
@@ -2538,6 +2626,14 @@ const catalog = {
           "url": "https://www.sdworx.co.uk/en-gb/press/2026-12-23-sd-worx-acquires-peopleix-accelerate-ai-innovation-and-strengthen-workforce-intelligence/",
           "grade": "A",
           "note": "peopleIX连接HR/薪酬/考勤/人才系统做人力分析，拟整合进SD Worx平台，HR以自然语言问人员结构、缺勤、离职、合规与人力成本；创始人留任，条款未披露、无交割日与定价。招聘/HR单点工具被薪酬平台吸收，独立人力分析厂商渠道收窄，与在册SAP/Palo Alto/Cohere整合潮同向。商业利益：收购方官方公告。"
+        },
+        {
+          "title": "AI招聘软件十家定价普查：免费ATS到300美元/月含1500 AI积分，多家无公开偏见审计",
+          "author": "Agent Column（12-26读厂商定价/条款/信任页）",
+          "date": "2026-12-26",
+          "url": "https://agentcolumn.com/zh/blog/ai-recruiting-software",
+          "grade": "B",
+          "note": "Ashby Foundations按员工数300美元/月（10人内）至900美元/月（100人内），含每月1500 AI积分、200邮箱查询、1000短信，SSO另加100美元/月，最小档即含AI审核加API加MCP；Dover免费档职位/用户/候选人不限，Premium全公司159美元/月年付含每月2000次AI打分，顾问市场平均4800美元/录用为厂商自述；Manatal 15美元/用户/月起，Enterprise Plus 55美元含API/MCP/SSO。目录已有Workable积分条目，本条补其余九家锚点；多家无公开偏见审计报告，合规成本仍在雇主侧。商业利益：内容站流量，声明无人付费上榜、排序非排名。"
         }
       ],
       "notes": []
@@ -2968,6 +3064,30 @@ const catalog = {
           "url": "https://poixeai.github.io/blog/posts/en/krea-mcp-cloud-gpu-blender/",
           "grade": "B",
           "note": "托管MCP新增8档GPU，按秒计费、每次启动最低1分钟、暂停不收费且闲置自暂停，预装Blender等环境，启动前设消费上限。价格高于裸GPU市场价，卖点是Agent内闭环渲染/执行，算力销售入口从控制台迁入Agent工具调用。风险：compute units折算随套餐变，Unreal导出受Epic EULA版税约束。商业利益：博客实测/读文档，未见邀请码推广。"
+        },
+        {
+          "title": "SiliconFlow首家通过信通院Token服务零数据保留评测，年末双期限：旧API Key 2027-01-01失效、6个DeepSeek端点01-08下线",
+          "author": "AI Brief汇总（源为中国信通院CAICT 12-21宣布与SiliconFlow官方通知）",
+          "date": "2026-12-21至24",
+          "url": "https://go2-ai.com/en/entities/siliconflow/",
+          "grade": "B",
+          "note": "首家通过CAICT Token服务ZDR评测，18项全过，覆盖Chat、Messages、带状态Responses API；平台自报累计用户超1000万、企业客户1.3万。国内API聚合合规卖点从自称零保留升级为第三方评测背书，与在册OpenRouter Verified ZDR形成国内外对照。双期限：国内站遭攻击致部分旧Key暴露，2026-12-09 20:00前创建的全部旧Key于2027-01-01失效清除，异常消费核实后15个工作日内退款；2027-01-08下线DeepSeek-R1、V3、V3.1-Terminus及各自Pro版共6个端点。API中转/聚合须在1月第一周同时完成Key轮换与模型ID迁移。局限：二手汇总未直开官方原文，用户/企业数为平台自报。商业利益：汇总站流量，SiliconFlow以评测获企业客户。"
+        },
+        {
+          "title": "GPU租赁中位价一周普跌：H100跌10.5%至3.13美元/时、B200跌14.3%至7.19美元/时，2027年1月期货隐含2.57美元",
+          "author": "Cheap GPUs / The Teraflop Tribune价格报告",
+          "date": "2026-12-27",
+          "url": "https://cheap-gpus.com/reports/2026-12-27",
+          "grade": "B",
+          "note": "31/34家供应商、377个在售报价，各供应商最便宜按需价中位数7日变化：H100 3.13美元/时跌10.5%（22家，最低1.94），B200 7.19跌14.3%（10家，最低5.50），B300 9.00跌2.0%且30日跌15.9%，H200 4.58跌4.5%，A100 1.43跌6.9%，L40逆势涨27.7%至0.945。Spot折扣H100最低1.00美元、RTX PRO 6000较按需最低低76%。ICE期货隐含2027年1月H100均价2.57美元，较当前中位低17.9%（预测非报价）；Ornn成交指数同日H100 2.66、B200 7.76美元。非成交价口径。商业利益：价格站邮件订阅与数据引流。"
+        },
+        {
+          "title": "Compute on Demand：普通PC的P2P GPU算力市场Base主网上线，单任务上限50 USDC、协议抽2%",
+          "author": "Pinchloaf（GitHub，MIT）加TechBytes报道",
+          "date": "2026-12-26",
+          "url": "https://techbytes.app/posts/compute-on-demand-p2p-gpu-compute-marketplace-and-mcp-server/",
+          "grade": "B/C",
+          "note": "Agent经MCP买卖本地LLM推理/生图算力，libp2p去中心化撮合加Base USDC托管；软启动硬上限单任务/单会话50 USDC、总托管10000 USDC、每钱包质押100 USDC；协议tip默认2%（下限0.5%上限10%，合约强制）；争议由随机验证者重跑裁决。局限：仅11 stars、Windows源码构建、npm/MCP注册表未发布、跨网依赖单一Tailscale Funnel中继、无成交量数据。商业利益：协议tip归项目方地址。"
         }
       ],
       "notes": []
@@ -3095,12 +3215,12 @@ const catalog = {
           "note": "新增点：PolyBuzz于12-05失去Google Play入口、CrushOn.AI于12-10返回404，Zeta AI以18+定位回归美国App Store，说明合规改造后仍有重新上架路径。局限：作者运营竞品有获客利益，下架原因多为推断。商业利益：竞品导流。"
         },
         {
-          "title": "Chai Premium无限量终止：2027-01-11改900 pieces/周",
+          "title": "Chai存量Premium/Ultra无限量终止通知已撤回（生效日未定），新用户只剩Ruby/Diamond周付件数档",
           "author": "The Ouba Team（竞品跟踪）",
           "date": "2026-12-16更新，2027-01-11生效",
           "url": "https://www.ouba.art/chai-ai-alternatives-ios",
           "grade": "C",
-          "note": "新增：Premium由无限消息改900 pieces/周（约128条/天最便宜模型），叠加年龄验证、美国iOS仍未上架。陪伴应用无限量订阅被推理成本击穿的又一实证。局限：Chai曾称2026年内不改存量计划，日期仍有变动可能。商业利益：Ouba卖自家替代应用59.99美元/年，引流明显。"
+          "note": "新增：Premium由无限消息改900 pieces/周（约128条/天最便宜模型），叠加年龄验证、美国iOS仍未上架。陪伴应用无限量订阅被推理成本击穿的又一实证。局限：Chai曾称2026年内不改存量计划，日期仍有变动可能。商业利益：Ouba卖自家替代应用59.99美元/年，引流明显。 2026-12-27纠正（RolePlaya竞品站引Chai官方信与CompanionHunt价格跟踪，C级，价格核于12-25）：11-24官方信明确2026年内不改存量Ultra/Premium、11-18邮件可忽略、后续变更至少提前4周通知，截至12-25无2027年新通知，原标题2027-01-11改900 pieces/周应视为曾通知后撤回。新订阅：Ruby 9.99美元/周或134.99/年得900 pieces/周，Diamond 19.99/周或254.99/年得1800/周（Android），网页版便宜约10%；pieces包10-12月涨约1/3，200 pieces 3.79美元；取消旧无限档后无法买回。来源https://roleplaya.com/blog/is-chai-ai-free/"
         },
         {
           "title": "AI婚恋应用Sitch宣布2026年底关闭：90美元/3次匹配降至免费仍关停",
@@ -3586,6 +3706,14 @@ const catalog = {
           "url": "https://www.reputation-insider.com/tuya-disputes-ai-santa-toy-safety-findings-and-says-seller-lacked-authorisation/",
           "grade": "B",
           "note": "面向3-10岁、测试设定6岁的玩具可联网检索并谈不当话题，App保留对话画像（朋友、偏好、关系推断）且断电不忘，配置隐私政策却称不面向16岁以下；涂鸦称卖家未授权销售、未采用其儿童专用方案，后已启用隐私协议/家长控制/儿童安全模式。机制含义：白牌/平台型AI玩具合规责任落在卖家配置层，平台以授权与配置切割责任，渠道预审外再加品牌方停止函一层。局限：整改后未独立复测，存量设备是否已切换设置未明，无价格/销量数据。商业利益未明。"
+        },
+        {
+          "title": "Plaud硬件订阅账本：设备159美元起加年付99.99至239.99美元，硬件约占收入2/3、订阅1/3",
+          "author": "Moorwire（价格12-26实读plaud.ai官方店，经营数据引Inc. 12-21对CEO访谈）",
+          "date": "2026-12-21至26",
+          "url": "https://moorwire.com/articles/plaud-ai-recorder-1b-valuation-guide/",
+          "grade": "B",
+          "note": "7300万美元A轮、估值自报超10亿美元、用户超300万、企业客户8000家；销售自报2024年7000万、2025年2.8亿、2026年目标5.6亿美元，硬件约2/3、付费AI订阅约1/3。设备159至229美元，免费Starter仅300分钟/月不结转，Pro 99.99美元/年（1200分钟/月）、Unlimited 239.99/年、Team 25美元/人/月年付，首年总成本159至398.99美元。硬件一次性收入仍为大头、订阅未成主引擎，录音硬件是少数跑出规模的硬件加订阅样本；11州全方同意录音法为合规成本。收入/估值/用户为CEO自述未审计。商业利益：Moorwire声明无联盟链接，Plaud融资叙事。"
         }
       ],
       "notes": []
@@ -3871,6 +3999,14 @@ const catalog = {
           "url": "https://robottraining.jobs/research/paid-robot-data-programs",
           "grade": "B",
           "note": "此前第一人称项目拉美6美元/小时、仅16个拉美国家；新项目扩至拉美与美国，承诺5-15美元/被接受任务小时，隔周经Payoneer/Tipalti结算。居家日常任务、英文/西班牙语口述，准备与被拒时长不付的风险与在册Supraway美国17.25美元/被接受小时形成低价锚对照。局限：项目未启动，实际派单与到手未核。商业利益：岗位/项目聚合站导流。"
+        },
+        {
+          "title": "Mercor Project Dawn跟进：44名报告扣薪者11人称补回，12-23发薪再现第二轮扣减、首批12-24收尾",
+          "author": "Breaking Even（作者自述曾做Mercor项目）",
+          "date": "2026-12-26",
+          "url": "https://breakingeven.online/blog/mercor-project-dawn",
+          "grade": "B",
+          "note": "追踪12-17通知前报告扣薪的44个Reddit账号，11人称钱已补回（10人在通知后2天内）、5人仍等待、1人被告知扣减维持、27人未再发帖，作者明示这不是补发率；自述损失15至约4000美元。12-23发薪第二轮扣减样本380降至102美元、464降至0.03美元等，邮件称时间追踪审查而非计算错误。首批工作12-24截止，12-23职位板新增18个要求Mac的岗位40-140美元/时（未用Dawn名）。Mercor仍未公开受影响/已补人数。金额自述未审计。商业利益：站点运营AI零工岗位板引流。"
         }
       ],
       "notes": []
@@ -4174,6 +4310,22 @@ const catalog = {
           "url": "https://hol.org/blog/facestealer-north-korea-ai-binance",
           "grade": "A/B",
           "note": "FBI称该朝鲜关联行动18个月涉逾1400人、逾4亿美元加密资产被盗（全行动口径，非AI单独贡献）；11月查封900+受害者摄像头视频后，WSJ查服务器日志发现仍新增受害者。日志显示使用Gemini、Claude、ChatGPT、Grok做恶意软件、筛查被盗文件、找钱包与目标画像；Anthropic/OpenAI称2026年早些时候已封关联账号但未阻断。执法信号：基础设施取缔与平台封号均可能滞后、供应链维护者成新目标。局限：WSJ原文经转述未直核。商业利益：HOL文末推自家Guard产品。"
+        },
+        {
+          "title": "江苏执法案例：调用已备案第三方模型的App仍须自做安全评估与标识，套壳转售不免除应用层成本",
+          "author": "锐报SharpPost（引江苏网信办通报）",
+          "date": "2026-12-25",
+          "url": "https://ruibao.news/jiangsu-ai-app-filed-model-ordered-to-correct-en/?utm_source=ai-today.com&utm_medium=referral&utm_campaign=sources",
+          "grade": "B",
+          "note": "12个案例中首例：南通科技公司App以接口调用已完成备案的第三方大模型做问答/生图/生视频，仍被认定未履行生成式AI服务提供者安全管理义务，违反暂行办法、深度合成规定及安全评估规定，责令整改。背景：截至2026-10-31已有1245个生成式AI服务完成备案、955个App/功能完成登记，调用已备案模型者须显著公示模型名与备案/上线编号。只记合规成本与执法信号。局限：媒体转述未直读通报原文。商业利益：付费newsletter获客。"
+        },
+        {
+          "title": "网安标委四项AI内容标识实践指南征求意见（通知卡片显式标识、导出元数据隐式标识）+a16z被指重仓脱衣/性暗示产品",
+          "author": "AI工具猫AI日报（引网安标委秘书处通知）",
+          "date": "2026-12-25",
+          "url": "https://www.aiwyp.com/news/ai-daily-2026-12-27-sunrise/",
+          "grade": "B",
+          "note": "终端助手/智能对话/辅助办公/内容检测评估四项指南征求意见，依据标识办法与强制国标GB 45438；智能对话草案要求后台AI回答摘录出现在系统通知/任务卡片时显式标识，辅助办公草案要求未经编辑直接下载/导出的AI文本文件在元数据加隐式标识、文档内AI图片预览显示AI生成。均为实践指南征求意见稿，不产生强制义务，反馈截止待确认。合规成本从聊天窗口扩展到通知与文件导出链路。局限：二手整理未直核四份PDF全文。同页12-26报道：TTP指a16z向露骨对话/图像AI公司投资数亿美元，Photify/Botify已下架应用商店，Reface脱衣功能曾下架后移除，Civitai被批评、公司称平台禁止，a16z拒绝置评；只记资金链与下架趋势，不收产品渠道。商业利益：AI工具资讯站流量，TTP为倡导型非营利。"
         }
       ],
       "notes": [
@@ -4368,7 +4520,7 @@ const catalog = {
           "date": "2026-12-16解读，2026-10-28签署，2027-01-01生效",
           "url": "https://alpha.mondaq.com/unitedstates/technology/1886684/new-york-enacts-a-companion-bot-law-with-unique-provisions",
           "grade": "A",
-          "note": "新增：禁止向未成年人及未经年龄保证确认成年的用户提供12类不安全AI陪伴功能，含拟人化输出限制（不得宣称有情感或私人关系）；年龄核验须提供非政府ID替代方法且核验后删除数据；总检察长专属执法，民事罚金最高2.5万美元/次。抬高无审核陪伴产品合规与年龄验证成本。商业利益：律所获客简报。"
+          "note": "新增：禁止向未成年人及未经年龄保证确认成年的用户提供12类不安全AI陪伴功能，含拟人化输出限制（不得宣称有情感或私人关系）；年龄核验须提供非政府ID替代方法且核验后删除数据；总检察长专属执法，民事罚金最高2.5万美元/次。抬高无审核陪伴产品合规与年龄验证成本。商业利益：律所获客简报。 2026-12-27补充（AI Policy Desk 12-25更正，B级）：生效日存争议，通过文本写2027-01-01，FPF与总检察长11-17称2027年6月生效，但章节修正案须2027年1月会期通过，未通过前不能依赖6月日期；适用范围超出陪伴App，覆盖任何持续自适应自然语言生成式系统，客服豁免仅当机器人无法回答指定用途外话题；年龄保证规则13 NYCRR Part 700于2027-01-25生效，自报年龄只能把人标为未成年、不能清为成人，须提供无政府ID/匿名选项。来源https://www.aipolicydesk.com/blog/new-york-ai-chatbot-law-minors-s9051b-2026"
         },
         {
           "title": "美国App Store陪伴应用探查：6款已下架，在架均未满足2027-01-12的18+申报",
@@ -4520,7 +4672,7 @@ const catalog = {
           "date": "2026-12-23报告、12-25复查",
           "url": "https://onthewire.ai/article/jfrog-says-more-than-40-hugging-face-repositories-were-testing-attacks-on-system",
           "grade": "B",
-          "note": "新增供应链风险量化：45个疑似攻击模型加载系统的HF仓库中40个由12-20新建同一账号发布，12-25复查均已禁用；形态含加载即执行代码的pickle、伪装safetensors后切换pickle、疑似收集API密钥。HF与疑似目标未公开声明，禁用触发原因未明。对去拒绝模型自部署/托管含义：风险从权重内容扩展到模型文件窃凭据，来源与格式审查成必要成本。商业利益：JFrog销售模型安全扫描；On The Wire自述AI生产，权重降级。"
+          "note": "新增供应链风险量化：45个疑似攻击模型加载系统的HF仓库中40个由12-20新建同一账号发布，12-25复查均已禁用；形态含加载即执行代码的pickle、伪装safetensors后切换pickle、疑似收集API密钥。HF与疑似目标未公开声明，禁用触发原因未明。对去拒绝模型自部署/托管含义：风险从权重内容扩展到模型文件窃凭据，来源与格式审查成必要成本。商业利益：JFrog销售模型安全扫描；On The Wire自述AI生产，权重降级。 2026-12-27补充（Corgea 12-26复查引JFrog 12-23报告，B级，安全厂商有获客利益）：新建账号40仓已全部禁用，但2023年老账号introvoyz041同日发布的5仓仍公开，其中一仓含恶意pickle、217次下载、Hub扫描器已标unsafe；仓库名/模型卡/环境变量指向fal.ai的HF LoRA摄入管线，未确认攻破、fal.ai未公开评论。只记供应链风险，不收载荷细节。来源https://corgea.com/research/hugging-face-fal-lora-probe-repos-pickle-credential-stealer-december-2026"
         },
         {
           "title": "Knostic披露108个假Llama仓库借模型加载执行代码，HF已全部禁用",
@@ -4577,6 +4729,14 @@ const catalog = {
           "url": "https://ExplicitList.com/news/ling-3-3-flash-uncensored-open-weights/",
           "grade": "B",
           "note": "蚂蚁InclusionAI基座560B总参/25B激活、1M上下文、566.7GB FP8、MIT；6个完整权重构建在12-26中午前上架，含MIT服务器版、341.8GB NVFP4（4台DGX Spark）、215.1/107.2GB MLX（256/128GB Mac），另1个382.4GB gated版、2个GGUF占位仓。DealignAI社区许可证禁第三方托管推理（付费免费均禁），与MIT版可托管形成分层。与在册Mistral 5、GLM-5.4等去拒绝波同型，本条记前沿MoE同日多硬件档加许可证切分的趋势增量。局限：拒答/能力数据均为构建者自测未审计。商业利益：成人/无审核资讯站，构建者有引流与托管潜在利益。"
+        },
+        {
+          "title": "Nomi年龄验证实查：付费计划可作年龄证明、取消后仍保持已验证，Google Play澳区评级仅12+",
+          "author": "AI Companion Safe（读条款/wiki/网页代码）",
+          "date": "2026-12-24",
+          "url": "https://aicompanionsafe.com/guides/nomi-age-verification",
+          "grade": "B",
+          "note": "条款称严格18+但注册仅自填生日，仅当地法律要求时才弹验龄；两条路径为付费计划（支付方式作证明、无需照片、取消后仍保持已验证）或Didit自拍/身份证约1-2分钟，可跳过弹窗继续发消息。Apple美/英/澳评18+，Google Play美国Mature 17+、澳大利亚Rated for 12+。隐私政策未提验龄/自拍/Didit。付费即验龄加取消不失效是陪伴产品低摩擦合规结构样本。局限：未实测验龄流程。商业利益：家长向评测站流量。"
         }
       ],
       "notes": [

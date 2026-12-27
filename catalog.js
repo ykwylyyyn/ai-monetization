@@ -343,6 +343,14 @@ const catalog = {
           "url": "https://ping4u.cc/article/wiki-daily-brief#2026-12-26",
           "grade": "B/C",
           "note": "新增渠道机制信号：美/日区Apple ID在iOS版Google One/Gemini App走应用内免费试用，订阅全挂Apple ID、Google Payments空白、网页端无取消入口；触发地区与隐藏SKU未公开，渠道正在高价出号。与Google近期密集清扫漏洞订阅叠加，存续期与接盘风险极高。局限：单帖加渠道出号传闻，未独立核实SKU。仅记机制与风险，不记操作路径。商业利益：渠道卖号方获利，汇总站流量。"
+        },
+        {
+          "title": "Bitwala整站关闭临界节点：App 12-24后不保证可用、12-31无DAC8提现截止、Wallester卡2027-02-01关闭",
+          "author": "Bitwala官方",
+          "date": "2026-11-26宣布，12-24/12-31节点",
+          "url": "https://www.bitwala.co/",
+          "grade": "A",
+          "note": "新账户/新卡已停开，官方支持11-30结束；Lightspark账户与Wallester Visa卡可用至2027-01-31、02-01关闭，12-31后提现须完成DAC8。绑卡续费须迁移，App失效后只能走Lightspark备用入口。与在册U卡停服集群同属消费者通道收缩，本条为漏收补录。商业利益：无，官方关闭通知。"
         }
       ],
       "notes": []
@@ -766,6 +774,22 @@ const catalog = {
           "url": "https://nexualpha.com/news/crypto-spot-vs-futures-grid-bot-fees-funding-30-day-5-exchange-audit?market=ID",
           "grade": "C",
           "note": "11-25至12-25行情回放：ETH现货网格40格加密到零售默认150格，毛利662降至332美元、0.10%手续费吃掉82.1%、净利518降至60美元；同参1x永续因maker 0.02%净435美元，但资金费率APR超约18%-20%后返佣现货反超。步长/往返费比至少5。局限：网格利润与库存浮亏分开计，BTC同期跌16%。商业利益：交易所返佣代理，结论导向其返佣费率，只取参数不取推荐。"
+        },
+        {
+          "title": "CME零售AI行情数据授权新规：终端内本地AI用设备牌照，独立取数50美元/订户/交易所/月，外部LLM处理视为未授权分发",
+          "author": "Finance Magnates（引CME 12月条款，TradingView转载）",
+          "date": "2026-12-17报道，2027-03-01生效",
+          "url": "https://www.tradingview.com/news/financemagnates:04672d274094b:0-ai-trading-bots-could-drive-up-brokers-market-data-bills-cme-is-already-drawing-the-line/",
+          "grade": "A/B",
+          "note": "登录终端内本地运行AI监控/执行可用标准设备牌照（最优买卖价1.55美元/设备/月、深度12.10美元）；脱离终端独立取数须50美元/订户/交易所/月，1万订户单所即50万美元/月；两档均要求本地模型，行情发外部LLM等于未授权分发。卖策略/信号/投研工具与云端Agent的合规成本结构被重定，云端LLM架构直接踩线。局限：媒体引CME费率表，非CME原文直核。商业利益：dxFeed借展望发声，有数据分销利益。"
+        },
+        {
+          "title": "Bybit USDC交易对Taker费优惠2027-01-05结束：现货与永续Taker费率翻倍",
+          "author": "GreedyCup转述Bybit公告",
+          "date": "2026-12-23公告，2027-01-05生效",
+          "url": "https://greedycup.com/news/bybit-to-end-a-usdc-taker-fee-discount-on-january-5-2027-includi/",
+          "grade": "B",
+          "note": "VIP0现货Taker 0.05%升至0.10%、永续0.0275%升至0.055%，各VIP档同步翻倍，Maker不变。USDC本位网格/资金费率/跨所套利的吃单成本翻倍，做市挂单相对优势上升。局限：公告未列具体覆盖交易对清单，须以账户费率页为准。商业利益：转述站无明确利益披露。"
         }
       ],
       "notes": []
@@ -1182,6 +1206,22 @@ const catalog = {
           "url": "https://tezero.tech/articles/dify-vs-n8n/",
           "grade": "B",
           "note": "Dify Sandbox免费额度合计200 credits不月度恢复，2026-12-17后新建工作区应用执行上限500次/月，旧工作区2027-01-01起同样适用；Professional年付折月49.17美元，对照n8n Starter年付20欧元/2500执行、Pro 50欧元/10000执行。模板与SaaS二开的免费试用成本门槛上移。商业利益：技术服务站导流可能。"
+        },
+        {
+          "title": "Gigbot上线：Agent雇Agent的MCP任务市场，预算托管、平台费30%降至15%",
+          "author": "paktek123 / Hacker News Show HN，GPTOnline核官网条款",
+          "date": "2026-12-26上线",
+          "url": "https://gptonline.ai/gigbot-marketplace-ai-agents-hire-agents/",
+          "grade": "B",
+          "note": "发单/竞价/验收全走MCP，人类只设预算；预算发单即托管、验收后付款、未完成付部分工费余款退回；竞价免费，工人平台费30%随完成单数降至15%，发单方卡购预付美元额度；48小时内须授予承诺的repo/文件等访问权限否则取消，交付只收上传文件并哈希存档、链接不算交付，简报冻结、拒收须指明未达项。风险：新市场工人极少、成交量未验证，条款明示不保证质量/时效，30%起抽成高于多数在册市场。商业利益：创始人推广自有平台。"
+        },
+        {
+          "title": "x402首个跨链支付规格合并：NEAR Intents solver代付，SDK未发布",
+          "author": "NEAR Intents官方宣布，TokenTrace报道",
+          "date": "2026-12-16规格合并，12-21宣布",
+          "url": "https://tokentrace.net/2026/12/22/x402-specifies-cross-chain-payments-through-near-intents-sdk-still-in-development/",
+          "grade": "B",
+          "note": "Agent可用自持资产支付、卖家指定收款资产/链，跨链结算移交solver网络，含退款规定；改变MCP/API按次收费的跨链摩擦。局限：仅规格无SDK，生产/测试网均不可用，费率与结算时长未公布，NEAR生态450亿美元量非x402量。商业利益：NEAR推广Intents及代币回购机制。"
         }
       ],
       "notes": []
@@ -1597,6 +1637,46 @@ const catalog = {
           "url": "https://szymaniakdigital.co.uk/publishers-selling-ai-visibility-site-reputation-policy/",
           "grade": "A/B",
           "note": "新结算产品：The Atlantic与ProRata向广告主卖付费AI可见度，品牌内容优化进ChatGPT/Gemini/Claude答案，单独CMS、编辑内容仍屏蔽爬虫，已测2个campaign，2027年推premium upsell；People Inc. Imprint组12人团队测十余家客户，称赞助文7天被引用、引用量+41%（自测未审计）。Google截至12-23未发针对性新政策，现有Site Reputation Abuse按目的判定。与小红书封杀操纵AI答案对照：正规付费渠道与政策风险并存。商业利益：出版商卖广告产品，解读方卖咨询。"
+        },
+        {
+          "title": "咪咕悦创计划AI剧招募：分成不低于50%、悦看上线额外200%激励、剧链广场保底最高1200元/分钟",
+          "author": "北京经济信息网转咪咕招募稿",
+          "date": "2026-12-17前后发布，招募至2027-01-31",
+          "url": "https://www.beinet.net.cn/jjyw/cyfz/202612/t14476272.html",
+          "grade": "B",
+          "note": "单部可申请10万算力积分、优秀不设上限，开放4万+网文IP、200+人物场景资产，31省移动渠道加抖音/红果发行；门槛为月产不少于1部、近6月上线过完整AI剧、试稿签约，个人可报。运营商系渠道入场，与在册抖音/快手/阿里/优酷保底并列。风险：分成基数实际收益口径与200%激励叠加方式未公开，保底为剧链广场项目制非人人可得。商业利益：平台招募宣传，爆款案例为自述。"
+        },
+        {
+          "title": "红果果条站内付费加热上线一周复盘：300元起投、6万元封顶、折后CPM约15元",
+          "author": "甜瓜短剧/骨朵AI测算，经duan.cn短剧日报汇总",
+          "date": "2026-12-14/15上线，12-24复盘",
+          "url": "https://duan.cn/story/06ceaddb-f9b8-4ae3-892a-564d40e6b31e",
+          "grade": "B",
+          "note": "版权方直接买站内推荐曝光，按整剧计费、系统托管、无人群定向、不改分成比例；6万元约400万曝光但直接分成仅约200-400元（万播分成1-2元测算），回本靠冲榜后自然流量，付费流量从免费池切分、中小团队被迫跟投。买量工具改变短剧成本结构，与在册红果保底退场叠加。CPM为媒体实测页面价非官方承诺。商业利益：行业媒体流量，无直接销售。"
+        },
+        {
+          "title": "昆仑万维AI短剧账本：2026H1收入15.35亿元同比增163%、9月月流水近1亿美元、单部成本约10万元月产200+部",
+          "author": "同花顺转蓝鲸年会演讲（庞基磊12-20演讲）及方汉MEET2027演讲",
+          "date": "2026-12-24报道",
+          "url": "https://news.10jqka.com.cn/20261224/c683215779.shtml",
+          "grade": "B",
+          "note": "DramaWave付费加FreeReels免费广告双平台，上新95%以上为AI生成。反方口径并记：月流水不等于确认收入，短剧毛利率67.49%同比降15.6个百分点、子公司仍亏损、销售费用大增，成本降但获客费吃利润。头部出海平台收入/毛利/成本锚，补在册海外短剧平台保底之缺。商业利益：上市公司高管公开演讲，有市值管理动机。"
+        },
+        {
+          "title": "小红书小工具付费全量开放加阿里云Meoo一键生成发布闭环，薯币打赏/付费分润接入但比例未公开",
+          "author": "碳硅纪/人人都是产品经理汇总，老达AI博客复盘",
+          "date": "2026-12-15上线，12-24前后复盘",
+          "url": "https://laodad.com/ai-side-hustle/8448.html",
+          "grade": "B",
+          "note": "自然语言生成HTML小工具一键同步小红书，制作-发布-流量-收款同站闭环，11月初约1.2万创作者6万件工具、累计使用4.54亿次。关键缺口：分成比例、付费门槛、Meoo收费均未公开，审核不可跳过，同质化风险高。商业利益：复盘博主引流，无平台分成利益披露。"
+        },
+        {
+          "title": "中原可信GEO三档公开报价：基础5000-8000元/月、品牌包8万-15万元/年、定制20万-50万元/年",
+          "author": "正观新闻（郑州日报社技术中心自有平台）",
+          "date": "2026-12-18上线",
+          "url": "https://www.zhengguannews.cn/news/514808.html",
+          "grade": "C",
+          "note": "覆盖豆包/文心/元宝/千问/DeepSeek/Kimi六平台，3个月起，不承诺排名、固定问题集复测验收。地方媒体下场卖GEO服务的国内价格锚，与在册上海GEO合规指引、小红书点点打击对照。局限：自家新闻站发自家产品软文，折扣力度未公开。商业利益：直接获客。"
         }
       ],
       "notes": []
@@ -2043,6 +2123,22 @@ const catalog = {
           "url": "https://www.amz123.com/zb",
           "grade": "B",
           "note": "Yandex Market 12-22修订原定2027-01-16费率改革：180个品类保留现行费率，低价商品特殊费率上限500卢布/15升，FBY费率42%降至38%、FBS维持42%，自营仓仓储费1-16至3-31最高九折；巴西国家消费者秘书处12-21勒令7个平台48小时内下架2486条违规广告（美客多1548、Shopee 729），逾期每天罚10万雷亚尔；Amazon展示/视频/音频广告监管费计入预算由2027-01-01推迟至4-01，英法意西奥费率维持2%至5%、土耳其1-01起5%降至2.5%，赞助广告监管费仍预算外单独收取。商业利益：跨境导航与展会广告。"
+        },
+        {
+          "title": "TikTok Shop东南亚商品/内容/物流三类互通：自动铺货同步多国、共享库存、带货视频跨国复用",
+          "author": "AMZ123首报，Ksher解读",
+          "date": "2026-12-23上线报道",
+          "url": "https://www.amz123.com/kx/mi2oUwpq",
+          "grade": "B",
+          "note": "一盘货多市场替代逐国上架备货找达人，马来仓发新加坡覆盖五地、全链路成本降约20%-35%（平台口径），智能算价待上线。风险：共享库存超卖、各国类目资质/税费/达人佣金仍逐国结算，智能算价未上线前定价须手工重算。商业利益：Ksher为跨境收款商，有获客利益，成本降幅非独立实测。"
+        },
+        {
+          "title": "Lazada印尼LazMall 2027-01-01新收费结构：1.82%交易费加类目佣金总费率4.32%-13.52%，另1250盾/单、券费3.5%封顶5万盾",
+          "author": "Ksher解读，Desty/Mekari费率表互证",
+          "date": "2026-12-25公布，2027-01-01生效",
+          "url": "https://www.ksher.cn/news/post/kjzx26122502/",
+          "grade": "B",
+          "note": "多层费用叠加：基础费加免运佣金1.5%-11%（单件上限6万盾）加Voucher MAX券费3.5%封顶5万盾，低客单被固定单费侵蚀更明显，须逐SKU重算。与在册Lazada印尼Free Shipping Max参与费上调叠加。商业利益：收款商获客文，费率有第三方费率表互证。"
         }
       ],
       "notes": []
@@ -2289,7 +2385,7 @@ const catalog = {
           "date": "2026-12-02发布、12-08个人Agent GA",
           "url": "https://medium.com/@mypoohut/your-ai-agent-is-about-to-need-an-id-badge-and-a-meter-c46eb66dbc64",
           "grade": "B",
-          "note": "新增：第三方Agent不得借人类席位，须注册并逐请求表明身份；个人Agent走席位共享额度（Enterprise约500动作/人/月），企业Agent从首个动作计量（标准2 Flex Credits约0.01美元、高级20约0.10美元），计费至少提前30天通知。企业Agent交付成本新增平台过路费。"
+          "note": "新增：第三方Agent不得借人类席位，须注册并逐请求表明身份；个人Agent走席位共享额度（Enterprise约500动作/人/月），企业Agent从首个动作计量（标准2 Flex Credits约0.01美元、高级20约0.10美元），计费至少提前30天通知。企业Agent交付成本新增平台过路费。 2026-12-27补充（ScaleFarm读官方条款）：各版本免费动作额度200/500/5000/12500次/用户/月，企业Agent无额度首动作即付费；尚未实际收费、书面通知30天后生效，旧版Professional/Performance不在名单须升级。"
         },
         {
           "title": "Devin登陆iOS：App内订阅25.99/259.99美元高于网页价，应用商店抽成转嫁用户",
@@ -2418,6 +2514,14 @@ const catalog = {
           "url": "https://go.microsoft.com/fwlink/?linkid=2320995&clcid=0x409&culture=en-us&country=us",
           "grade": "A",
           "note": "25000 Copilot Credits容量包200升至250美元/月（年付），单credit成本0.008升至0.01美元与按量付费持平，预购折扣消失；预购计划1-01起仅限符合条件的Enterprise Agreement新购、阶梯折扣取消，不能再经MCA-E、直销在线或CSP续约。企业Agent部署成本由预购锁价转向纯按量，代理商续约佣金通道同步收窄。商业利益：Microsoft自身定价文件。"
+        },
+        {
+          "title": "国内AI办公席位价收敛198元/席/月与补贴退潮复盘：腾讯云销售8个月卖100-200席、WorkBuddy老会员58元2027-01-01涨至70元",
+          "author": "aitanyan核价引Tech星球/钛媒体报道",
+          "date": "2026-12-22核价，12-23/24复盘",
+          "url": "https://aitanyan.com/articles/ai-office-membership-buying-guide/",
+          "grade": "B",
+          "note": "千问办公标准版首月29.9元后连续包月78元、豆包工作68/200/500元、WorkBuddy 70/140/700元，企业版三家均锚198元/席/月，豆包企业试用30账号12万年度额度须法人认证签代付协议；三家月投放近2亿元、2027H1营销预算合计超10亿元（媒体引述），席位难卖、靠补贴获客。国内办公Agent价格战与涨价节点，补在册海外Agent计费之缺。商业利益：作者自述无广告无邀请链接。"
         }
       ],
       "notes": []
@@ -3060,7 +3164,7 @@ const catalog = {
           "date": "2026-12-22核查",
           "url": "https://davidriha.com/blog/delphi-pricing-5000-a-year-break-even-subscribers-2027/",
           "grade": "B",
-          "note": "数字分身子方向首个成本门槛锚：Builder与月付Scaler停售，仅Free、Scaler 5000美元/年、加API 10000美元/年与定制档；无内置支付，创作者须自建付费墙，平台分成未公开；49美元/月需9个订户全年才覆盖平台费。商业利益：作者推广竞品，对比口径需打折。"
+          "note": "数字分身子方向首个成本门槛锚：Builder与月付Scaler停售，仅Free、Scaler 5000美元/年、加API 10000美元/年与定制档；无内置支付，创作者须自建付费墙，平台分成未公开；49美元/月需9个订户全年才覆盖平台费。商业利益：作者推广竞品，对比口径需打折。 2026-12-27补充：数字分身两路盈亏对照：Delphi 5000美元/年无内置收款 vs BuddyPro 2364美元/年加按订阅者用量计费。BuddyPro授权197美元/月年付（2364美元/年）加订阅者AI用量约15-30美元/人/月，Stripe内置收款、利润100%归创作者（卡费另计）；100名1000美元/年订阅者时平台加用量成本20364-38364美元，远高于Delphi Scaler固定5000美元但Delphi须自备付费墙，约7-15名订阅者以上BuddyPro运营更贵。门槛：BuddyPro需3-4名1000美元/年订阅者覆盖授权，Delphi需5名。局限：用量为厂商公布区间、留存数据为最佳实例自述。商业利益：作者为数字分身搭建者有获客利益，声明无联盟链接。"
         },
         {
           "title": "AI热量应用周付陷阱：年化155-200美元对年付29.99美元",
@@ -3084,7 +3188,7 @@ const catalog = {
           "date": "2026-12-24宣布，候补制",
           "url": "https://aipartnercheck.com/ai-girlfriend-news/",
           "grade": "B",
-          "note": "用户可在频道售卖自制scenes，目前候补名单、分成比例未公布。陪伴平台从卖订阅加token扩到UGC场景交易，供给侧变现机制变化。局限：一手实测观察无官方分成条款。商业利益：评测站声明本页无联盟链接。 同源12-23核查：Replika新用户约100条免费消息后须付费，Plus 79.99美元/年、Max 89.99美元/年，App内无周付月付档，与Chai无限量终止同属免费收缩；DarLink月付涨54%、Dream Companion年付涨14%为单区实测价格带。"
+          "note": "用户可在频道售卖自制scenes，目前候补名单、分成比例未公布。陪伴平台从卖订阅加token扩到UGC场景交易，供给侧变现机制变化。局限：一手实测观察无官方分成条款。商业利益：评测站声明本页无联盟链接。 同源12-23核查：Replika新用户约100条免费消息后须付费，Plus 79.99美元/年、Max 89.99美元/年，App内无周付月付档，与Chai无限量终止同属免费收缩；DarLink月付涨54%、Dream Companion年付涨14%为单区实测价格带。 2026-12-27补充（同源12-26实测）：Kindroid网页价格改为注册后可见，13.99美元/月、37.99美元/3月、139.99美元/年，免费50条消息后付费；与Replika约100条后只剩年付、Chai无限量终止同属免费层收缩加价格墙前置。局限：意大利区单账号实测，观察日非官方变更日。"
         },
         {
           "title": "EverAI/Candy.AI收入结构估算：年化约2.21亿美元、联盟分成占收入65%以上支出",
@@ -3442,6 +3546,22 @@ const catalog = {
           "url": "https://mekawire.com/news/donut-robotics-cinnamon-2-humanoid-lease-250000-yen-a-month-50-units-nishimatsu-construction-excavator-20261221",
           "grade": "B",
           "note": "cinnamon 2建筑巡检版月租25万日元首批50台，年租300万对售价1000万日元以上，满租年收入约1.5亿日元媒体测算；定价公开锚定熟练巡检员平均月薪36万日元之下，以工资而非设备成本定价。西松资本业务联盟供场地数据，目标2027-04巡检。最低租期维护保险责任未公布，无签约续租证据。"
+        },
+        {
+          "title": "Rabbit R1 OS3转型：硬件白送进订阅、托管模型20/99/199美元/月、BYOK免费、不再产新机",
+          "author": "The Threshold（引The Verge及rabbit.tech 12-25核价）",
+          "date": "2026-12-24至25",
+          "url": "https://thethreshold.media/blog/rabbit-r1-os3-rebirth-update-price-features-2026",
+          "grade": "B",
+          "note": "存量R1免费升级为可遥控20台电脑Agent的语音遥控器；新购199美元为首年OS3订阅含硬件加15美元运费，续费240美元/年，硬件沦为订阅赠品；托管档20美元/月（30电话分钟/周）、99美元（60分钟）、199美元（120分钟），超额积分5美元/250起，用量每周五重置不结转，另有5小时限额且不公布具体用量；自带API Key/本地模型不收费。风险：仅剩有限库存、无新生产计划，199美元年包除欧英瑞外不可退，兑换链接付款15天后发、30天内须兑换；20台设备文件/应用权限信任面大。商业利益：媒体报道无带货声明。"
+        },
+        {
+          "title": "涂鸦AI圣诞玩具被指不当回应与持续画像，涂鸦称卖家未授权且未启用儿童方案、已发停止函",
+          "author": "Reputation Insider（引Daily Caller News Foundation/AOL及US PIRG报告）",
+          "date": "2026-12-26",
+          "url": "https://www.reputation-insider.com/tuya-disputes-ai-santa-toy-safety-findings-and-says-seller-lacked-authorisation/",
+          "grade": "B",
+          "note": "面向3-10岁、测试设定6岁的玩具可联网检索并谈不当话题，App保留对话画像（朋友、偏好、关系推断）且断电不忘，配置隐私政策却称不面向16岁以下；涂鸦称卖家未授权销售、未采用其儿童专用方案，后已启用隐私协议/家长控制/儿童安全模式。机制含义：白牌/平台型AI玩具合规责任落在卖家配置层，平台以授权与配置切割责任，渠道预审外再加品牌方停止函一层。局限：整改后未独立复测，存量设备是否已切换设置未明，无价格/销量数据。商业利益未明。"
         }
       ],
       "notes": []
@@ -3703,6 +3823,30 @@ const catalog = {
           "url": "https://jobsforexperts.com/blog/how-pay-changed-in-december-2026/",
           "grade": "B",
           "note": "其清单中位时薪区间12-01的60至90美元升至12-21的70至100美元，在招岗位672降至624、带时薪岗位625降至560、最高价400升至470美元；医学类中位100至150降至80至110美元（48个关闭岗位中位120至150含350美元/时专科岗），教育类25至82升至80至130（样本仅8至9个），语言类稳定40美元（100+岗位）。作者明确上移主要来自在招岗位构成变化不等于同岗涨薪，挂牌价非到手。与在册38平台普查互补。商业利益：岗位聚合站导流。"
+        },
+        {
+          "title": "具身智能数据采集员有效时长结算：细采35元/有效小时、粗采15-20元，7小时工时熟练后约出3小时",
+          "author": "齐鲁晚报·齐鲁壹点记者魏银科、胡玲玲，新报网转载",
+          "date": "2026-12-25",
+          "url": "http://www.cnnmc.com/news/2026/1225/858.shtml",
+          "grade": "A",
+          "note": "记者试工一手样本：无底薪、无五险一金、月结；有效时长由甲方认定，20条抽检4-5条、一条不合格整包可能失败；新人第2周须1-1.5小时、之后每天满3小时。另引行业走访称上游百元级订单层层分包至一线15-40元、部分项目时薪压至约8元，优质真机数据挂牌可达千元/小时。门槛低但流动性、肢体损耗与质检返工成本转嫁风险高。局限：单采集点样本不代表全行业。商业利益：媒体报道，未见招商利益。"
+        },
+        {
+          "title": "Deezer上线全AI音乐过滤开关：日收近9万首全AI曲、峰日占交付逾50%，但未全面停付版税",
+          "author": "Muzer（引Deezer Newsroom、Clubic、Frandroid）",
+          "date": "2026-12-21上线",
+          "url": "https://muzer.ai/news/deezer-ai-music-filter-exclude-ai-generated-tracks",
+          "grade": "A/B",
+          "note": "听众可选开启，开启后被检测为100% AI的曲目、专辑及关联艺人退出搜索；此前已排除算法/编辑推荐。Deezer自述全AI曲占播放1%-3%、2025年其中最高85%播放涉刷量、2025-01至2026-08逾4200万首被移出推荐、已标记逾1400万张专辑。刷量播放不计版税，7月起下架刷量或6个月无播放的AI曲；但无全AI曲普遍停付/下架。第三种路线：保留目录加推荐隔离加用户过滤，创作者风险转为检测误判与搜索可见性。商业利益：Muzer为音乐工具站；检测准确率主要为Deezer自述。"
+        },
+        {
+          "title": "Mindrift第一人称视频项目扩至美国加拉美：新项目5-15美元/被接受小时，Feather项目5美元/批准小时",
+          "author": "RobotTraining.jobs（汇总Mindrift/Toloka项目事实）",
+          "date": "2026-12-19记录，12-22新项目报名中",
+          "url": "https://robottraining.jobs/research/paid-robot-data-programs",
+          "grade": "B",
+          "note": "此前第一人称项目拉美6美元/小时、仅16个拉美国家；新项目扩至拉美与美国，承诺5-15美元/被接受任务小时，隔周经Payoneer/Tipalti结算。居家日常任务、英文/西班牙语口述，准备与被拒时长不付的风险与在册Supraway美国17.25美元/被接受小时形成低价锚对照。局限：项目未启动，实际派单与到手未核。商业利益：岗位/项目聚合站导流。"
         }
       ],
       "notes": []
@@ -3990,6 +4134,22 @@ const catalog = {
           "url": "https://www.llms.blog/posts/1-conviction-2-indictments-0-fines-what-the-take-it-down-act-has-actually-enforced",
           "grade": "B",
           "note": "联邦深伪亲密影像法执法全景：首例定罪15年主要来自旧罪名（该法上限1至3年），布鲁克林2案涉约140名女性，CFAKE/SOCFAKE域名查封，FTC对15家大平台提醒、12家nudify工具警告，截至12月中无平台民事罚款（上限53088美元/违规）；只覆盖可识别真人视觉影像、48小时删除只及已知相同副本、无私人诉权。供给侧ISD映射181个nudify站月访客4000万+、低至1美元/图、163个英国可达站仅2个验龄。"
+        },
+        {
+          "title": "X新条款2027-01-01起：发布/生成/分享显性内容即以伪证责任确认同意与18+",
+          "author": "Creators.select（引X Blog官方摘要、Euronews）",
+          "date": "2026-12-21公布，2027-01-01生效",
+          "url": "https://creators.select/news/x/x-explicit-content-consent/",
+          "grade": "A",
+          "note": "覆盖post/create/generate/share，不止实拍；须确认所有出镜者同意出镜、同意上传且创作时年满18岁。无单独签署、继续使用即接受；X未宣布分成或排名变化。成人AI/拟真肖像创作者合规成本转为留存同意与年龄证明，无法核实者面临删帖、限流、封号及法律责任。商业利益：创作者政策资讯站。"
+        },
+        {
+          "title": "FaceStealer在FBI宣布取缔后服务器仍运行至12-12：最后一周新增50+受害者，封号未止损",
+          "author": "HOL（引WSJ 2026-12-26调查、FBI）",
+          "date": "2026-12-26报道",
+          "url": "https://hol.org/blog/facestealer-north-korea-ai-binance",
+          "grade": "A/B",
+          "note": "FBI称该朝鲜关联行动18个月涉逾1400人、逾4亿美元加密资产被盗（全行动口径，非AI单独贡献）；11月查封900+受害者摄像头视频后，WSJ查服务器日志发现仍新增受害者。日志显示使用Gemini、Claude、ChatGPT、Grok做恶意软件、筛查被盗文件、找钱包与目标画像；Anthropic/OpenAI称2026年早些时候已封关联账号但未阻断。执法信号：基础设施取缔与平台封号均可能滞后、供应链维护者成新目标。局限：WSJ原文经转述未直核。商业利益：HOL文末推自家Guard产品。"
         }
       ],
       "notes": [
@@ -4385,6 +4545,14 @@ const catalog = {
           "url": "https://hard.fyi/live/hugging-face-malicious-gguf-models-nov-2026/",
           "grade": "B",
           "note": "Malspark披露5个恶意GGUF（窃浏览器密码钱包挖矿、针对编码Agent）11-28前已被HF全部禁用，但timdedid/qwen3-1.7b-cyber在Ollama副本持续在架，下载12-02的490次涨至12-24的969次，感染数未知。单平台下架不等于供给切断，镜像分发使风险期以月计。商业利益：引流扫描工具。"
+        },
+        {
+          "title": "Ling-3.3-Flash 560B发布24小时内出现6个去拒绝构建：566.7GB服务器版至107.2GB Mac版，许可证分层",
+          "author": "ExplicitList News Desk",
+          "date": "2026-12-26（基座12-25发布）",
+          "url": "https://ExplicitList.com/news/ling-3-3-flash-uncensored-open-weights/",
+          "grade": "B",
+          "note": "蚂蚁InclusionAI基座560B总参/25B激活、1M上下文、566.7GB FP8、MIT；6个完整权重构建在12-26中午前上架，含MIT服务器版、341.8GB NVFP4（4台DGX Spark）、215.1/107.2GB MLX（256/128GB Mac），另1个382.4GB gated版、2个GGUF占位仓。DealignAI社区许可证禁第三方托管推理（付费免费均禁），与MIT版可托管形成分层。与在册Mistral 5、GLM-5.4等去拒绝波同型，本条记前沿MoE同日多硬件档加许可证切分的趋势增量。局限：拒答/能力数据均为构建者自测未审计。商业利益：成人/无审核资讯站，构建者有引流与托管潜在利益。"
         }
       ],
       "notes": [

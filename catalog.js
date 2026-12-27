@@ -351,6 +351,14 @@ const catalog = {
           "url": "https://www.bitwala.co/",
           "grade": "A",
           "note": "新账户/新卡已停开，官方支持11-30结束；Lightspark账户与Wallester Visa卡可用至2027-01-31、02-01关闭，12-31后提现须完成DAC8。绑卡续费须迁移，App失效后只能走Lightspark备用入口。与在册U卡停服集群同属消费者通道收缩，本条为漏收补录。商业利益：无，官方关闭通知。"
+        },
+        {
+          "title": "Codex圣诞连续全员重置额度、付费即时重置暂停购买",
+          "author": "OpenMead转述OpenAI员工Tibo的X帖及OpenAI帮助中心（第三方服务站）",
+          "date": "2026-12-25至27",
+          "url": "https://openmead.com/guides/codex-christmas-resets-instant-reset-paused/",
+          "grade": "C",
+          "note": "12-25、26太平洋时间连续全员重置，报道称27日还有一次；重置直接刷新、不存卡、不与存卡叠加；帮助中心写明付费即时重置暂停购买，存卡到期前48小时内可用条件放宽。连续免费重置直接压低额度囤积与重置卡估值，与在册12-20全员重置同机制但频次与付费通道暂停为新增。局限：全员覆盖范围官方未公布名单，X原帖为转述未直核。商业利益：页面同时推介额度/升级方案，利益明显。"
         }
       ],
       "notes": []
@@ -621,7 +629,7 @@ const catalog = {
           "date": "2026-12-21至22生效",
           "url": "https://bitchina.net/news/article-5ee82d434452709cdc8bc53c.html",
           "grade": "B",
-          "note": "新增：CoinEx提现期结束正式停运（此前停非现货/现货并回购CET），Okto钱包同日停运；Binance首批USDC本位TradFi永续（金银/SOXL/SNDK，杠杆50-100倍）；ICE Futures US自12-21接受USDC作加密期货保证金。量化渠道一关一开，USDC保证金降低法币出入金门槛。汇总源，细则以交易所公告为准。"
+          "note": "新增：CoinEx提现期结束正式停运（此前停非现货/现货并回购CET），Okto钱包同日停运；Binance首批USDC本位TradFi永续（金银/SOXL/SNDK，杠杆50-100倍）；ICE Futures US自12-21接受USDC作加密期货保证金。量化渠道一关一开，USDC保证金降低法币出入金门槛。汇总源，细则以交易所公告为准。 2026-12-27补充（Step Exchange汇总CoinEx官方停运通知）：未提USDT可邮件申领至2028-08-22，但按原始余额每月收5%托管费，约20个月可耗尽，拖延申领成本极高。"
         },
         {
           "title": "Polymarket 12月29日起仅接受最大额pUSD授权：部分授权钱包订单将被拒",
@@ -2522,6 +2530,14 @@ const catalog = {
           "url": "https://aitanyan.com/articles/ai-office-membership-buying-guide/",
           "grade": "B",
           "note": "千问办公标准版首月29.9元后连续包月78元、豆包工作68/200/500元、WorkBuddy 70/140/700元，企业版三家均锚198元/席/月，豆包企业试用30账号12万年度额度须法人认证签代付协议；三家月投放近2亿元、2027H1营销预算合计超10亿元（媒体引述），席位难卖、靠补贴获客。国内办公Agent价格战与涨价节点，补在册海外Agent计费之缺。商业利益：作者自述无广告无邀请链接。"
+        },
+        {
+          "title": "SD Worx同意收购AI人力智能peopleIX，HR分析向薪酬平台内嵌Agent整合",
+          "author": "SD Worx官方",
+          "date": "2026-12-23",
+          "url": "https://www.sdworx.co.uk/en-gb/press/2026-12-23-sd-worx-acquires-peopleix-accelerate-ai-innovation-and-strengthen-workforce-intelligence/",
+          "grade": "A",
+          "note": "peopleIX连接HR/薪酬/考勤/人才系统做人力分析，拟整合进SD Worx平台，HR以自然语言问人员结构、缺勤、离职、合规与人力成本；创始人留任，条款未披露、无交割日与定价。招聘/HR单点工具被薪酬平台吸收，独立人力分析厂商渠道收窄，与在册SAP/Palo Alto/Cohere整合潮同向。商业利益：收购方官方公告。"
         }
       ],
       "notes": []
@@ -2944,6 +2960,14 @@ const catalog = {
           "url": "https://joulemath.com/gpu/",
           "grade": "B",
           "note": "Ornn成交指数12-13至20日H100 2.85降至2.63美元（-7.7%）、H200 5.73降至5.21（-9.1%）、B200 8.53降至7.87（-7.7%）、A100 0.92降至0.87；Vast.ai单卡中位同步走低（H100 SXM 2.36美元仅6个报价样本薄）；RunPod 12-15定价页不再列Community Cloud（Secure维持H100 4.39、B200 8.99），但12-26仍可追踪到Community报价，只能确认定价页下架不能确认渠道关闭；Lambda新增B300 SXM6 9.50美元/GPU小时。算力出租续约议价锚下移而大厂挂牌未动。商业利益：GPU价格内容站。"
+        },
+        {
+          "title": "Krea MCP新增可租云GPU：Agent自选机、按秒计费、暂停免费，T4 1.97美元/时起、H100 9.19美元/时起",
+          "author": "Poixe AI Blog（读Krea文档核查）",
+          "date": "2026-12-24",
+          "url": "https://poixeai.github.io/blog/posts/en/krea-mcp-cloud-gpu-blender/",
+          "grade": "B",
+          "note": "托管MCP新增8档GPU，按秒计费、每次启动最低1分钟、暂停不收费且闲置自暂停，预装Blender等环境，启动前设消费上限。价格高于裸GPU市场价，卖点是Agent内闭环渲染/执行，算力销售入口从控制台迁入Agent工具调用。风险：compute units折算随套餐变，Unreal导出受Epic EULA版税约束。商业利益：博客实测/读文档，未见邀请码推广。"
         }
       ],
       "notes": []

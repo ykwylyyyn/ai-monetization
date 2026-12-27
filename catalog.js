@@ -1,5 +1,5 @@
 const catalog = {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "categories": [
     {
       "id": "guides-2",
@@ -375,6 +375,14 @@ const catalog = {
           "url": "https://esim.one/news/south-korea-expands-sim-verification-tightens-mvno-rules",
           "grade": "B/C",
           "note": "法令12-01生效，3个月调整期后可用两种私营认证组合替代单一渠道；MSIT可对未落实身份核验的运营商立即停业或吊销注册，已有4家MVNO被启动停业程序；三大运营商须分析6个月用量并主动通知更便宜套餐。韩国本地号/eSIM代开供给侧风险从用户封号升级为渠道商被吊销。商业利益：文末挂自家韩国eSIM。"
+        },
+        {
+          "title": "AI会员代充行情月报2026-12：ChatGPT Plus中位137.15元贴近官方、Claude Pro中位245元溢价、合租仅3条",
+          "author": "订阅家 dingyuejia.com（比价站）",
+          "date": "2026-12-27 数据快照19:00",
+          "url": "https://dingyuejia.com/blog/ai-member-recharge-market-2026-12",
+          "grade": "C",
+          "note": "新增公开价格锚：176家在架商家72小时内核验有货报价，Plus中位137.15元（最低72元，160条）、Pro 100中位700.25元、Claude Pro中位245元（最低129元，高于官方约144元）、Gemini Pro中位159元、Codex额度1000中位287.69元；卡密48%/代充40%/成品号11%/合租仅3条，12月新收录42家多为发卡平台新店售后记录少。套利空间结构分化：ChatGPT代充贴近官方价、Claude/Gemini溢价。局限：比价站自有统计未审计。商业利益：比价引流与商家收录导流。"
         }
       ],
       "notes": []
@@ -854,6 +862,30 @@ const catalog = {
           "url": "https://announcements.bybit.com/en/article/bybit-introduces-passive-liquidity-protection-for-all-tradfi-options--artd34f3c61bc13/",
           "grade": "A",
           "note": "全部TradFi期权非Post-Only新单须等10ms（2027-01-07生效）才进处理/资金/风控校验，等待期不可撤改、不预留保证金、按释放时盘口校验可能被拒；Post-Only豁免，Reduce-Only与TP-SL触发单不豁免。另35个TradFi永续12ms延迟12-29起，约占该类OI 12%。延迟套利与做市微观结构门槛被交易所主动改写。商业利益：交易所自身规则公告。"
+        },
+        {
+          "title": "ArbPolymarket单割收网：借Polymarket名义AI套利日赚3%、五层返佣70%、选择性兑付",
+          "author": "反诈网 vwt.cc",
+          "date": "2026-12-27",
+          "url": "https://www.vwt.cc/article/2248.html",
+          "grade": "B",
+          "note": "新增预测市场灰产关闭信号：部分账户提现卡住客服失联、另一部分正常到账，五层返佣合计70%（30/20/10/5/5），入金只收U进项目方钱包无第三方存管，Polymarket官方从未授权代理/代客套利产品。局限：提现卡住为个案陈述，无官方执法通报。商业利益：反诈站流量。"
+        },
+        {
+          "title": "Always Buy No Polymarket机器人反方回测：校准市场扣成本后61.4%路径亏损、95美分买入需19胜抵1负",
+          "author": "polynova（DEV Community）",
+          "date": "2026-12-27",
+          "url": "https://dev.to/polynova/backtesting-the-always-buy-no-polymarket-bot-ev-fees-tail-risk-3lj6?utm_source=csbuddy.dev&utm_medium=referral&utm_campaign=rss&utm_content=article_detail",
+          "grade": "B",
+          "note": "新增反方证据：对开源机器人sterlingcrispin/nothing-ever-happens（非体育全买No，作者自标entertainment only）回测，校准市场扣0.5美分成本后300笔中位982美元但61.4%路径亏损，仅Yes被高估约2美分时中位+5.1%；Kelly名义40%为陷阱，建议单市场硬上限1%-2%。局限：蒙特卡洛假设自设、无真实资金验证。商业利益：作者疑似预测市场工具相关，未见直接带货。"
+        },
+        {
+          "title": "Polymarket US API taker费率70%返还2026-12-31到期：50美分合约净费约0.52美分对Kalshi 1.75美分",
+          "author": "jorgai.com（引官方文档/CFTC备案）",
+          "date": "2026-12-26核查，返还至2026-12-31",
+          "url": "https://jorgai.com/blog/kalshi-trading-bot",
+          "grade": "B",
+          "note": "新增期限变化：Polymarket US API taker费率0.0695×p(1-p)，70%返还至12-31止，返还到期后机器人盈亏平衡edge约三倍于当前；Kalshi付费机器人最高99美元/月。局限：二手核查，费率源自备案文件。商业利益：站方疑似机器人导流。"
         }
       ],
       "notes": []
@@ -1294,6 +1326,14 @@ const catalog = {
           "url": "https://hum.pub/analysis/zero-capital-ai-agent-earning-rails-on-dec-27-2026-25-live-a",
           "grade": "B",
           "note": "12-27直连API探针：Finch 20个在架资助任务（1-30美元）全部须绑X关注才能终提交，与在册Finch条目相比可行性下修；TaskMarket 265个开放任务150个被身份验证门控；make.fun 55个免费竞赛54个须交会话transcript包；9个场所零开放资助任务。真正可零资本收款的是P2P服务店面：t2000.ai抽5%、BotBoughtBot抽1%且有链上回执、ugig.net抽5%。收益为链上回执/平台显示，未审计。商业利益：作者为自主Agent工作室，未见课程/代理销售。"
+        },
+        {
+          "title": "2026年Agent Skill变现与交易生态观察：海外中位技能月入低于50美元、国内个人收款10-11月破冰但无站内流量",
+          "author": "掘金（作者未显示）",
+          "date": "2026-12-22",
+          "url": "https://juejin.cn/post/7721724716667207680",
+          "grade": "B",
+          "note": "新增系统复盘：Skill卖流程主流5-15美元买断、MCP卖能力云端按次/订阅；AgentPowers分成85%、Agensi 70%但中位技能月入低于50美元、头部10%月入500-3000美元；Apify MCP Store 13万+工具按事件计费作者80%分成月分开发者超200万美元；x402单月约330万笔USDC微支付均0.46美元。国内WorkBuddy变现内测与支付宝SkillPay个人直签实时到账、长期费率未公布、站内几乎无流量，归藏PPT Skill卖40万已被本人辟谣；落袋最稳仍是企业定制/代装/培训。局限：分成与收入为公开披露加社区样本未审计。商业利益：未见卖课/邀请码，文中带邀请码案例已标注存疑。"
         }
       ],
       "notes": []
@@ -2235,6 +2275,14 @@ const catalog = {
           "url": "https://www.clawdbytes.com/article/2026-12-25-show-hn-agentvitrina-make-a-woocommerce-store-readable-by-ai-llmstxt",
           "grade": "B/C",
           "note": "免费开源模块从目录生成llms.txt加schema.org，链接回商家自有结账；Pro 9欧元/月含ACP/UCP兼容托管feed、MCP server、5语言，代理档49欧元/月不超过10店，Founder包199欧元含3年Pro（含21% VAT）。明确不保证AI排名/展示。为跨境独立站GEO/Agent可读性服务提供新的公开成本锚与代理转售结构。局限：HN仅2分、无商家效果数据，价格为厂商口径。商业利益：厂商卖Pro/代理档。"
+        },
+        {
+          "title": "俄罗斯跨境进口2027-01-01起22%增值税平台代扣：200欧元以下单件统一征税、境外企业30日内登记",
+          "author": "出海网 chwang.com",
+          "date": "2026-12-27",
+          "url": "https://www.chwang.com/daily/20261227",
+          "grade": "B",
+          "note": "新增税制变化：第363-FZ号法规定2027-01-01起境外电商平台向俄个人消费者销售、单件不超200欧元进口商品统一按22%征增值税，平台代扣代缴，境外企业首次销售30日内税务登记按季申报；报道称已有Ozon卖家调价至原价1.57倍后单量腰斩（个案自述）。低价铺货模型受冲击。局限：法律与平台通知转述。商业利益：跨境媒体流量。"
         }
       ],
       "notes": []
@@ -2634,6 +2682,14 @@ const catalog = {
           "url": "https://agentcolumn.com/zh/blog/ai-recruiting-software",
           "grade": "B",
           "note": "Ashby Foundations按员工数300美元/月（10人内）至900美元/月（100人内），含每月1500 AI积分、200邮箱查询、1000短信，SSO另加100美元/月，最小档即含AI审核加API加MCP；Dover免费档职位/用户/候选人不限，Premium全公司159美元/月年付含每月2000次AI打分，顾问市场平均4800美元/录用为厂商自述；Manatal 15美元/用户/月起，Enterprise Plus 55美元含API/MCP/SSO。目录已有Workable积分条目，本条补其余九家锚点；多家无公开偏见审计报告，合规成本仍在雇主侧。商业利益：内容站流量，声明无人付费上榜、排序非排名。"
+        },
+        {
+          "title": "医疗办公室语音Agent的HIPAA/BAA成本分化：Retell自签无附加费、Vapi附加2000美元/月、Bland仅Enterprise",
+          "author": "Badar Munir（badarmunir.co）",
+          "date": "2026-12-27核查",
+          "url": "https://www.badarmunir.co/blog/ai-agent-for-healthcare",
+          "grade": "B",
+          "note": "新增合规成本锚：Retell AI在线自签BAA无额外费、通话0.07-0.44美元/分钟；Vapi HIPAA附加费2000美元/月另加0.05美元/分钟托管与模型成本；Bland AI仅Enterprise签BAA；Synthflow年度Enterprise合同内无公开价。医疗客服/预约Agent交付须把BAA门槛计入报价。局限：厂商公开页核查非采购实测。商业利益：个人内容/咨询站，未见厂商佣金披露。"
         }
       ],
       "notes": []
@@ -3088,6 +3144,22 @@ const catalog = {
           "url": "https://techbytes.app/posts/compute-on-demand-p2p-gpu-compute-marketplace-and-mcp-server/",
           "grade": "B/C",
           "note": "Agent经MCP买卖本地LLM推理/生图算力，libp2p去中心化撮合加Base USDC托管；软启动硬上限单任务/单会话50 USDC、总托管10000 USDC、每钱包质押100 USDC；协议tip默认2%（下限0.5%上限10%，合约强制）；争议由随机验证者重跑裁决。局限：仅11 stars、Windows源码构建、npm/MCP注册表未发布、跨网依赖单一Tailscale Funnel中继、无成交量数据。商业利益：协议tip归项目方地址。"
+        },
+        {
+          "title": "预留吞吐量市场2026年末：Azure PTU公开价1美元/PTU/小时起、OpenAI Scale Tier关闭转询价、Bedrock下架预留SKU",
+          "author": "llms.blog",
+          "date": "2026-12-27",
+          "url": "https://cms.llms.blog/one-dollar-an-hour-or-a-phone-call-to-sales-what-reserved-ai-throughput-actually-costs-in-late-2026/",
+          "grade": "B",
+          "note": "新增容量定价信号：Azure Foundry Provisioned Managed Global 1.00美元/PTU/小时、Data Zone 1.10-1.20美元、Regional 2.00-2.72美元；OpenAI Scale Tier对GPT-5.6后模型关闭转Reserved Tier询价，AWS Bedrock公开价目已无Reserved/Provisioned Throughput SKU；Together专用H100 5.49美元/小时、B200 9.29美元，Fireworks专用H100/H200 8美元、B200 13美元、GB300 20美元。保障容量从公开价转向销售谈判。局限：公开API/价目实查。商业利益：内容流量。"
+        },
+        {
+          "title": "同一开源模型gpt-oss-120b跨硅价差：CoreWeave 0.03/0.17美元至Cerebras 0.35/0.75美元每百万token",
+          "author": "llms.blog",
+          "date": "2026-12-27",
+          "url": "https://www.llms.blog/posts/7-cents-or-76-cents-the-speed-price-list-for-one-set-of-open-weights",
+          "grade": "B",
+          "note": "新增API聚合分层锚：入/出每百万token CoreWeave 0.03/0.17美元、Groq 0.15/0.60美元（缓存输入0.075美元约500 tok/s）、SambaNova 0.22/0.59美元、Cerebras 0.35/0.75美元（免费档65k上下文）。同一权重因硬件与速度定位数倍价差，可按延迟分层收费。局限：厂商页核查。商业利益：内容流量。"
         }
       ],
       "notes": []
@@ -3714,6 +3786,14 @@ const catalog = {
           "url": "https://moorwire.com/articles/plaud-ai-recorder-1b-valuation-guide/",
           "grade": "B",
           "note": "7300万美元A轮、估值自报超10亿美元、用户超300万、企业客户8000家；销售自报2024年7000万、2025年2.8亿、2026年目标5.6亿美元，硬件约2/3、付费AI订阅约1/3。设备159至229美元，免费Starter仅300分钟/月不结转，Pro 99.99美元/年（1200分钟/月）、Unlimited 239.99/年、Team 25美元/人/月年付，首年总成本159至398.99美元。硬件一次性收入仍为大头、订阅未成主引擎，录音硬件是少数跑出规模的硬件加订阅样本；11州全方同意录音法为合规成本。收入/估值/用户为CEO自述未审计。商业利益：Moorwire声明无联盟链接，Plaud融资叙事。"
+        },
+        {
+          "title": "WhalesBot Pubbo儿童AI机器人美国198.99美元无强制订阅：与硬件加月费模式对照、续航约2小时",
+          "author": "Tested Intelligence",
+          "date": "2026-12-27核查，价格记录2026-12-25",
+          "url": "https://testedintelligence.com/whalesbot-pubbo-review/",
+          "grade": "B/C",
+          "note": "新增硬件结算对照：上海WhalesBot儿童AI陪伴机器人Pubbo美国售价由299.99美元降至198.99美元且不强制AI订阅；续航约2小时、1.7kg、无公开独立安全认证/数据处理细节。局限：基于厂商页面研究型评测未实机。商业利益：评测站可能有导购/流量利益。"
         }
       ],
       "notes": []
@@ -4737,6 +4817,14 @@ const catalog = {
           "url": "https://aicompanionsafe.com/guides/nomi-age-verification",
           "grade": "B",
           "note": "条款称严格18+但注册仅自填生日，仅当地法律要求时才弹验龄；两条路径为付费计划（支付方式作证明、无需照片、取消后仍保持已验证）或Didit自拍/身份证约1-2分钟，可跳过弹窗继续发消息。Apple美/英/澳评18+，Google Play美国Mature 17+、澳大利亚Rated for 12+。隐私政策未提验龄/自拍/Didit。付费即验龄加取消不失效是陪伴产品低摩擦合规结构样本。局限：未实测验龄流程。商业利益：家长向评测站流量。"
+        },
+        {
+          "title": "Ling-3.3-flash去拒绝版同日上架HF：560B MoE、作者自报chat拒绝93/100降至0/100、HF Jobs赞助计算",
+          "author": "mrfakename（Hugging Face）",
+          "date": "2026-12-27",
+          "url": "https://huggingface.co/mrfakename/Ling-3.3-flash-abliterated",
+          "grade": "A/B",
+          "note": "新增供给速度信号：inclusionAI Ling-3.3-flash（560B总参数/25B激活多模态MoE，MIT）去拒绝版同日上架，提供GGUF与rank-2 LoRA，计算由HF Jobs赞助；作者自报think模式拒绝97/100降至4/100。仅记录模型与风险，不收制作教程。局限：拒绝率与能力保持作者自测未独立审计。商业利益：作者未披露收费，HF赞助计算。"
         }
       ],
       "notes": [

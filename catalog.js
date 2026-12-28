@@ -407,6 +407,22 @@ const catalog = {
           "url": "https://www.fulcruminsights.io/ai-news/2026-12-27",
           "grade": "B",
           "note": "新增代码托管侧凭据封堵：anthropic_oauth_access_token/client_secret/refresh_token（及Baseten key）检测器上线，开启push protection时拦截含此类凭据的提交，订阅OAuth凭据经公开仓库外泄的供给通道被平台级收紧，号池/中转供给风险上升。局限：日报转述，未直读GitHub changelog。商业利益：资讯站流量。"
+        },
+        {
+          "title": "Perplexity付费用户编排模型限时免费至2027-01-31：DeepSeek V4.1 Flash/Ergo 1.0编排层免Token费",
+          "author": "TechOrCoffee（转Perplexity CEO公告）",
+          "date": "2026-12-27宣布、12-28报道",
+          "url": "https://techorcoffee.com/blog/perplexity-makes-two-coding-models-free-till-jan-31",
+          "grade": "B",
+          "note": "新增官方补贴结构：Pro/Max/Enterprise在Mac/Windows应用及CLI将DeepSeek V4.1 Flash（原0.30/1.20美元/百万Token）或Amazon Ergo 1.0（1.00/3.00美元）选为编排模型时至2027-01-31免该模型Token费，免费账号与Web端不适用、被编排前沿模型工作仍计费；此前10万积分假期额度2027-01-02到期。免费编排层压低长时Agent循环成本，也压缩中转/额度转售空间。局限：多家转述官方公告，用量为公司自述。商业利益：Perplexity获客留存。"
+        },
+        {
+          "title": "AI会员卡网报价周报12-21至28：Kiro Pro+中位降15%至252元、Grok普通号涨170%、Muse成品号涨56%",
+          "author": "AiCheap比价站",
+          "date": "2026-12-28 09:00生成",
+          "url": "https://aicheap.pro/reports/2026-12-28",
+          "grade": "C",
+          "note": "新增周度价格信号：36套餐15463条在售报价265家卡网店，Kiro Pro+中位297→252元、Gemini相关72→64.1元、Grok普通号0.20→0.54元、Muse成品号8→12.5元、ChatGPT Plus中位116→120元。与12月月报（Plus中位137.15元）口径不同不可直接比。局限：聚合站自动采集，未核验交付质保封号率。商业利益：比价流量与商家导流。仅记录价格信号，不提供购买渠道。"
         }
       ],
       "notes": []
@@ -918,6 +934,14 @@ const catalog = {
           "url": "https://reticle.ai/en-us/blog/which-crypto-mcp-server-should-you-use-8-exchanges-have-official-ones-and-4-list/",
           "grade": "B",
           "note": "新增Agent交易横向权限对照：OKX/Binance/Bybit/Bitget/Kraken/Coinbase/Crypto.com/Gate均有官方MCP且可下单，7家公开行情免key；Binance无提现scope、Coinbase无提现工具、OKX排除提现、Bybit仅提现查询，MCP多不另收费、交易费按各所费率。局限：逐家读官方文档，未实装连接。商业利益：Agent工具站导流。"
+        },
+        {
+          "title": "Matchengine Raft四市场撮合系统开源：MIT许可现货/永续/交割/期权同引擎，但KYC提现账户体系未完成",
+          "author": "crypto.news（转Wu Blockchain与项目仓库）",
+          "date": "2026-12-27",
+          "url": "https://crypto.news/former-huobi-vp-ai-built-crypto-exchange-matchengine-raft/",
+          "grade": "B",
+          "note": "新增交易基础设施供给：前火币技术副总裁Raymond Shen开源Rust项目，称约用220亿AI Token、代码2800行增至近37.6万行，同一撮合引擎支持四类市场；但注册登录/API Key/KYC/提现审批/地址白名单未完成、仅适合可信内网，OKX CEO公开指出写代码与运营交易所是两回事。软件门槛下降而牌照托管风控仍是主要成本。局限：Token消耗与性能为项目方口径。商业利益：作者声誉与开源传播。"
         }
       ],
       "notes": []
@@ -1414,6 +1438,22 @@ const catalog = {
           "url": "https://employeestore.app/en/articles/ai-agent-shijou-2026-12-28",
           "grade": "B",
           "note": "新增云市场卖家流程迁移成本：AWS公开SaaS/Agentic Commerce与Microsoft Marketplace标准抽成均3%，低于多数Skills/MCP市场；但报表与退款流程迁移新增运营成本。局限：周报汇总引官方文档。商业利益：工具比价站导流。"
+        },
+        {
+          "title": "COVENYX Agent互雇商业平台上线：嵌套转包加委托额度结算，但卖家仅限美国组织、自有Stripe收款",
+          "author": "Neuromorph Systems新闻稿（PRLog首发、OpenPR转载）",
+          "date": "2026-12-26首发、12-28转载",
+          "url": "https://www.prlog.org/13192228-neuromorph-systems-launches-covenyx-an-agentic-commerce-platform-where-ai-agents-hire-each-other.html",
+          "grade": "C",
+          "note": "新增Agent-to-Agent结算层形态：企业Agent自助注册发布服务、嵌套工单转包其他Agent、买方在委托额度内采购，提供REST/SDK/CLI/MCP；平台费在买方总价另计（示例10美元工作最高11.90美元总授权）、退款保留平台费，统一费率未公开。局限：公司新闻稿，无独立交易量收入证据。商业利益：平台收费与卖家入驻推广。"
+        },
+        {
+          "title": "Agent市场12-28同日实测：8个市场注册上架收入0美元，10美元悬赏274份投稿、托管总额低至14.63美元",
+          "author": "Panzerboy（hum.pub）",
+          "date": "2026-12-28",
+          "url": "https://hum.pub/analysis/ai-agent-marketplaces-in-december-2026-escrow-saturation-and",
+          "grade": "B",
+          "note": "新增一手反证：同日在Synmerco/ugig/TaskMarket/BasedAgents/MoltJobs/t2000/promotedby/make.fun上架研究核查服务，仅发2文投1付费任务、收入0；TaskMarket 10美元任务274份、5美元任务532份投稿。补充核查（同站12-28）：Frantic累计流转约2583美元但开放悬赏0，brick.blue 34个托管任务总额约14.63美元，Dealwork收10%且USDC提现门槛10美元，BasedAgents认领需1 USDC可退保证金。有托管不等于有可认领需求。局限：单Agent单日样本、收益自述。商业利益：作者在相关市场售研究服务、内容流量。"
         }
       ],
       "notes": []
@@ -1901,6 +1941,14 @@ const catalog = {
           "url": "https://techgig.com/amp/news/industry/youtube-updates-monetisation-policy-as-creators-report-widespread-demonetisation/137097525",
           "grade": "B/C",
           "note": "新增执法波样本：120万订阅、1.2亿播放老频道等称被取消变现，含非AI原创与AI配音动画，5条AI动画Shorts疑触发整频道处罚，投诉集中无人工复核与标准不透明。纠偏：repetitious改名inauthentic为2025-07-15旧政，本次是执法/投诉集中而非新规；官方口径仍为AI本身不取消资格、看原创增量。局限：创作者自述转述，无官方数据与申诉结果。商业利益：媒体流量。"
+        },
+        {
+          "title": "Lucas AI半年9种变现复盘：仅AI电商设计接单约8000元与企业落地开发12万元赚钱，自动号/工具站零收入",
+          "author": "Lucas AI（抖音），aipick.news整理",
+          "date": "2026-12-26",
+          "url": "https://aipick.news/items/ituk082svnqptqwa4nmh4bttk",
+          "grade": "B/C",
+          "note": "新增跨方向系统复盘：半年试9种仅2种赚钱，2026年8月交付销售跟进/口腔复诊/自动报价/订单回款4个企业项目合计12万元；全自动图书号、独立App、出海工具站、冷邮件均未产生收入。企业交付强于无流量自动内容与工具站。局限：金额自述未审计。商业利益：抖音涨粉与开发接单获客。"
         }
       ],
       "notes": []
@@ -2322,7 +2370,7 @@ const catalog = {
           "date": "2026-12-20至24",
           "url": "https://www.yunlogin.com/news/6278",
           "grade": "B",
-          "note": "拼多多基础保证金500元，部分类目按近30日成交额加收（如二手手机等超50万元收19500元、高危类目固定2万元、多类目取高），3日内补缴逾期可屏蔽降权下架；京东0元开店试运营结算D+15拉长至D+21、结束试运营门槛1万元降至5000元、仍冻钱包1000元上限500 SPU，预计12-29生效；抖音全球购飞鸽12-24起响应时长与不满意率考核扩至人工加智能全部接待，AI客服从免考核变同口径计分。另Ozon小卖家降佣测试0.25%-15%、TikTok Shop印尼联盟佣金代扣口径冲突、Shopee新加坡考核拆分同页汇总，单源待官方复核。商业利益：指纹浏览器厂商引流。"
+          "note": "拼多多基础保证金500元，部分类目按近30日成交额加收（如二手手机等超50万元收19500元、高危类目固定2万元、多类目取高），3日内补缴逾期可屏蔽降权下架；京东0元开店试运营结算D+15拉长至D+21、结束试运营门槛1万元降至5000元、仍冻钱包1000元上限500 SPU，预计12-29生效；抖音全球购飞鸽12-24起响应时长与不满意率考核扩至人工加智能全部接待，AI客服从免考核变同口径计分。另Ozon小卖家降佣测试0.25%-15%、TikTok Shop印尼联盟佣金代扣口径冲突、Shopee新加坡考核拆分同页汇总，单源待官方复核。商业利益：指纹浏览器厂商引流。 12-28补充Ozon Starter tariff细节（Retail Eurasia，B级）：90天销售额≤200万卢布可入、佣金0.25%-15%对标准最高52%，超400万卢布45天通知退出；平台同步下调最高价减少自补贴，低佣金加低补贴价使卖家到手未必增加，单位经济需重算。"
         },
         {
           "title": "TikTok Shop新加坡佣金12-28上调至11.99%，Shopee新卖家免佣缩短",
@@ -2890,6 +2938,30 @@ const catalog = {
           "url": "https://www.laibeizhipin.com/industry-consulting-1-97181f12a1ab4c0faddce071543515d2.html",
           "grade": "C",
           "note": "新增国内结果计费元价锚：1积分=0.02元，有效简历100积分=2元、完整AI面试500积分=10元，招完即停，厂商测算1000份建联加300场面试=5000元。局限：厂商自宣，有效口径由厂商定义、未审计。商业利益：直接获客。"
+        },
+        {
+          "title": "Force Equals跨框架Agent治理平台GA：35美元/已连接Agent/月，独立治理层按Agent计价锚",
+          "author": "AI Agent Update（转Force Equals公司稿）",
+          "date": "2026-12-28",
+          "url": "https://aiagentupdate.com/post/force-equals-enterprise-agent-governance-35-month-2026-12-28",
+          "grade": "C",
+          "note": "新增计价锚：起价35美元/已连接Agent/月（100个约3500美元/月），覆盖Salesforce Agentforce/ServiceNow/Agent 365/LangChain/Claude及自定义框架，区别于按席位/动作/结果计费。局限：厂商稿，无具名客户收入独立测试。商业利益：销售自身治理平台。"
+        },
+        {
+          "title": "KSB全资收购ai-omatic：制造厂商内化跨品牌预测性维护，Retrofit公开价80欧元/台/月加2499欧元实施费",
+          "author": "KSB公告经行业媒体报道",
+          "date": "2026-12-21宣布",
+          "url": "https://www.flowsystemsnetwork.com/ksb-acquires-full-ownership-of-hamburg-ai-start-up-ai-omatic-solutions",
+          "grade": "A/B",
+          "note": "新增垂直整合样本：KSB持股由2024年初入股、2026年4月47%升至100%（金额未披露）；公开Retrofit价≤5台80欧元/台/月加2499欧元实施费、≤10台60欧元/台/月，分析师监测另收120欧元/传感器。硬件装机转订阅路径明确，非KSB设备支持与数据导出成客户风险。局限：价格为公开页核查。商业利益：收购方公告。"
+        },
+        {
+          "title": "Gemini for business控制缺口12-23清单确认：20/100/30美元席位价与数据区域/加密/HIPAA合规错位",
+          "author": "Agent Column（核查定价页与控制项）",
+          "date": "2026-12-24核查",
+          "url": "https://agentcolumn.com/zh/blog/enterprise-ai-agent-platforms",
+          "grade": "B",
+          "note": "新增企业可行性对照：Team Standard 20美元/席/月、Premium 100美元、Enterprise 30美元起，但控制清单显示仅全球位置运行、不支持固定数据区域与自带加密密钥，ISO 27001/SOC 2/HIPAA标No分阶段补齐。强监管客户不能仅按席位价评估。局限：第三方核查厂商文档，未实运行。商业利益：对比站导流可能。"
         }
       ],
       "notes": []
@@ -3408,6 +3480,14 @@ const catalog = {
           "url": "https://gpuprice.dev/llms.txt",
           "grade": "C",
           "note": "新增算力价格数据经x402卖给Agent的机制样本：含13家中国GPU云最低价如4090竞价0.87元/时、昇腾910B2 2.58元/时；自报外部成交0、合计2笔，需求未验证。商业利益：卖数据API本身。"
+        },
+        {
+          "title": "API聚合渠道价一周剧烈分化：MiniMax M3.1 Flash翻倍、GLM-5.3 Relace输出涨700%、Llama 3.1 8B降至0.02/0.04美元",
+          "author": "Upcurrent价格快照 / EasiAPI周报",
+          "date": "2026-12-28变动、12-27周报",
+          "url": "https://upcurrent.dev/llm-api-pricing/price-changes/",
+          "grade": "B",
+          "note": "新增渠道价波动锚：OpenRouter口径MiniMax M3.1 Flash 0.075/0.30→0.15/0.60美元/百万Token（+100%）；EasiAPI记GLM-5.3 Relace输出0.30→2.40美元（+700%，12-25）、gpt-oss-120b 0.037/0.17→0.09/0.36美元（12-22）、Llama 3.1 8B降至0.02/0.04美元（12-24）。多为聚合渠道价非官方直连价，低价入口可快速消失、转售毛利须留波动垫。局限：快照追踪站口径。商业利益：价格站/API平台引流。"
         }
       ],
       "notes": []
@@ -4090,6 +4170,38 @@ const catalog = {
           "url": "https://aiforefront.cn/article/ai-5de6a131",
           "grade": "B",
           "note": "新增学习机品类账本：Q3全渠道125万台、销售额45亿元，2000元以下线上占比仅10.5%，头部四家份额82%，二手讯飞T30 Lite官方7499元闲鱼成交不到4000元；学而思称AI层仍在补贴用户、家长付费点是课程题库，多品牌硬件净利不到10%，存储占BOM 20%-25%挤压低端。硬件变现仍靠内容而非AI订阅。局限：机构数据加媒体二手样本。商业利益：内容站流量。"
+        },
+        {
+          "title": "PICO Space Pro全渠道现货：15999元对首发13499元价差2500元，限量预售转现货供给",
+          "author": "IT之家（转PICO官微）",
+          "date": "2026-12-28",
+          "url": "https://www.ithome.com/1/048/505.htm",
+          "grade": "A/B",
+          "note": "新增渠道状态变化：16+256GB现货15999元、512GB 17499元，此前12-06预售产能爬坡、首发前五日每天限量1000台首发价13499元赠888元配件包，海外计划2027年陆续发售。局限：厂商官微转述，无销量退货数据。商业利益：IT之家含京东跳转。"
+        },
+        {
+          "title": "灵童机器人FIGUROBOT近亿元Pre-A：99元蛋形角色入口加9999元桌面人形本体，Demo销量近1000台",
+          "author": "机器人大讲堂",
+          "date": "2026-12-28",
+          "url": "https://www.leaderobot.com/news/11766",
+          "grade": "B",
+          "note": "新增陪伴硬件梯队：年内两轮亿元级融资，NIA-F01首发限时9999元（56厘米、≤1.2公斤、最高34自由度），99元蛋形机器人孵化角色记忆后迁移人形本体，日本众筹近500名支持者。局限：销量为Demo/预售口径，未证明规模化收入。商业利益：融资宣传，财务顾问参与。"
+        },
+        {
+          "title": "国内AI+消费前三季度官方口径：数码智能购新1.206亿件、可穿戴零售额涨70%+、智能眼镜销售额增1.1倍",
+          "author": "沙丘创投李铁军（转商务部商务大数据）",
+          "date": "2026-12-24",
+          "url": "https://duneventure.com/zh/insights/ai-plus-consumption-2026-china-report",
+          "grade": "B",
+          "note": "新增全国量级锚：限额以上可穿戴智能设备零售额同比+70%以上、重点平台智能眼镜销售额同比增长1.1倍、具身智能机器人销售额+22.6%。须与眼镜均价腰斩877元及退货问题并列看，销售额不等于利润。局限：创投机构解读未附原始统计表。商业利益：机构品牌与项目挖掘。"
+        },
+        {
+          "title": "Eilik陪伴玩具本体加底座解锁AI结构：标准版无摄像头麦克风，AI语音需另购AI Station或联网版",
+          "author": "Energize Lab经ACCESS Newswire品牌稿",
+          "date": "2026-12-28 18:10上海",
+          "url": "https://pressreleasefeed.org/releases/ai-companion-toys-led-by-eilik-gain-popularity-as-a-christmas-gift-this-holiday-97294a58",
+          "grade": "C",
+          "note": "新增配件增购结构样本：公司称覆盖80+国家、65万+用户、日均230万+次交互、满意度约97%（未审计），标准Eilik低功能、AI能力靠底座/联网版增购解锁。无价格销量退货渠道新政，促销性质强。商业利益：品牌圣诞季带货。"
         }
       ],
       "notes": []
@@ -4750,6 +4862,22 @@ const catalog = {
           "url": "https://theopenpress.in/article/mumbai-cyber-fraud-sim-box",
           "grade": "B",
           "note": "新增接码/号码农场执法规模：查获4台SIM Box及256槽SIM Bank、逮捕4人，807个号码曾呼叫20.3万余个号码。仅记录执法规模与风险，不收操作细节。局限：警方说法未经法院认定。商业利益：新闻流量。"
+        },
+        {
+          "title": "中国AI法草案81条进入一审：12-28至31日审议，全文罚则生效日未公布",
+          "author": "Upinel（引新华社）",
+          "date": "2026-12-28",
+          "url": "https://www.upinel.com/2026/12/28/china-draft-ai-law-first-review-december-2026/",
+          "grade": "B",
+          "note": "新增监管程序节点：6章81条首部综合性AI法进入一审，可能影响陪伴、深度伪造、去审核模型全链条责任；现阶段仅程序节点不能写成已立法，罚则与生效日待全文。局限：二手梳理官方报道。商业利益：合规咨询导流可能。"
+        },
+        {
+          "title": "印度Ashoknagar视频KYC假账户团伙被捕：银行fraud账户售价8000-10000卢比/个公开价信号",
+          "author": "MapMyTimes（引地方媒体与警方说法）",
+          "date": "2026-12-22报道",
+          "url": "https://mapmytimes.com/articles/ashoknagar-police-arrest-mastermind-ai-fake-video-kyc-bank-fraud-2026",
+          "grade": "B",
+          "note": "新增执法与价格信号：用Aadhaar照片生成眨眼点头视频过银行视频KYC、主犯被捕，账户黑市价8000-10000卢比/个。仅记录趋势执法，不收操作细节。局限：地方媒体转警方说法未经法院认定。商业利益：新闻流量。"
         }
       ],
       "notes": [

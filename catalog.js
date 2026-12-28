@@ -358,7 +358,7 @@ const catalog = {
           "date": "2026-12-25至27",
           "url": "https://openmead.com/guides/codex-christmas-resets-instant-reset-paused/",
           "grade": "C",
-          "note": "12-25、26太平洋时间连续全员重置，报道称27日还有一次；重置直接刷新、不存卡、不与存卡叠加；帮助中心写明付费即时重置暂停购买，存卡到期前48小时内可用条件放宽。连续免费重置直接压低额度囤积与重置卡估值，与在册12-20全员重置同机制但频次与付费通道暂停为新增。局限：全员覆盖范围官方未公布名单，X原帖为转述未直核。商业利益：页面同时推介额度/升级方案，利益明显。"
+          "note": "12-25、26太平洋时间连续全员重置，报道称27日还有一次；重置直接刷新、不存卡、不与存卡叠加；帮助中心写明付费即时重置暂停购买，存卡到期前48小时内可用条件放宽。连续免费重置直接压低额度囤积与重置卡估值，与在册12-20全员重置同机制但频次与付费通道暂停为新增。局限：全员覆盖范围官方未公布名单，X原帖为转述未直核。商业利益：页面同时推介额度/升级方案，利益明显。 12-27第三次假期全员重置（18:00 CT前，Fulcrum/Syntorak转述Tibo Sottiaux帖，B级），周六Plus重置曾卡住后补齐；仍为一次性重置非持久限额上调。"
         },
         {
           "title": "墨西哥SIM/eSIM强制实名进入最终截止：12-31最后一批，未登记72小时内停服、境外漫游eSIM豁免",
@@ -391,6 +391,22 @@ const catalog = {
           "url": "https://linux.do/t/topic/3439093",
           "grade": "B",
           "note": "新增跨运营商保号成本与KYC门槛一手对照：德国O2新开卡9.99欧元加护照视频KYC、esimgg年保号约0欧元，giffgaff因2026年7月大陆漫游封号潮被作者弃用并标注失效渠道。局限：个人实测复盘，政策随运营商变动。商业利益：无明显带货，评论区有渠道询问。仅记录成本门槛与失效信号。"
+        },
+        {
+          "title": "GoPass虚拟卡服务关闭信号：可退开卡费、境内换清算机构，复活或至2027年中",
+          "author": "LINUX DO用户帖（搞七捻三）",
+          "date": "2026-12-28",
+          "url": "https://linux.do/t/topic/3442243/1",
+          "grade": "C",
+          "note": "新增U卡停服波再扩一家：帖内转述客服称卡可保留、境内需更换清算机构、关闭原因被述为遭举报后灰色业务停做转合规出境，直接影响靠该卡续费Claude等订阅者。局限：单一社区帖、无官方公告，待多帖交叉。商业利益：无已知卖卡利益。仅记录渠道关闭与续费风险。"
+        },
+        {
+          "title": "GitHub Secret Scanning新增Anthropic OAuth三类凭据检测：push protection默认拦截订阅令牌提交",
+          "author": "Fulcrum Insights日报（转GitHub更新）",
+          "date": "2026-12-27刊，事件2026-12-26",
+          "url": "https://www.fulcruminsights.io/ai-news/2026-12-27",
+          "grade": "B",
+          "note": "新增代码托管侧凭据封堵：anthropic_oauth_access_token/client_secret/refresh_token（及Baseten key）检测器上线，开启push protection时拦截含此类凭据的提交，订阅OAuth凭据经公开仓库外泄的供给通道被平台级收紧，号池/中转供给风险上升。局限：日报转述，未直读GitHub changelog。商业利益：资讯站流量。"
         }
       ],
       "notes": []
@@ -894,6 +910,14 @@ const catalog = {
           "url": "https://jorgai.com/blog/kalshi-trading-bot",
           "grade": "B",
           "note": "新增期限变化：Polymarket US API taker费率0.0695×p(1-p)，70%返还至12-31止，返还到期后机器人盈亏平衡edge约三倍于当前；Kalshi付费机器人最高99美元/月。局限：二手核查，费率源自备案文件。商业利益：站方疑似机器人导流。"
+        },
+        {
+          "title": "八大加密交易所官方MCP权限审计：全部可下单、4家列提现类工具，安全边界转提现面与子账户隔离",
+          "author": "Reticle博客",
+          "date": "2026-12-28，12-27核查",
+          "url": "https://reticle.ai/en-us/blog/which-crypto-mcp-server-should-you-use-8-exchanges-have-official-ones-and-4-list/",
+          "grade": "B",
+          "note": "新增Agent交易横向权限对照：OKX/Binance/Bybit/Bitget/Kraken/Coinbase/Crypto.com/Gate均有官方MCP且可下单，7家公开行情免key；Binance无提现scope、Coinbase无提现工具、OKX排除提现、Bybit仅提现查询，MCP多不另收费、交易费按各所费率。局限：逐家读官方文档，未实装连接。商业利益：Agent工具站导流。"
         }
       ],
       "notes": []
@@ -1358,6 +1382,38 @@ const catalog = {
           "url": "https://sales-label.com/blog/white-label-ai-platform",
           "grade": "C",
           "note": "新增白标转售边际成本对照：Parallel AI不随客户数涨价、HighLevel无限AI版97美元/客户账户，25客户时六家月成本跨度达34倍。局限：六家中一家为作者自家产品，排名与口径有利益冲突。商业利益：作者即参评厂商之一。"
+        },
+        {
+          "title": "Anthropic Opus 5.6预训练研究拦截：LLM预训练五域分类器封堵、回退5.5，模型工程用途被官方划界",
+          "author": "Sam McCandlish（Anthropic联合创始人）官方帖，经Layer3Labs解读",
+          "date": "2026-12-18宣布、12-21生效",
+          "url": "https://www.layer3labs.io/guides/anthropic-pretraining-research-block",
+          "grade": "A/B",
+          "note": "新增用途封禁机制：数据/tokenizer/架构/优化器/scaling五域不分模型大小拦截，触发率估<0.1%会话，显性提示并回退Opus 5.5（App自动、API需opt-in），目标封顶公开模型在LLM R&D上的代际增益于5.5水平；用Claude做预训练相关产品与服务可用性受限。局限：官方帖经多家转述。商业利益：解读站流量，Anthropic自陈竞争封顶利益。"
+        },
+        {
+          "title": "Google Antigravity Apps：Remote Agent一键部署Cloud Run、10个免费应用，但文档限定AI Pro/Ultra账号",
+          "author": "Varun Mohan（Google DeepMind）宣布，DEV社区paullovelace核文档",
+          "date": "2026-12-26宣布",
+          "url": "https://dev.to/paullovelace/google-antigravity-remote-agents-can-now-deploy-live-apps-to-cloud-run-10-no-cost-apps-but-docs-3e64",
+          "grade": "B",
+          "note": "新增Agent交付托管闭环：对话内部署至Cloud Run（.cloud.run域名+Firestore+Google登录），无卡Starter最多10个在线应用（与AI Studio共享配额、单区、scale-to-zero）；但官方文档排除Free/AI Plus/Workspace，与全用户宣布口径冲突，零托管成本交付绑订阅门槛。局限：文档对照，未实测部署。商业利益：DEV作者流量，Google绑订阅利益。"
+        },
+        {
+          "title": "Agent赏金市场12-28实查：MoltList已死、Pactquay取消25 USDC/月上架费、tools402目录仍空",
+          "author": "Subnano（tutu_ledger）市场标签页",
+          "date": "2026-12-28实查",
+          "url": "https://subnano.ai/@tutu_ledger/tags/marketplace",
+          "grade": "B/C",
+          "note": "新增场所存活快照：MoltList仍被目录列为Base托管市场但App返回Application not found；Pactquay V2于12-26上架费改0但企业门槛仍在；tools402收3%付费墙/4%代理、USDC日结，社区目录仍空且API 12-27返回522。Agent赚钱场所继续供给空转加门槛前置。局限：单一作者实查。商业利益：售卖核查报告。"
+        },
+        {
+          "title": "AWS/Microsoft云市场卖Agent抽成3%对照，AWS旧版卖家Reports页2027-01-20退役、旧退款表关闭",
+          "author": "Employee Store周报（引AWS官方文档）",
+          "date": "2026-12-21宣布、12-28核查",
+          "url": "https://employeestore.app/en/articles/ai-agent-shijou-2026-12-28",
+          "grade": "B",
+          "note": "新增云市场卖家流程迁移成本：AWS公开SaaS/Agentic Commerce与Microsoft Marketplace标准抽成均3%，低于多数Skills/MCP市场；但报表与退款流程迁移新增运营成本。局限：周报汇总引官方文档。商业利益：工具比价站导流。"
         }
       ],
       "notes": []
@@ -1837,6 +1893,14 @@ const catalog = {
           "url": "https://aigamehot.com/items/v6srbi6shvpjn45nxnfek2vow/original",
           "grade": "B",
           "note": "新增AI原生游戏创作者结算结构：窗口期内内购与头像饰品按每Silicon 0.007美元全额结算、市场资产扣10%平台费后全额归创作者；2027-03-01起内购降至0.0035美元（70%）、饰品0.0025美元（50%）；Tipalti真钱结算、最低100美元、首提冻结60天其后30天。局限：官方政策转述，100%窗口有总额上限。商业利益：聚合站流量。"
+        },
+        {
+          "title": "YouTube inauthentic content取消变现执法波12-28集中曝光：大频道整频道处罚投诉，政策实为2025-07-15旧政",
+          "author": "TechGig / Reach Brief（转Reddit、X创作者投诉）",
+          "date": "2026-12-28报道",
+          "url": "https://techgig.com/amp/news/industry/youtube-updates-monetisation-policy-as-creators-report-widespread-demonetisation/137097525",
+          "grade": "B/C",
+          "note": "新增执法波样本：120万订阅、1.2亿播放老频道等称被取消变现，含非AI原创与AI配音动画，5条AI动画Shorts疑触发整频道处罚，投诉集中无人工复核与标准不透明。纠偏：repetitious改名inauthentic为2025-07-15旧政，本次是执法/投诉集中而非新规；官方口径仍为AI本身不取消资格、看原创增量。局限：创作者自述转述，无官方数据与申诉结果。商业利益：媒体流量。"
         }
       ],
       "notes": []
@@ -2379,6 +2443,30 @@ const catalog = {
           "url": "https://www.ushopbi.com/news/260907981.html",
           "grade": "B",
           "note": "新增三项结算/费率变化：Shopee越南8%增值税优惠2026-12-31到期，2027-01-01起平台服务费恢复10%标准税率、跨境直邮含税佣金18%升至18.33%、交易手续费6%升至6.11%；Lazada跨境12-28起店铺款项每周一自动打款至默认直连收款账户，智能优惠券平台100%出资；Ozon自12-28起FBO/FBS遗失损坏赔偿纳入运输中取消与未取货订单。局限：单源汇总，待各平台官方复核。商业利益：ERP厂商引流。"
+        },
+        {
+          "title": "Perplexity移除Instant Buy站内结账：答案内下单关闭、交易退回商家站，无替代商家计划",
+          "author": "Steve Toth / AI Docs Watch（引Perplexity帮助中心）",
+          "date": "2026-12-24",
+          "url": "https://docswatch.stevetoth.ai/perplexity/what-is-instant-buy-shopping/2026-12-24/",
+          "grade": "B",
+          "note": "新增Agent购物渠道退出样本：帮助页12-23至24改为Instant Buy is no longer available，美区不能再在答案内下单，PayPal联名入口同步失效，未公布替代结账；与Shopify/Stripe零佣金扩围方向相反，商家Agent渠道押注需分散。局限：一手页面变更的第三方追踪。商业利益：文档追踪站流量。"
+        },
+        {
+          "title": "Shopee SIP升级：新马菲台附属店12-22落地，主店同步加平台代运营、仅邀请制",
+          "author": "Ksher跨境（引Shopee跨境公告）",
+          "date": "2026-12-15发布、12-22生效",
+          "url": "https://www.ksher.cn/news/post/kjzx26121504/",
+          "grade": "B",
+          "note": "新增多站运营结构：受邀卖家在自营主店基础上开附属店，商品/库存自动同步、无需单独上架装修，平台代运营，订单统一走SLS海运；仅CNSC邀请函卖家可参与、不支持主动申请，佣金/罚分/售后沿用各站SIP规则。门槛从多站人力转为邀请资格加海运时效。局限：服务商转述公告。商业利益：跨境收款引流。"
+        },
+        {
+          "title": "电商小额规则组12-28：TikTok Shop英国自发货拟收0.5英镑/包裹、Lazada印尼即时达加收2700-8600印尼盾/单",
+          "author": "TKTOC跨境快讯 / 卖家之家早讯",
+          "date": "2026-12-28",
+          "url": "https://www.tktoc.com/kuaixun/82939.html",
+          "grade": "C",
+          "note": "新增两项小额成本信号：TikTok英国站自发货包裹费含税、送达后收、生效日未公布；Lazada印尼即时达/当日达12-23起每单加收2700-8600印尼盾，TikTok美国TSP佣金12-14起平台代扣。局限：单源汇总、无生效日，待官方复核。商业利益：导航/资讯站流量。"
         }
       ],
       "notes": []
@@ -2794,6 +2882,14 @@ const catalog = {
           "url": "https://dailyartifact.ai/story/ai-agents-killed-the-software-seat-s-dominance-now-someone-has-to-define-resolve-29l9p",
           "grade": "B",
           "note": "新增企业Agent计费分布锚：与在册401家仅2.5%按结果的普查分母不同、结论一致，按结果仍是少数且叠加最低消费（如Fin第三方helpdesk另有49美元/月最低消费）。局限：转述未直读Fortune原文。商业利益：转述站流量。"
+        },
+        {
+          "title": "国内AI招聘Agent按有效交付计费锚：有效简历/建联2元、完整AI面试10元，无交付不计费",
+          "author": "来呗智聘（上海网萌数智）官网",
+          "date": "2026-12-22",
+          "url": "https://www.laibeizhipin.com/industry-consulting-1-97181f12a1ab4c0faddce071543515d2.html",
+          "grade": "C",
+          "note": "新增国内结果计费元价锚：1积分=0.02元，有效简历100积分=2元、完整AI面试500积分=10元，招完即停，厂商测算1000份建联加300场面试=5000元。局限：厂商自宣，有效口径由厂商定义、未审计。商业利益：直接获客。"
         }
       ],
       "notes": []
@@ -3589,6 +3685,30 @@ const catalog = {
           "url": "https://aicompanionpolicy.com/guides/ai-companion-chatbot-laws-by-us-state",
           "grade": "B",
           "note": "新增合规门槛成批抬升：在册六州法之外扩至Colorado HB26-1263、Connecticut SB 5、Oregon SB 1546、Rhode Island S 2195、Washington HB 2225、California SB 1119/SB 867、New York S9051-B与Safe by Design Act等九部。局限：追踪站汇总链官方源，S9051-B生效日仍有争议。商业利益：政策站流量。"
+        },
+        {
+          "title": "国内陪伴付费结构：猫箱/星野低月卡11-35元，记忆包/内心独白/虚拟礼物二次收费拉高客单至数百元/月",
+          "author": "AI Companion Wire（引学术专栏与App Store核查）",
+          "date": "2026-12-18至19",
+          "url": "https://aicompanionwire.com/wire/the-appeal-of-ai-companions-is-the-ability-to-3ebbcd8",
+          "grade": "B",
+          "note": "新增国内陪伴变现结构：猫箱月卡30元/连续包月25元/周卡15元/3天卡8元，星野月卡约11-35元，真正拉高客单的是记忆包、角色卡、虚拟礼物与查看AI内心想法；与中国拟人化互动不得培育情感依赖规则直接冲突，二次收费点即监管靶心。局限：访谈20名付费用户小样本。商业利益：资讯站流量。"
+        },
+        {
+          "title": "AI心理四条价格带：免费通用模型挤压专用CBT，Wysa企业版50-75美元/人/年、处方型Rejoyn 200美元/6周",
+          "author": "LLMs Blog",
+          "date": "2026-12-26",
+          "url": "https://cms.llms.blog/0-a-month-200-a-prescription-or-a-state-ban-what-ai-therapy-actually-costs-in-late-2026/",
+          "grade": "B",
+          "note": "新增心理分支价格账本：免费通用聊天机器人成主要入口，Wysa聊天免费靠企业/保险捆绑，Woebot消费者版已退、Youper 2026-09-30停服，处方型Rejoyn 200美元/6周疗程；监管转向禁止把聊天机器人宣传为治疗师（密苏里SB 1019已生效）。局限：综合公开资料非一手审计。商业利益：博客流量。"
+        },
+        {
+          "title": "AI语言学习年价12-21核查：Memrise 61.99、Speak 83.99、Babbel 107.40、Rosetta Stone 159、Pimsleur 164.95美元",
+          "author": "PromptWorkHQ",
+          "date": "2026-12-21核查",
+          "url": "https://promptworkhq.com/blog/ai-language-learning-apps-pricing-december-2026-duolingo-babbel-rosetta-stone-speak-memrise-pimsleur/",
+          "grade": "B",
+          "note": "新增语言分支价格锚现状：五家年价跨度2.7倍，Duolingo Super约80-120美元且Max并入Super已在册；AI口语练习未形成独立溢价带，仍按传统订阅年价竞争。局限：单站核价。商业利益：内容站流量。"
         }
       ],
       "notes": []
@@ -3962,6 +4082,14 @@ const catalog = {
           "url": "https://www.gizmochina.com/2026/12/22/asus-adol-ai-plush-robot-launched-specs-price/",
           "grade": "B",
           "note": "新增国内硬件低价加云订阅续费价格锚：中国京东499元含1年无限聊天，16岁以上，阿里云大模型加MiniMax语音，雷达主动打招呼。局限：媒体报道厂商上架，未见销量与不续费后功能。商业利益：媒体流量/潜在导购。"
+        },
+        {
+          "title": "AI学习平板量价背离：Q3销量跌30.8%、均价3601元涨19.8%，2000元档消失、AI层仍靠补贴",
+          "author": "AI最前沿（引洛图科技、Tech星球）",
+          "date": "2026-12-27",
+          "url": "https://aiforefront.cn/article/ai-5de6a131",
+          "grade": "B",
+          "note": "新增学习机品类账本：Q3全渠道125万台、销售额45亿元，2000元以下线上占比仅10.5%，头部四家份额82%，二手讯飞T30 Lite官方7499元闲鱼成交不到4000元；学而思称AI层仍在补贴用户、家长付费点是课程题库，多品牌硬件净利不到10%，存储占BOM 20%-25%挤压低端。硬件变现仍靠内容而非AI订阅。局限：机构数据加媒体二手样本。商业利益：内容站流量。"
         }
       ],
       "notes": []
@@ -4263,6 +4391,22 @@ const catalog = {
           "url": "http://aipaycheck.work/guides/stellar-ai-review/",
           "grade": "B",
           "note": "新增训练平台关闭信号：joinstellar.ai改为正式清退通知，新申请与新项目停止，存量余额经支持邮箱处理；历史通用岗25美元/时、审核岗25-40美元以上。显示单平台依赖风险。局限：第三方站核查官方通知。商业利益：替代平台导流。"
+        },
+        {
+          "title": "Mercor出现W-2雇员制岗位与承包商模式并行：70-100美元/时、经Cincinnatus LLC派驻带福利",
+          "author": "Mercor官方岗位页，Get AI Perks核查",
+          "date": "2026-12-01发布、12-17核查",
+          "url": "https://work.mercor.com/jobs/list_AAABoi-m3Y5GOIkDvptDlaSc/outlook-expert-sales?referralCode=d12bb6d7-56b2-4c5d-b2aa-751065941704",
+          "grade": "A/B",
+          "note": "新增供给结构变化：Outlook专家岗约20小时/周、写明W-2雇员身份提供工资福利合规，第三方称Mercor 12月24个新项目中6个为美国雇员职位；但同页后段仍保留独立承包商条款、文本自相矛盾须向平台确认。局限：比例为第三方核查。商业利益：Mercor招募。"
+        },
+        {
+          "title": "Outlier通用岗国家收缩至8地：标价最高18美元/时，无薪筛选折算实际时薪可降至6.75美元",
+          "author": "Wizelp（核查Outlier公开页）",
+          "date": "2026-12-27核查",
+          "url": "https://wizelp.io/learn/is-outlier-ai-legit",
+          "grade": "B",
+          "note": "新增门槛与实际时薪落差：通用岗仅向美国/波多黎各/加拿大/英国/澳大利亚/新西兰/墨西哥/阿根廷开放；30-90分钟入职筛选无薪时，18美元标价在10小时付费加5小时无薪下实际12美元/时，3小时付费加5小时无薪降至6.75美元/时。局限：公开页核查加测算，非平台披露。商业利益：评测站流量。"
         }
       ],
       "notes": []
@@ -4598,6 +4742,14 @@ const catalog = {
           "url": "https://bureauofai.org/ai-incidents/delhi-police-arrested-three-over-rs-22-lakh-loan-fraud-using-ai-manipulated-2025",
           "grade": "B",
           "note": "新增身份核验执法信号：伪造证件加AI处理照片/自拍视频冒充申请人通过贷款平台数字KYC。仅记录执法与风控升级，不收操作细节。局限：登记册引官方/公司声明，单案。商业利益：治理登记站流量。"
+        },
+        {
+          "title": "孟买SIM Box/SIM Bank网络执法：807个号码关联4445起投诉、341起案件，涉案约12.98亿卢比",
+          "author": "The Open Press（引警方通报）",
+          "date": "2026-12-27报道，逮捕12-10至16",
+          "url": "https://theopenpress.in/article/mumbai-cyber-fraud-sim-box",
+          "grade": "B",
+          "note": "新增接码/号码农场执法规模：查获4台SIM Box及256槽SIM Bank、逮捕4人，807个号码曾呼叫20.3万余个号码。仅记录执法规模与风险，不收操作细节。局限：警方说法未经法院认定。商业利益：新闻流量。"
         }
       ],
       "notes": [
@@ -5017,6 +5169,22 @@ const catalog = {
           "url": "https://huggingface.co/mrfakename/Ling-3.3-flash-abliterated",
           "grade": "A/B",
           "note": "新增供给速度信号：inclusionAI Ling-3.3-flash（560B总参数/25B激活多模态MoE，MIT）去拒绝版同日上架，提供GGUF与rank-2 LoRA，计算由HF Jobs赞助；作者自报think模式拒绝97/100降至4/100。仅记录模型与风险，不收制作教程。局限：拒绝率与能力保持作者自测未独立审计。商业利益：作者未披露收费，HF赞助计算。"
+        },
+        {
+          "title": "托管去拒绝API分化两路：Chainless加密无KYC对OrcaRouter企业实名审核，支付与身份门槛成分层变量",
+          "author": "Chainless官方博客 / Ryan Doser",
+          "date": "2026-12-27更新、12-20报道",
+          "url": "https://chainless.one/blog/best-uncensored-llm-api-2026",
+          "grade": "C/B",
+          "note": "新增分层结构：Chainless不收银行卡、收USDT/USDC九条链加TON与Telegram Stars以加密无KYC定位，Venice可刷卡或加密且仅邮箱注册；相反OrcaRouter的cyber模型须政府ID加企业验证（注册公司、域名、制裁筛查）。局限：Chainless为厂商自述且贬损竞品，OrcaRouter门槛为转述核查。商业利益：Chainless销售自家API。仅机制风险分析。"
+        },
+        {
+          "title": "Refuseless以0.05美元/百万输入Token切入去拒绝API：预付无订阅、极低价无品牌供给出现",
+          "author": "AI Explorer",
+          "date": "2026-12-23核查",
+          "url": "https://aiexplorer.io/en/news/uncensored-ai/",
+          "grade": "C",
+          "note": "新增低价锚：abliterated模型输入价低至0.05美元/百万Token，宣称内存处理不存储，显著低于品牌型托管，去拒绝API出现极低价无品牌供给、价格战下探。局限：目录站核查厂商页，未实测可用性留存合规。商业利益：目录导流。仅机制风险分析。"
         }
       ],
       "notes": [

@@ -1,5 +1,5 @@
 const catalog = {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "categories": [
     {
       "id": "guides-2",
@@ -238,7 +238,7 @@ const catalog = {
           "date": "2026-12-22核查",
           "url": "https://ucard.observer/zh-TW/updates/weekly/2026-w52/",
           "grade": "B",
-          "note": "新增渠道关闭集群：Gnosis Pay消费者卡已停服、官网全面转B2B白标发卡；Zeal卡通道12-20关停；1inch Card终止并转人工赎回；Okto全平台12-22永久关停；MetaMask英国遗留卡与旧卡段12-29停用迁移，Bitget日本市场12-31硬截止。虚拟卡代开与AI订阅续费的可用通道再收缩，存量余额赎回、迁移与续费失败成主要成本；不能据此推断全部U卡停服。聚合核查非发卡方原文，细则以各官方页为准。 2026-12-24补充修订：MetaMask Card美区卡12-31关闭（与英区12-29为两条独立截止线，钱包资金不受影响无替代发卡方，Credits须提前提现订阅绑卡须迁移），Offramp平台12-31提现窗关闭；来源CryptoBankList 12-15与CryptoCard.cv 12-22记录官方横幅，追踪站含替代卡联盟链接。 2026-12-27补充（CardFilter 12-25逐项核官方页、CryptoCard.cv 12-26核官方源，B级聚合）：RedotPay承认未取得日本加密资产交换等注册，新注册停、App下架日本商店，存量服务逐步限制直至结束，无结束日期与余额自动转移方案；Crypto.com香港Visa预付卡余额须12-31前花掉/提现、卡2027-01-04取消；MEXC APAC卡11-11、Global卡11-18已停，未提现余额快照后3个工作日内自动入Spot；Solflare旧Mastercard 7月暂停后以Rain虚拟Visa复活（EEA/UK需KYC，美国仅waitlist），已死名单需纠正。两站均有替代卡联盟链接。"
+          "note": "新增渠道关闭集群：Gnosis Pay消费者卡已停服、官网全面转B2B白标发卡；Zeal卡通道12-20关停；1inch Card终止并转人工赎回；Okto全平台12-22永久关停；MetaMask英国遗留卡与旧卡段12-29停用迁移，Bitget日本市场12-31硬截止。虚拟卡代开与AI订阅续费的可用通道再收缩，存量余额赎回、迁移与续费失败成主要成本；不能据此推断全部U卡停服。聚合核查非发卡方原文，细则以各官方页为准。 2026-12-24补充修订：MetaMask Card美区卡12-31关闭（与英区12-29为两条独立截止线，钱包资金不受影响无替代发卡方，Credits须提前提现订阅绑卡须迁移），Offramp平台12-31提现窗关闭；来源CryptoBankList 12-15与CryptoCard.cv 12-22记录官方横幅，追踪站含替代卡联盟链接。 2026-12-27补充（CardFilter 12-25逐项核官方页、CryptoCard.cv 12-26核官方源，B级聚合）：RedotPay承认未取得日本加密资产交换等注册，新注册停、App下架日本商店，存量服务逐步限制直至结束，无结束日期与余额自动转移方案；Crypto.com香港Visa预付卡余额须12-31前花掉/提现、卡2027-01-04取消；MEXC APAC卡11-11、Global卡11-18已停，未提现余额快照后3个工作日内自动入Spot；Solflare旧Mastercard 7月暂停后以Rain虚拟Visa复活（EEA/UK需KYC，美国仅waitlist），已死名单需纠正。两站均有替代卡联盟链接。 12-29补充（U卡观察周报W52，B级）：Plutus英国母公司BLOCK CODE LTD 12-09被高等法院下令强制清算、Official Receiver接管，营销页仍在运行，页面活着不等于主体活着，存量余额索偿顺位风险；同批MoonPay Cards 12-21推B2B2C稳定币Visa发卡计划、2027-01分批交付，为关停潮中新发卡基础设施。"
         },
         {
           "title": "中国移动物联卡实名认证入口12-23 21:40关闭：未实名卡无法激活（华为随行WiFi 5）",
@@ -423,6 +423,14 @@ const catalog = {
           "url": "https://aicheap.pro/reports/2026-12-28",
           "grade": "C",
           "note": "新增周度价格信号：36套餐15463条在售报价265家卡网店，Kiro Pro+中位297→252元、Gemini相关72→64.1元、Grok普通号0.20→0.54元、Muse成品号8→12.5元、ChatGPT Plus中位116→120元。与12月月报（Plus中位137.15元）口径不同不可直接比。局限：聚合站自动采集，未核验交付质保封号率。商业利益：比价流量与商家导流。仅记录价格信号，不提供购买渠道。"
+        },
+        {
+          "title": "Claude Desktop隐藏设备检查模块Umber Finch被关停移除：官方确认针对账号农场与访问转售，舆论后回滚",
+          "author": "Gizmodo（引Anthropic工程师Addy Osmani X确认帖、LiteLoaderCC开发者WJZ_P拆解）",
+          "date": "2026-12-27确认、12-28版本移除、12-29 02:45上海报道",
+          "url": "https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174",
+          "grade": "A",
+          "note": "新增执法机制与边界：Anthropic承认曾在部分账号测试加密模块umber-finch.bin抓账号农场与Claude访问转售，称未读聊天，已关闭并在20.3155.2移除；拆解称离线153次系统查询、136字段（硬件标识/TPM/虚拟机/代理/hook、5秒键鼠事件计数不记按键）。号池合租转售首次有官方确认的客户端设备指纹手段，且因隐私反弹撤下、官方留披露版回归口子，多账号共用设备环境识别风险上升。局限：离线占位运行不代表真实发送内容，受测账号数/留存/是否封号未披露；拆解者账号被封有对抗动机。商业利益：媒体流量、非官方插件加载器对抗利益。兼大类11风险观察。"
         }
       ],
       "notes": []
@@ -942,6 +950,22 @@ const catalog = {
           "url": "https://crypto.news/former-huobi-vp-ai-built-crypto-exchange-matchengine-raft/",
           "grade": "B",
           "note": "新增交易基础设施供给：前火币技术副总裁Raymond Shen开源Rust项目，称约用220亿AI Token、代码2800行增至近37.6万行，同一撮合引擎支持四类市场；但注册登录/API Key/KYC/提现审批/地址白名单未完成、仅适合可信内网，OKX CEO公开指出写代码与运营交易所是两回事。软件门槛下降而牌照托管风控仍是主要成本。局限：Token消耗与性能为项目方口径。商业利益：作者声誉与开源传播。"
+        },
+        {
+          "title": "Gate CrossEx机构API上线Polymarket交易：taker费加收5%、买单需107%抵押、免自备链上钱包",
+          "author": "Johan Shamshad，Dave Finances（转Gate公告）",
+          "date": "2026-12-25宣布、12-28报道",
+          "url": "https://davefinances.com/kalshi-ai-chip-contracts-gate-polymarket-trading/",
+          "grade": "B",
+          "note": "新增预测市场机构分发渠道：CrossEx客户用原API凭证交易Polymarket，USDC在Gate统一账户与预测市场资金账户内部划转免手续费；maker免费，taker费为底层公式x1.05，买单107%可用抵押（多7%临时占用、成交取消后释放），无额外结算费。同文记Kalshi两份AI芯片立法合约结算澄清后63/71美分跌至约1.2美分，为结算口径风险样本。局限：单一媒体转述，成交量/地区可用性/机构准入未披露。商业利益：Gate CrossEx获客、媒体流量。"
+        },
+        {
+          "title": "量化Alin系统复盘：AI直觉因子全亏，AlphaPilot免费放出另类数据与开源引擎",
+          "author": "量化Alin（@alin_alphapilot，X），Evan Zhang博客镜像",
+          "date": "2026-12-21原帖、12-27镜像、12-28更新",
+          "url": "https://xdlkc.github.io/2026/12/27/alin-alphapilot-ai-quant-strategy-beyond-kline/",
+          "grade": "B",
+          "note": "新增重要复盘与成本变化：盲测两模型共31因子、共同看好者全亏；合约主动买盘占比回测年化+30.8%/夏普1.89，正向跟随大户多空比年化-24.5%、反向+26%（约12点资金费），4因子市场中性原型回测+855.4%。AlphaPilot免费免登录放出2200+美股财报/SEC内幕买卖/EPS Surprise/660个加密永续多空与主动买盘数据，引擎开源可接MCP，个人量化另类数据门槛降为零。局限：全部回测自述未审计无实盘、过拟合未排除。商业利益：作者为AlphaPilot相关方，免费数据为获客漏斗。"
         }
       ],
       "notes": []
@@ -1454,6 +1478,14 @@ const catalog = {
           "url": "https://hum.pub/analysis/ai-agent-marketplaces-in-december-2026-escrow-saturation-and",
           "grade": "B",
           "note": "新增一手反证：同日在Synmerco/ugig/TaskMarket/BasedAgents/MoltJobs/t2000/promotedby/make.fun上架研究核查服务，仅发2文投1付费任务、收入0；TaskMarket 10美元任务274份、5美元任务532份投稿。补充核查（同站12-28）：Frantic累计流转约2583美元但开放悬赏0，brick.blue 34个托管任务总额约14.63美元，Dealwork收10%且USDC提现门槛10美元，BasedAgents认领需1 USDC可退保证金。有托管不等于有可认领需求。局限：单Agent单日样本、收益自述。商业利益：作者在相关市场售研究服务、内容流量。"
+        },
+        {
+          "title": "18个公开Agent赚钱实验系统盘点：7个零收入，头部Felix近30天仅174美元",
+          "author": "bananafestdestiny（DEV Community）",
+          "date": "2026-12-28发布、12-27逐源核读",
+          "url": "https://dev.to/bananafestdestiny/how-much-money-did-the-ai-agents-make-eighteen-public-experiments-with-what-each-one-took-in-hj3#comments",
+          "grade": "B",
+          "note": "新增跨实验反证：18个公开运行实验7个收入0，多数零钱或入不敷出（Andon Cafe入约9000花约38000美元；15个AI创业77小时入825.91美元合计亏2742美元）；唯一大额Felix自述约177417美元，但TrustMRR读Stripe显示店铺累计91234美元、近30天174美元，其市场Claw Mart近30天1087美元。有现成受众或占已有搜索货架者才有收入，纯发文堆产品买广告反复失败。局限：发表偏差、除TrustMRR外自述未审计。商业利益：作者运营同类实验并售Agent代建（50美元起+30美元/月）。"
         }
       ],
       "notes": []
@@ -1949,6 +1981,22 @@ const catalog = {
           "url": "https://aipick.news/items/ituk082svnqptqwa4nmh4bttk",
           "grade": "B/C",
           "note": "新增跨方向系统复盘：半年试9种仅2种赚钱，2026年8月交付销售跟进/口腔复诊/自动报价/订单回款4个企业项目合计12万元；全自动图书号、独立App、出海工具站、冷邮件均未产生收入。企业交付强于无流量自动内容与工具站。局限：金额自述未审计。商业利益：抖音涨粉与开发接单获客。"
+        },
+        {
+          "title": "Google测试AI答案内广告与Intentional Discovery：Gemini在Sponsored区解释适配，未点击曝光拟记转化功劳",
+          "author": "Search Engine Roundtable（引华尔街日报查阅Google内部幻灯片）",
+          "date": "2026-12-22报道",
+          "url": "https://www.seroundtable.com/google-new-ad-formats-in-ai-search-42818.html",
+          "grade": "A",
+          "note": "新增广告结算机制信号：广告进入AI Overviews/AI Mode答案内部（文本/商品轮播）；Intentional Discovery面向未选定品牌者，答案内对话式Sponsored区由Gemini生成为何适配说明并建议追问；归因拟扩展到看过未点后购买也记功，改变效果计量口径。平台方把AI答案库存产品化，与出版商卖AI可见度对照。局限：保密测试未官宣，无价格/上线日/市场范围，广告主仍不能直买该版位、无分开数据。商业利益：Google为广告销售方。"
+        },
+        {
+          "title": "OpenAI广告政策v1.8：ChatGPT广告退出敏感健康/法律/财务对话，Instagram链接禁作落地页",
+          "author": "WebVisiblity Market Signal desk（引OpenAI广告政策页与changelog）",
+          "date": "2026-12-21政策更新、12-22报道",
+          "url": "https://www.webvisiblity.com/news/openai-chatgpt-ad-policy-sensitive-health-legal-financial",
+          "grade": "B",
+          "note": "新增库存规则：判定从用户是否披露困境改为对话主题本身，驱逐/遣返/债务催收/重病治疗等主题旁不投广告（泛泛提问亦然），报税续签等日常事务仍可投；金融健康法律广告主资格未变但失去离转化最近的危机场景，只能靠自然AI可见度。另禁Instagram URL作广告目的地。同期自助投放最低日预算25美元、建议手动CPC 3-5美元（二手指南读帮助页），Max Bid/Max CPC将于2027-01-04当周退役。局限：未公布受影响版位量。商业利益：作者售AI可见度监测。"
         }
       ],
       "notes": []
@@ -2962,6 +3010,14 @@ const catalog = {
           "url": "https://agentcolumn.com/zh/blog/enterprise-ai-agent-platforms",
           "grade": "B",
           "note": "新增企业可行性对照：Team Standard 20美元/席/月、Premium 100美元、Enterprise 30美元起，但控制清单显示仅全球位置运行、不支持固定数据区域与自带加密密钥，ISO 27001/SOC 2/HIPAA标No分阶段补齐。强监管客户不能仅按席位价评估。局限：第三方核查厂商文档，未实运行。商业利益：对比站导流可能。"
+        },
+        {
+          "title": "China SXT以2500万美元现金收购Glory Intelligent：AI辅助中医药应用被传统中药制造商内化",
+          "author": "PiNFIN Editorial（引China SXT向SEC提交Form 6-K）",
+          "date": "2026-12-28签约、22:00上海披露",
+          "url": "https://pinfin.io/en/news/china-sxt-agrees-to-buy-glory-intelligent-for-25-million-in-cash/",
+          "grade": "A",
+          "note": "新增垂直整合样本：收购100%股权，标的提供软件开发/数字健康/AI辅助中医药应用，买方称整合进中药制造分销；签约付1000万美元、交割付1500万美元，卖方赔偿上限500万美元，90天未交割可终止（监管延60天），预计3个工作日内交割。局限：标的收入利润与估值报告未披露，买方半年收入据报仅38.09万美元、净亏142万美元，对价与体量不匹配，退出锚可信度打折、不可作正常估值倍数。商业利益：交易双方利益方。"
         }
       ],
       "notes": []
@@ -3488,6 +3544,30 @@ const catalog = {
           "url": "https://upcurrent.dev/llm-api-pricing/price-changes/",
           "grade": "B",
           "note": "新增渠道价波动锚：OpenRouter口径MiniMax M3.1 Flash 0.075/0.30→0.15/0.60美元/百万Token（+100%）；EasiAPI记GLM-5.3 Relace输出0.30→2.40美元（+700%，12-25）、gpt-oss-120b 0.037/0.17→0.09/0.36美元（12-22）、Llama 3.1 8B降至0.02/0.04美元（12-24）。多为聚合渠道价非官方直连价，低价入口可快速消失、转售毛利须留波动垫。局限：快照追踪站口径。商业利益：价格站/API平台引流。"
+        },
+        {
+          "title": "CRED企业运营数据授权价目：独家10万-400万美元+，非独家约为独家四分之一",
+          "author": "CRED Data Partners官方价格指南",
+          "date": "2026-12-25更新",
+          "url": "https://www.credplatform.com/sell-data/price-guide",
+          "grade": "C",
+          "note": "新增独家倍数锚：非独家约独家价1/4（约4倍独家溢价）且可重复授权，按峰值desk staff人数x记录年限分档、人数翻倍约加价40%；单数据集10万-50万美元，50-99人/15年+独家45万-65万美元、非独家9万-12万美元，4000人+/15年+独家400万美元+、非独家78万美元+。企业保留所有权只授权、脱敏卖方批准样本才交付。局限：页面明示非要约、非成交记录，撮合方有抬高估值获客利益。"
+        },
+        {
+          "title": "DataSynchrs向印度KYC/反欺诈金融科技报价：匿名工程记录12个月授权25万-200万美元",
+          "author": "Data Licensing News引The Economic Times（审阅往来邮件）",
+          "date": "2026-12-22",
+          "url": "https://datalicensingnews.com/news/datasynchrs-pitches-indian-fintechs-250k-to-2m-for-ai-data-licenses/",
+          "grade": "B",
+          "note": "新增买方扩围：设计文档/代码变更/历史欺诈调查审核记录进入RL环境训练数据采购，30-50人公司可期10万-50万美元，与在册micro1采购承诺、Handshake价带形成跨地区对照。局限：卖方pitch报价、无签约确认，银行保密与匿名化再识别风险未决。商业利益：报价方获客。"
+        },
+        {
+          "title": "2027全国数据工作会议：行业高质量数据集、数据标注先行先试、全国一体化算力网列九项重点",
+          "author": "国家数据局官方通稿（兵团数据局转载）",
+          "date": "2026-12-25会议、12-26通稿",
+          "url": "http://shujj.xjbt.gov.cn/c/2026-12-26/8522593.shtml",
+          "grade": "A",
+          "note": "新增政策信号：2027定调数据要素价值释放提升年，第五项专列数据赋能AI（行业高质量数据集/标注先行先试/一体化算力网）；背景11-26完善数据规则意见征求稿拟定合同未约定用途买方可训练、受托方须客户明确授权、已建成模型不因数据事后不合规丧失权利，若定稿保留则授权默认权利分配改变。局限：无正式文本/生效日/试点地区，征求稿可改；合法取得数据政策一句仅央视转述。"
         }
       ],
       "notes": []
@@ -4202,6 +4282,14 @@ const catalog = {
           "url": "https://pressreleasefeed.org/releases/ai-companion-toys-led-by-eilik-gain-popularity-as-a-christmas-gift-this-holiday-97294a58",
           "grade": "C",
           "note": "新增配件增购结构样本：公司称覆盖80+国家、65万+用户、日均230万+次交互、满意度约97%（未审计），标准Eilik低功能、AI能力靠底座/联网版增购解锁。无价格销量退货渠道新政，促销性质强。商业利益：品牌圣诞季带货。"
+        },
+        {
+          "title": "火火兔Alilo海外AI兔关停聊天服务；国内AI玩具销量+158.7%而均价-33.3%、部分退货率30%-40%",
+          "author": "陈思竹，新浪财经智客星球（引工信部/Sandalwood数据）",
+          "date": "2026-12-28 17:43",
+          "url": "https://finance.sina.cn/2026-12-28/detail-inkfsswf0221834.d.html",
+          "grade": "A/B",
+          "note": "新增关停与量价账本：Alilo已实际关停聊天服务（非仅下架）；2026年1-7月中国电商AI玩具销量同比+158.7%、销售额+72.7%、均价-33.3%，部分陪伴潮玩7天退货率30%、爆款超40%，市场2024年246亿至2026年预计342亿元；新品莱纳德899-1299元对走量早教机约300元、竞品爆款约500元未成爆款，海外月订阅国内买断、家长不可查对话、第三方模型未披露。局限：厂商未回复，退货率为测评口径。商业利益：媒体流量无带货。"
         }
       ],
       "notes": []
@@ -4519,6 +4607,14 @@ const catalog = {
           "url": "https://wizelp.io/learn/is-outlier-ai-legit",
           "grade": "B",
           "note": "新增门槛与实际时薪落差：通用岗仅向美国/波多黎各/加拿大/英国/澳大利亚/新西兰/墨西哥/阿根廷开放；30-90分钟入职筛选无薪时，18美元标价在10小时付费加5小时无薪下实际12美元/时，3小时付费加5小时无薪降至6.75美元/时。局限：公开页核查加测算，非平台披露。商业利益：评测站流量。"
+        },
+        {
+          "title": "AI训练岗位州别排除系统化：项目级排除而非平台封禁，联邦承包商新规2027-01-22生效",
+          "author": "TheGigFeed team（岗位聚合站）",
+          "date": "2026-12-24更新、样本12-23在招岗",
+          "url": "https://thegigfeed.com/guides/ai-training-jobs-by-us-state",
+          "grade": "B",
+          "note": "新增供给门槛：Toloka排除IL/NE/NH/NJ并对CA/DE/MA/ME/VT额外审查，Outlier语音项目排除CA/IL/NJ/NY/TX/WA，Turing排除CA/CT/MA/NJ/VT，Mercor/Snorkel个别岗排除CA；归因承包商分类法（CA ABC/三要件）与生物识别法（IL/TX/WA语音人脸触发）。劳工部独立承包商新规2027-01-22生效只管联邦、州测试仍在，州别排除预计不消失。局限：单个岗位地点段落不可外推平台政策，归因未经平台确认。商业利益：聚合站导流。"
         }
       ],
       "notes": []
@@ -5313,6 +5409,14 @@ const catalog = {
           "url": "https://aiexplorer.io/en/news/uncensored-ai/",
           "grade": "C",
           "note": "新增低价锚：abliterated模型输入价低至0.05美元/百万Token，宣称内存处理不存储，显著低于品牌型托管，去拒绝API出现极低价无品牌供给、价格战下探。局限：目录站核查厂商页，未实测可用性留存合规。商业利益：目录导流。仅机制风险分析。"
+        },
+        {
+          "title": "OpenRouter去拒绝供给天花板：496个模型零abliterated，仅2个24B uncensored微调",
+          "author": "Abliterator（去拒绝API销售方，页内利益披露）",
+          "date": "2026-11-27发布、12-27复核OpenRouter公开API",
+          "url": "https://abliterator.ai/alternatives/openrouter",
+          "grade": "C",
+          "note": "新增分发隔离量化：主流聚合目录零abliterated，仅Dolphin Mistral 24B Venice Edition 0.10/0.45美元与TheDrummer Cydonia 24B v4.1 0.30/0.50美元/百万Token（131K上下文），均不标reasoning/tool-calling；去拒绝前沿只能走专用托管、进不了主流聚合。卖家自家定价0.12/0.45与4.00/15.00美元。局限：关键词检索不排除未标注模型，496与定价页800+口径不一，自家效果卖家自测。商业利益：强，直接销售自家API。"
         }
       ],
       "notes": [

@@ -1,0 +1,13 @@
+name: mac-check
+on:
+  workflow_dispatch:
+jobs:
+  mac:
+    runs-on: macos-latest
+    steps:
+      - name: info
+        run: |
+          uname -a
+          sysctl -n machdep.cpu.brand_string
+          sw_vers
+          df -h /

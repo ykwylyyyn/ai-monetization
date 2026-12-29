@@ -1,0 +1,17 @@
+name: mac-info
+on:
+  workflow_dispatch:
+jobs:
+  info:
+    runs-on: macos-latest
+    steps:
+      - name: env
+        run: |
+          sw_vers -productVersion
+          sysctl -n hw.memsize
+          sysctl -n hw.ncpu
+          python3 --version || true
+          node -v || true
+          which brew || true
+          brew --version || true
+          curl -s -o /dev/null -w '%{http_code}' https://api.github.com || true

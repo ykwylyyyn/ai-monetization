@@ -439,6 +439,22 @@ const catalog = {
           "url": "https://aimodeldb.com/news/2026-12-antigravity-year-end-gemini-quota-reset",
           "grade": "A/B",
           "note": "新增轮次：Antigravity继12-24后4天内第二次全用户Gemini额度重置、周刷新不变，称年末最后一推；同日Codex负责人预告圣诞以来第4天重置、12-29 08:00上海前落地（来源https://sysnote.net/news/openai-s-tibo-promises-a-fourth-holiday-codex-usage-limit-reset-by-4pm-pst-on-de ，落地未见官方确认）。机制与在册全局重置相同，变化在连续频次，短期额度稀缺溢价与转售/中转需求被官方重置对冲。局限：重置量、档位与5小时/周限额是否双清未公布。商业利益：厂商留存获客。"
+        },
+        {
+          "title": "速捷卡BiyaPay新卡段被下架：AI订阅退款投诉传导至BIN级清零注销",
+          "author": "羊毛资讯转引X用户niaoshu",
+          "date": "2026-12-28发布",
+          "url": "https://news.linkeverythingy.com/deals/deals-2026-12-28-1837",
+          "grade": "C",
+          "note": "新增传导机制：大量账号订阅AI用完额度再退款，卡段遭AI公司投诉，卡商对新申请卡段一刀切下架、余额清零并注销、本周集中退款，老卡不受影响。区别于泛U卡关停，这是退款滥用外部性反噬发卡BIN、波及正常持卡人的具体案例，代充/退款灰产成本向渠道方转移。局限：单源转引X帖，无BiyaPay官方公告，归因未证实。商业利益：资讯站引流。"
+        },
+        {
+          "title": "HutaoCards胡桃卡分阶段停运：2027-01-01停法币充值、02-28平台关闭",
+          "author": "Kaka Card竞品博客转述胡桃公告",
+          "date": "2026-12-28发布",
+          "url": "https://kakacard.vccbus.com/hutao-shutdown-kakacard",
+          "grade": "C",
+          "note": "新增渠道关闭时间表：即日停新注册/新开卡与未实名认证，2027-01-01停现有用户法币充值（余额可消费或注销退款），2027-02-01注销所有卡片并停加密货币充值，2027-02-28平台关闭停提现；原因为合作方无法稳定提供发卡与充值。局限：竞品转述加公告截图，未核官方原文。商业利益：强，竞品借停运招揽用户并推广自家BIN，不采其替代推荐。"
         }
       ],
       "notes": []
@@ -982,6 +998,14 @@ const catalog = {
           "url": "https://quantotter.com/articles/binance-france-ends-account-withdrawals-early-on-december-28-0699018f/",
           "grade": "B",
           "note": "新增渠道关闭：因未获欧盟MiCA牌照退出法国，欧元SEPA出金12-4停、12-26起自动转USDC、维护费提前至12-22收取（0.025%或最低10 USDC，小余额实际费率更高）、普通加密提币截止提前至12-28 23:59 UTC、12-31关户，关户后资产追回流程未公布。区别于单所停运，这是牌照驱动的欧盟多国合规退出加余额扣费，欧洲量化/套利venue收缩。局限：未见Binance一手公告全文。商业利益：媒体引流。"
+        },
+        {
+          "title": "x402 Autonomous Agent α版：Claude自主微支付购数据交易、收益反哺成本",
+          "author": "x402 Inc.经PR TIMES发布、AI.info报道",
+          "date": "2026-12-28宣布、12-27已运行",
+          "url": "https://ai.info/news/x402-claude-autonomous-trading-alpha",
+          "grade": "B",
+          "note": "新增闭环机制：自有资金内部alpha、非代客理财未决定产品化，Base与Solana每3小时一轮，以稳定币按需购买Nansen钱包资金流与EDINET402披露数据（0.01-0.05美元/请求、CoinGecko数据0.005美元/次），Claude决策买0或1个代币且理由数字须与所购数据一致才执行，闲置USDC存Morpho金库，目标利润/利息覆盖数据与推理成本；下一阶段子Agent各持独立钱包限额。12-27一轮买入17美元cbBTC。局限：收益未审计、样本极小。商业利益：公司品牌与x402生态推广。"
         }
       ],
       "notes": []
@@ -1518,6 +1542,14 @@ const catalog = {
           "url": "http://enghyu.com/en/ax/4692-lusor-v0711-real-phone-agents/",
           "grade": "B",
           "note": "新增收费单位：MIT根/CLI/SDK开源让编码Agent操作真iPhone/Android，本地Android免费免账号，云Android 40美元/台/月、云iPhone 80美元/月（年付65美元/月），12-29仓库约2476 star。开源产品化从卖席位/Token扩展到开源控制层加真机设备托管。局限：无收入/付费用户数据，云真机可用性与平台合规未独立验证。商业利益：项目方卖托管设备。"
+        },
+        {
+          "title": "AI与独立开发周度真实收入榜2026-W52：独立梯队MRR中位2900美元、Agent中位9300美元",
+          "author": "AI Founder Radar聚合周报",
+          "date": "2026-12-28更新（12-21至12-27）",
+          "url": "https://radar.aibuildon.com/zh/reports/weekly-revenue",
+          "grade": "B/C",
+          "note": "新增可行性基准：141个营收信号、75个披露美元案例；独立梯队60个（5万美元以下）MRR中位数2900美元、榜首4.3万美元/月；Micro-SaaS 57例数量第一，AI Agents 11例中位MRR 9300美元居首；Micro-SaaS卖站估值中位数2.5倍ARR、净利率中位数70%（13/30例）。区别于单个晒收益帖，提供带中位数与估值倍数的收入分布锚。局限：第三方核验自称76%，其余创始人自述未审计。商业利益：数据站引流订阅。"
         }
       ],
       "notes": []
@@ -2595,6 +2627,22 @@ const catalog = {
           "url": "https://www.tktoc.com/kuaixun/82939.html",
           "grade": "C",
           "note": "新增两项小额成本信号：TikTok英国站自发货包裹费含税、送达后收、生效日未公布；Lazada印尼即时达/当日达12-23起每单加收2700-8600印尼盾，TikTok美国TSP佣金12-14起平台代扣。局限：单源汇总、无生效日，待官方复核。商业利益：导航/资讯站流量。"
+        },
+        {
+          "title": "巴西消费税改革征收推迟至2027-03-01：CBS/IBS一至二月仅测试列示不缴",
+          "author": "Felsberg律所/KPMG解读联邦最高法院裁定与税务机关联合通知",
+          "date": "2026-12-28更新",
+          "url": "https://www.felsberg.com.br/en/brazil-tax-reform-postponement-march-2027/",
+          "grade": "A/B",
+          "note": "新增费率节点变化：2027-01-01至02-28维持旧税制PIS/COFINS/IPI/ICMS/ISS，CBS（2027年有效税率10.4%）、IBS过渡档0.1%与选择性税改至2027-03-01起征且不可再延；1-2月发票仍须列示CBS/IBS但仅测试不缴，2027全年为适应期。改变拉美站2027年一季度结算与开票口径，推迟本身即实质变化。局限：经律所解读，非税务机关原文直读。商业利益：律所咨询简报。"
+        },
+        {
+          "title": "Wildberries 2027-01-14自动促销搜索加权25%-35%按参与比例分档",
+          "author": "锦品出海glosellers转述俄罗斯电商媒体",
+          "date": "2026-12-28公布、活动2027-01-14至02-03",
+          "url": "https://glosellers.com/newsflash/90278",
+          "grade": "C",
+          "note": "新增流量分配轮次：符合条件商品自动加入促销并应用折扣，参与商品搜索/目录基础加权25%，参与比例超50%升至30%、超70%升至35%；卖家可预设最低价、排除规格，开始后可改价取消。属常规促销机制而非机制创新，列观察。局限：二手转述无官方页直达，另一俄语源冬季促销35%档门槛为超80%，两轮口径不同须以卖家后台为准；加权为展示支持非流量承诺。商业利益：跨境服务平台引流。"
         }
       ],
       "notes": []
@@ -3608,6 +3656,38 @@ const catalog = {
           "url": "https://www.ithome.com/1/048/720.htm",
           "grade": "A",
           "note": "新增成本结算：模型调用补贴不超过实际支付50%、最高500万元，智算租赁OPC不超过50%最高25万元、其他不超过30%最高500万元；覆盖2026-07-01至10-31已发生费用，预付未消耗与折扣返利不计，费用须达1万元、模型须网信办备案，12-28至2027-01-10登记后审计公示拨付，每年原则只申一类。区别于上海OPC平台内词元额度，这是对自有模型调用账单事后按比例报销，压低API聚合/自建推理净成本。局限：南京一地、实际兑付率未公布。商业利益：媒体流量，地方招商。"
+        },
+        {
+          "title": "Axe Compute提前支付收购尾款加安装费6500万美元换10MW GPU集群扩建",
+          "author": "Jonny Reck/Incretium Compute Capital",
+          "date": "2026-12-24期刊、订单12-21与12-28披露",
+          "url": "https://news.incretium.com/archive/compute-capital-2026-12-24",
+          "grade": "B",
+          "note": "新增融资结构：把GPUaaS收购递延对价4000万美元提前支付作数据中心建设资金，另付安装费2500万美元，合计6500万美元10个工作日内支付，安装费设延期取消与按比例退款；10MW扩建称无需新增贷款或增发，5年合同约1.27亿美元、满负荷基础租金约1.02亿美元，首笔经常性租金预计2027年三季度。区别于普通长租预付比例，是收购尾款加速加可退安装费。局限：引GlobeNewswire协议拆分，非SEC原文直读。商业利益：付费基础设施研究。"
+        },
+        {
+          "title": "TeraWulf为Anthropic园区完成52.5亿美元项目债：租户分担1.6875个百分点票息",
+          "author": "GPTOnline Editorial Team引SEC Form 8-K与公司公告",
+          "date": "2026-12-28交割",
+          "url": "https://gptonline.ai/terawulf-5-25-billion-notes-close-anthropic-campus/",
+          "grade": "A/B",
+          "note": "新增项目融资模板：单租户AI园区以项目公司发高级担保票据52.5亿美元、发行价面值97.5%、票息10.25%、2031-12-15到期，3栋建筑20年租约；母公司不担保债券只提供完工担保，Anthropic承担1.6875个百分点票息、TeraWulf承担8.5625个百分点，完工前不摊还本金。形成长租加票息分担加完工担保的风险隔离结构。局限：二手核实SEC文件。商业利益：未见交易相关披露。"
+        },
+        {
+          "title": "SourceX企业记录授权一次性买断永久权利：推荐人首单可得5.5万美元",
+          "author": "Talika Signal逐条读SourceX条款",
+          "date": "2026-12-25、条款2026-12-20更新",
+          "url": "https://talooka.blolabel.ai/signal/sourcex-supplier-terms-business-data-ai-training-perpetual-license-indemnity-reidentification-2026",
+          "grade": "B",
+          "note": "新增买家结算与风险转移：通常一次付费无版税，去标识数据集归SourceX永久不可撤销使用与转授权，供应商承担同意合法性、监管与再识别风险，模型无需反训练；50-99名员工企业示例估值15万-60.5万美元，审查最长30天、closing后开票60天内付款；首单10万美元时推荐人另得5.5万美元。区别于泛数据授权价带，新增永久权利与异常高推荐分成。局限：签约55余份为公司自述未核实。商业利益：Talika与SourceX直接竞争，解读有立场。"
+        },
+        {
+          "title": "micro1数据授权牌价上调并单列Agent轨迹100万-200万美元/年",
+          "author": "BlackSig Systems复读micro1官方项目页",
+          "date": "2026-12-27复读",
+          "url": "https://blacksigsystems.com/resources/data-licensing/is-micro1-legit",
+          "grade": "B",
+          "note": "新增同买家可比涨价：合格企业数据10万-50万美元，大规模运营数据由50万-200万美元升至50万-300万美元，高度独特数据由200万美元以上升至300万美元以上，新增Agent trajectories单独按年授权100万-200万美元/年；门槛30名以上全职员工、多年多系统记录，审查最长30天、接受后30天内全额付款。局限：牌价为上限非成交价，11月估算器曾仅给约5万-9.3万美元低于牌价下限。商业利益：数据授权咨询获客。"
         }
       ],
       "notes": []
@@ -3917,6 +3997,14 @@ const catalog = {
           "url": "https://news.bgov.com/artificial-intelligence/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value",
           "grade": "B",
           "note": "新增资本信号：5Y Capital领投约3000万美元、Makers Fund跟投，旧股东含阿里/百度/经纬中国，付费解锁故事与角色；在册仅记其10-22离美国App Store、渠道可行性下降，现显示离店后仍获大额融资，资本面与渠道面背离。局限：金额估值均为匿名源未审计，收入留存未披露，不改变定价/结算/合规机制。商业利益：投资方估值叙事、媒体流量。"
+        },
+        {
+          "title": "AI Concierge迪拜上线：一篮子一次付款加嵌入Claude/ChatGPT分发",
+          "author": "UAE Industry Insider引TradeArabia",
+          "date": "2026-12-26推出、12-28发表",
+          "url": "https://www.uaeindustryinsider.com/insights/ai-concierge-dubai-travel-platform-launch-web-ios-android",
+          "grade": "C",
+          "note": "新增旅行消费样本：对话规划后机票酒店接送活动eSIM同一购物篮一次结账，称可在Claude与ChatGPT内使用，自筹资金先在GCC获客再计划企业差旅版；公司称覆盖750多家航司、200多万家酒店、注册用户3000多、约80%付费用户在GCC。区别于陪伴融资，是跨品类单次结算加大模型助手分发。局限：公司数据未审计，比大型OTA低至30%为公司说法。商业利益：公司获客宣传，站点有付费发布入口。"
         }
       ],
       "notes": []
@@ -4338,6 +4426,22 @@ const catalog = {
           "url": "https://finance.sina.cn/2026-12-28/detail-inkfsswf0221834.d.html",
           "grade": "A/B",
           "note": "新增关停与量价账本：Alilo已实际关停聊天服务（非仅下架）；2026年1-7月中国电商AI玩具销量同比+158.7%、销售额+72.7%、均价-33.3%，部分陪伴潮玩7天退货率30%、爆款超40%，市场2024年246亿至2026年预计342亿元；新品莱纳德899-1299元对走量早教机约300元、竞品爆款约500元未成爆款，海外月订阅国内买断、家长不可查对话、第三方模型未披露。局限：厂商未回复，退货率为测评口径。商业利益：媒体流量无带货。"
+        },
+        {
+          "title": "智元NORA 12-29首秀具身偶像概念版：商用版预计2027年、无售价租赁价",
+          "author": "IT之家发布会汇总",
+          "date": "2026-12-29发布",
+          "url": "https://www.ithome.com/1/049/102.htm",
+          "grade": "B",
+          "note": "新增品类信号：超拟人人形从工业接待转向代言主持导购导览与粉丝见面会，首发WITA-Omni全模态端到端模型，174cm/49kg、21自由度灵巧手、29个脸部自由度、响应小于200ms，已在珠海办见面会、2027年2月计划上海成都。当前仅概念版未公布售价租赁价订单，不能与在册机器人租赁价混同。局限：性能为厂商口径。商业利益：新品发布与品牌合作招募。"
+        },
+        {
+          "title": "Emotiv加Donut宣布CES脑控人形演示：头戴1599美元加软件年费、机器人未定价",
+          "author": "Eric Wilkinson/Robots for Real核对两家新闻稿",
+          "date": "公司公告2026-12-28、分析12-29",
+          "url": "https://www.robotsforreal.com/zh/stories/2026-12-29-emotiv-donut-brain-controlled-humanoid-ces/",
+          "grade": "B",
+          "note": "新增捆绑入口：以可训练脑电模式控制人形前进后退抓取，目标先工地后卧床人群，CES演示定于2027-01-06与01-07；EPOC X售价1599美元含一年研究软件、续费588美元/年，Insight 499美元，脑控版cinnamon 2未发售无价格日期。区别于普通机器人租赁，是BCI头戴硬件加软件年费与人形捆绑。局限：演示未发生，无准确率延迟数据；普通版Donut月租两口径不一致。商业利益：两家CES预热。"
         }
       ],
       "notes": []
@@ -4663,6 +4767,14 @@ const catalog = {
           "url": "https://thegigfeed.com/guides/ai-training-jobs-by-us-state",
           "grade": "B",
           "note": "新增供给门槛：Toloka排除IL/NE/NH/NJ并对CA/DE/MA/ME/VT额外审查，Outlier语音项目排除CA/IL/NJ/NY/TX/WA，Turing排除CA/CT/MA/NJ/VT，Mercor/Snorkel个别岗排除CA；归因承包商分类法（CA ABC/三要件）与生物识别法（IL/TX/WA语音人脸触发）。劳工部独立承包商新规2027-01-22生效只管联邦、州测试仍在，州别排除预计不消失。局限：单个岗位地点段落不可外推平台政策，归因未经平台确认。商业利益：聚合站导流。"
+        },
+        {
+          "title": "医疗专家RLHF五平台时薪与结算快照：医生岗110-300美元/时、拒稿与周上限压低实际时薪",
+          "author": "Health Data Economy目录汇总",
+          "date": "截至2026-12-28、岗位快照12-27",
+          "url": "http://healthdataeconomy.com/guides/mercor-vs-handshake-bio-ai",
+          "grade": "B",
+          "note": "新增供给侧价锚：目录估计Mercor 120-300+、Medcase 100-250+、Alignerr 60-200+、Handshake AI 60-180+、Outlier 50-200+美元/小时，12-27医生岗快照Mercor 110-250、Handshake AI 130-300美元/小时；Mercor小时制周三结算、交付制验收后下一周期，Outlier周二周结，Alignerr申诉失败停用账户可能不付款。拒稿、周上限与验收显著改变实际时薪。局限：目录区间为估计非平台报价。商业利益：垂直目录站导流。"
         }
       ],
       "notes": []

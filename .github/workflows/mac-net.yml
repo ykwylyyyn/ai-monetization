@@ -1,0 +1,11 @@
+name: mac-net
+on:
+  workflow_dispatch:
+jobs:
+  net:
+    runs-on: macos-latest
+    steps:
+      - name: probe
+        run: |
+          curl -s https://ipinfo.io/json | head -c 300; echo
+          for u in https://build.nvidia.com https://www.databricks.com https://huggingface.co https://app.beta.photon.codes; do echo -n " -> "; curl -s -o /dev/null -w '%{http_code}\n' --max-time 15 "" || true; done

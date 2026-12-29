@@ -431,6 +431,14 @@ const catalog = {
           "url": "https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174",
           "grade": "A",
           "note": "新增执法机制与边界：Anthropic承认曾在部分账号测试加密模块umber-finch.bin抓账号农场与Claude访问转售，称未读聊天，已关闭并在20.3155.2移除；拆解称离线153次系统查询、136字段（硬件标识/TPM/虚拟机/代理/hook、5秒键鼠事件计数不记按键）。号池合租转售首次有官方确认的客户端设备指纹手段，且因隐私反弹撤下、官方留披露版回归口子，多账号共用设备环境识别风险上升。局限：离线占位运行不代表真实发送内容，受测账号数/留存/是否封号未披露；拆解者账号被封有对抗动机。商业利益：媒体流量、非官方插件加载器对抗利益。兼大类11风险观察。"
+        },
+        {
+          "title": "Antigravity年末再重置全用户Gemini额度、Codex假期第四次重置预告",
+          "author": "Varun Mohan/Thibault Sottiaux（X官方账号，经台账转录）",
+          "date": "2026-12-29上海宣布",
+          "url": "https://aimodeldb.com/news/2026-12-antigravity-year-end-gemini-quota-reset",
+          "grade": "A/B",
+          "note": "新增轮次：Antigravity继12-24后4天内第二次全用户Gemini额度重置、周刷新不变，称年末最后一推；同日Codex负责人预告圣诞以来第4天重置、12-29 08:00上海前落地（来源https://sysnote.net/news/openai-s-tibo-promises-a-fourth-holiday-codex-usage-limit-reset-by-4pm-pst-on-de ，落地未见官方确认）。机制与在册全局重置相同，变化在连续频次，短期额度稀缺溢价与转售/中转需求被官方重置对冲。局限：重置量、档位与5小时/周限额是否双清未公布。商业利益：厂商留存获客。"
         }
       ],
       "notes": []
@@ -966,6 +974,14 @@ const catalog = {
           "url": "https://xdlkc.github.io/2026/12/27/alin-alphapilot-ai-quant-strategy-beyond-kline/",
           "grade": "B",
           "note": "新增重要复盘与成本变化：盲测两模型共31因子、共同看好者全亏；合约主动买盘占比回测年化+30.8%/夏普1.89，正向跟随大户多空比年化-24.5%、反向+26%（约12点资金费），4因子市场中性原型回测+855.4%。AlphaPilot免费免登录放出2200+美股财报/SEC内幕买卖/EPS Surprise/660个加密永续多空与主动买盘数据，引擎开源可接MCP，个人量化另类数据门槛降为零。局限：全部回测自述未审计无实盘、过拟合未排除。商业利益：作者为AlphaPilot相关方，免费数据为获客漏斗。"
+        },
+        {
+          "title": "Binance法国站普通提币提前截止、12-31关户，余额维护费已提前收取",
+          "author": "Clara Lindner/quantotter引Presse-citron客户通知与Coinhouse确认",
+          "date": "2026-12-28报道、12-29上海提币截止",
+          "url": "https://quantotter.com/articles/binance-france-ends-account-withdrawals-early-on-december-28-0699018f/",
+          "grade": "B",
+          "note": "新增渠道关闭：因未获欧盟MiCA牌照退出法国，欧元SEPA出金12-4停、12-26起自动转USDC、维护费提前至12-22收取（0.025%或最低10 USDC，小余额实际费率更高）、普通加密提币截止提前至12-28 23:59 UTC、12-31关户，关户后资产追回流程未公布。区别于单所停运，这是牌照驱动的欧盟多国合规退出加余额扣费，欧洲量化/套利venue收缩。局限：未见Binance一手公告全文。商业利益：媒体引流。"
         }
       ],
       "notes": []
@@ -1486,6 +1502,22 @@ const catalog = {
           "url": "https://dev.to/bananafestdestiny/how-much-money-did-the-ai-agents-make-eighteen-public-experiments-with-what-each-one-took-in-hj3#comments",
           "grade": "B",
           "note": "新增跨实验反证：18个公开运行实验7个收入0，多数零钱或入不敷出（Andon Cafe入约9000花约38000美元；15个AI创业77小时入825.91美元合计亏2742美元）；唯一大额Felix自述约177417美元，但TrustMRR读Stripe显示店铺累计91234美元、近30天174美元，其市场Claw Mart近30天1087美元。有现成受众或占已有搜索货架者才有收入，纯发文堆产品买广告反复失败。局限：发表偏差、除TrustMRR外自述未审计。商业利益：作者运营同类实验并售Agent代建（50美元起+30美元/月）。"
+        },
+        {
+          "title": "Andika BYOK编码Agent按Agent天预付、仅加密货币付款",
+          "author": "enghyu.com评测（读官方定价页）/Hacker News、Product Hunt",
+          "date": "2026-12-27上线、12-28核价",
+          "url": "https://enghyu.com/en/ax/4681-andika-byok-coding-agent-pricing/",
+          "grade": "C",
+          "note": "新增计费锚：不卖模型不收席位订阅，7天免费后按Agent天预付、仅加密货币一次性付款、无自动续费，用户自带云/本地模型Key付Token费，试用期充值覆盖剩余免费天。区别于席位订阅与Token加价中转，执行层按天加BYOK、模型成本外置。局限：定价口径冲突（一源15美元/30天、164.25美元/年，另一源10美元/30天、96美元/年），须以官方页复核；沙箱未文档化、无用户量。商业利益：厂商自售执行层，评测站引流。"
+        },
+        {
+          "title": "Lusor开源真机控制层加云手机托管：云Android 40美元/台/月、云iPhone 80美元/月",
+          "author": "enghyu.com（读仓库与文档）/GitHub lusor-ai/lusor",
+          "date": "v0.7.11于2026-12-28发布",
+          "url": "http://enghyu.com/en/ax/4692-lusor-v0711-real-phone-agents/",
+          "grade": "B",
+          "note": "新增收费单位：MIT根/CLI/SDK开源让编码Agent操作真iPhone/Android，本地Android免费免账号，云Android 40美元/台/月、云iPhone 80美元/月（年付65美元/月），12-29仓库约2476 star。开源产品化从卖席位/Token扩展到开源控制层加真机设备托管。局限：无收入/付费用户数据，云真机可用性与平台合规未独立验证。商业利益：项目方卖托管设备。"
         }
       ],
       "notes": []
@@ -3367,7 +3399,7 @@ const catalog = {
           "date": "2026-12-20至12-24",
           "url": "https://www.wvlt.tv/2026/12/25/trump-says-he-will-sign-bill-curbing-chinas-access-advanced-us-computing-chips/",
           "grade": "A/B",
-          "note": "新增供给管制成文法信号：Export Controls Modernization Act of 2026参议院一致同意、众议院331比0通过，将先进AI芯片对华等限制写入成文法，受管制出口须商务部许可并通知国会、要求防走私功能，部分报道称Blackwell级禁令至少18个月；截至12-25尚未宣布签署。抬高算力供给与转售合规门槛。商业利益：无直接销售利益。"
+          "note": "新增供给管制成文法信号：Export Controls Modernization Act of 2026参议院一致同意、众议院331比0通过，将先进AI芯片对华等限制写入成文法，受管制出口须商务部许可并通知国会、要求防走私功能，部分报道称Blackwell级禁令至少18个月；截至12-25尚未宣布签署。抬高算力供给与转售合规门槛。商业利益：无直接销售利益。 2026-12-28更新（Hindu BusinessLine，A级）：总统称不签不否决，Export Controls Modernization Act of 2026约2027-01-01无签名成法，最先进芯片含Blackwell对华等禁出口至少18个月并须位置验证等防转运，实施细则未出。来源https://www.thehindubusinessline.com/info-tech/trump-says-he-wont-sign-chips-export-control-bill-but-it-will-become-law-without-him/article71863810.ece"
         },
         {
           "title": "BIS远程访问先进半导体规则已生效：超1200万aggregate TPP须许可",
@@ -3568,6 +3600,14 @@ const catalog = {
           "url": "http://shujj.xjbt.gov.cn/c/2026-12-26/8522593.shtml",
           "grade": "A",
           "note": "新增政策信号：2027定调数据要素价值释放提升年，第五项专列数据赋能AI（行业高质量数据集/标注先行先试/一体化算力网）；背景11-26完善数据规则意见征求稿拟定合同未约定用途买方可训练、受托方须客户明确授权、已建成模型不因数据事后不合规丧失权利，若定稿保留则授权默认权利分配改变。局限：无正式文本/生效日/试点地区，征求稿可改；合法取得数据政策一句仅央视转述。"
+        },
+        {
+          "title": "南京首批词元券兑付启动：模型调用补贴最高50%、单个主体最高500万元",
+          "author": "IT之家引南京市工信局/财政局通知",
+          "date": "2026-12-28发布",
+          "url": "https://www.ithome.com/1/048/720.htm",
+          "grade": "A",
+          "note": "新增成本结算：模型调用补贴不超过实际支付50%、最高500万元，智算租赁OPC不超过50%最高25万元、其他不超过30%最高500万元；覆盖2026-07-01至10-31已发生费用，预付未消耗与折扣返利不计，费用须达1万元、模型须网信办备案，12-28至2027-01-10登记后审计公示拨付，每年原则只申一类。区别于上海OPC平台内词元额度，这是对自有模型调用账单事后按比例报销，压低API聚合/自建推理净成本。局限：南京一地、实际兑付率未公布。商业利益：媒体流量，地方招商。"
         }
       ],
       "notes": []
@@ -3869,6 +3909,14 @@ const catalog = {
           "url": "https://promptworkhq.com/blog/ai-language-learning-apps-pricing-december-2026-duolingo-babbel-rosetta-stone-speak-memrise-pimsleur/",
           "grade": "B",
           "note": "新增语言分支价格锚现状：五家年价跨度2.7倍，Duolingo Super约80-120美元且Max并入Super已在册；AI口语练习未形成独立溢价带，仍按传统订阅年价竞争。局限：单站核价。商业利益：内容站流量。"
+        },
+        {
+          "title": "Tipsy Chat离美国App Store后估值逾10亿美元、传新融资约3000万美元",
+          "author": "Bloomberg Law（彭博转述匿名知情人士）",
+          "date": "2026-12-29报道",
+          "url": "https://news.bgov.com/artificial-intelligence/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value",
+          "grade": "B",
+          "note": "新增资本信号：5Y Capital领投约3000万美元、Makers Fund跟投，旧股东含阿里/百度/经纬中国，付费解锁故事与角色；在册仅记其10-22离美国App Store、渠道可行性下降，现显示离店后仍获大额融资，资本面与渠道面背离。局限：金额估值均为匿名源未审计，收入留存未披露，不改变定价/结算/合规机制。商业利益：投资方估值叙事、媒体流量。"
         }
       ],
       "notes": []
@@ -4861,7 +4909,7 @@ const catalog = {
           "date": "2026-12-24报道、拟12-28起诉",
           "url": "https://www.engadget.com/2356265/singapore-plans-charges-against-megaspeed/",
           "grade": "B",
-          "note": "新增公司级执法信号：新加坡拟以处理犯罪所得提出2项指控，公司定罪每项最高罚款100万新元或犯罪所得2倍；WSJ称其2024-03至2025-06安排约120亿美元Nvidia芯片进入中国，美国已将其列入实体清单。指控尚未提出、未经审理，涉事公司否认违法。只记执法信号，不记转运方法。商业利益：无销售利益。"
+          "note": "新增公司级执法信号：新加坡拟以处理犯罪所得提出2项指控，公司定罪每项最高罚款100万新元或犯罪所得2倍；WSJ称其2024-03至2025-06安排约120亿美元Nvidia芯片进入中国，美国已将其列入实体清单。指控尚未提出、未经审理，涉事公司否认违法。只记执法信号，不记转运方法。商业利益：无销售利益。 2026-12-28更新（Hindu BusinessLine引Reuters庭审文件，B级）：已在新加坡正式被控，涉576台H800服务器、约1.6184亿美元，案押至2027-02-22。来源https://www.thehindubusinessline.com/info-tech/singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips/article71863906.ece"
         },
         {
           "title": "中国人工智能法草案12-28至12-31首次提请全国人大常委会审议",

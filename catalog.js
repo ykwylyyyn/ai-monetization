@@ -1,5 +1,5 @@
 const catalog = {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "categories": [
     {
       "id": "guides-2",
@@ -1014,6 +1014,14 @@ const catalog = {
           "url": "https://agentbets.ai/news/prediction-markets-week-in-review-december-28-2026/",
           "grade": "B",
           "note": "新增迁移硬期限：全部REST GET（含余额、订单、成交、持仓等私有读取）须迁至专用read host，POST/PUT/DELETE留在trading host，路径与签名不变，误投GET可能返回410 Gone（read_endpoint_moved）；Python/TypeScript SDK 3.42.0起自动路由，旧版须拆双客户端。另2026-12-31起post-only穿越被取消的订单不再出现在GET订单列表，须靠下单响应或WebSocket记录。风险不对称：切断后机器人可能能下单却读不到持仓，风控与对账失效，做Kalshi量化/信号产品者须在2027-01-14前迁移并对410告警停机。局限：二手汇总逐项标注官方changelog，未直读官方原文。商业利益：站点面向agent builder有导流可能。"
+        },
+        {
+          "title": "法官临时阻断Kalshi/Coinbase/Bitnomial单股永续合约批准：CFTC 7天内合规",
+          "author": "CoinDesk（媒体）",
+          "date": "2026-12-29 14:11 EST发布",
+          "url": "https://www.coindesk.com/policy/2026/12/29/judge-blocks-u-s-approval-of-single-stock-bets-on-kalshi-coinbase-and-bitnomial",
+          "grade": "A",
+          "note": "新增司法冻结：纽约南区法官临时阻断CFTC 11-03对三家单股永续合约的批准，认定更似SEC管辖的security-based swaps而非需交割的single-stock futures，CFTC 7天内合规、可上诉第二巡回。Kalshi 11-03首发4个、12-01扩至103个，11月名义交易107.5亿美元，2000美元保证金约撬动13000美元仓位；仅限单股合约，不含加密永续。预测市场/永续渠道从扩张转为冻结，AI量化/做市/套利在该品类的可行性与强平溢出风险骤变。局限：初步禁令非终审，存量仓位处置未明。商业利益：媒体报道无卖家利益。"
         }
       ],
       "notes": []
@@ -1558,6 +1566,14 @@ const catalog = {
           "url": "https://radar.aibuildon.com/zh/reports/weekly-revenue",
           "grade": "B/C",
           "note": "新增可行性基准：141个营收信号、75个披露美元案例；独立梯队60个（5万美元以下）MRR中位数2900美元、榜首4.3万美元/月；Micro-SaaS 57例数量第一，AI Agents 11例中位MRR 9300美元居首；Micro-SaaS卖站估值中位数2.5倍ARR、净利率中位数70%（13/30例）。区别于单个晒收益帖，提供带中位数与估值倍数的收入分布锚。局限：第三方核验自称76%，其余创始人自述未审计。商业利益：数据站引流订阅。"
+        },
+        {
+          "title": "学生用AI上架5款App半年复盘：226次下载、0元收入",
+          "author": "少数派作者（在读学生，少数派）",
+          "date": "2026-12-29发布",
+          "url": "https://sspai.com/post/121829",
+          "grade": "B",
+          "note": "新增反方系统复盘：5款App Store原生应用半年合计226次首次下载、0付费0收入；有余90天搜索展示7120次但产品页CTR 1.5%、下载转化0.3%，光迹101下载中98次在会员上线前、仅3人见付费墙，考我免费额度过高且唯一跑满用户撞409扣点bug卸载，多智能体自治107张自查工单烧约6.7亿Token。量化证明AI编程降本不等于变现，瓶颈在分发/付费墙设计/免费额度校准。局限：单人自述、样本极小、无第三方审计。商业利益：文末附自有App链接与48元终身买断早鸟价，有引流利益。"
         }
       ],
       "notes": []
@@ -2069,6 +2085,14 @@ const catalog = {
           "url": "https://www.webvisiblity.com/news/openai-chatgpt-ad-policy-sensitive-health-legal-financial",
           "grade": "B",
           "note": "新增库存规则：判定从用户是否披露困境改为对话主题本身，驱逐/遣返/债务催收/重病治疗等主题旁不投广告（泛泛提问亦然），报税续签等日常事务仍可投；金融健康法律广告主资格未变但失去离转化最近的危机场景，只能靠自然AI可见度。另禁Instagram URL作广告目的地。同期自助投放最低日预算25美元、建议手动CPC 3-5美元（二手指南读帮助页），Max Bid/Max CPC将于2027-01-04当周退役。局限：未公布受影响版位量。商业利益：作者售AI可见度监测。"
+        },
+        {
+          "title": "抖音同质化AI剧治理限产能：严重同质化账号限当月上新量、关联主体连带",
+          "author": "李豪悦/证券日报，经中国经济网转载（媒体）",
+          "date": "2026-12-29报道、公告12-28执行",
+          "url": "http://www.ce.cn/cysc/newmain/yc/jsxw/202612/t20261229_3345474.shtml",
+          "grade": "A",
+          "note": "新增产能配额治理：抖音集团短剧创作者中心《同质化AI剧治理公告》12-28进入执行、首批站内信，对严重同质化账号限当月上新量，关联主体/关联账号一并识别、禁换主体换号规避并连带处罚，审核周期由3天至1周拉长至约1个月；另据新浪/网易科技12-28报道限额公式为上月上架数减严重同质化数、自2027-01-01起按月执行、3工作日申诉，生效时点表述有出入需以平台公告为准。矩阵铺号批量搏爆款模式被主体级限额直接约束，改变AI短剧成本/排期/可行性。局限：未公布受影响账号数与判定阈值。商业利益：媒体报道无卖家利益。"
         }
       ],
       "notes": []
@@ -2659,6 +2683,14 @@ const catalog = {
           "url": "https://www.maijiaw.com/article/654939",
           "grade": "B",
           "note": "新增结算硬约束：达人佣金率必须不低于团长服务费率，存量不符推广计划将于2027-01-31起批量关闭、商品可能挂车失败；佣金优先级为专属招商/专属计划、商品定向、店铺定向、平台活动计划、普通招商、普通计划。靠高团长费率招商推货的商家须在1-31前下调团长费率或上调达人佣金，压缩分销毛利或削弱团长招商动力；团长/快赚客平台推广服务费另收佣金的15%（非短视频分销）至30%（短视频分销），测算到手佣金须叠加。局限：多家解读一致指向官方规则原文，未直读官方页。商业利益：商家服务媒体与培训机构均有获客利益。"
+        },
+        {
+          "title": "TikTok Shop英欧跨境POP商家90天保证金豁免生效，同步收紧REACH与欧盟责任人",
+          "author": "TK跨境（tkkuajing.com）援引TikTok Shop学习中心",
+          "date": "2026-12-29报道、12-28起豁免",
+          "url": "https://www.tkkuajing.com/news/show/2875.html",
+          "grade": "C",
+          "note": "新增入场门槛变化：12-28起符合条件的欧盟/英国跨境POP商家享90个自然日保证金豁免，不缴保证金即可上架（豁免金额据同题报道欧盟400欧元/英国400英镑，豁免期账期转为妥投后30天、常规8天）；同期珠宝配饰12-15起须REACH声明与测试报告，欧盟责任人12-21起须授权/合同证明。与美区直邮保证金上调方向相反，英欧以免押金换账期拉长加合规加码，改变新卖家资金门槛与现金流测算。局限：卖家资讯站转述，未见学习中心原文，资格判定以后台为准。商业利益：跨境卖家服务/资讯站有获客动机。"
         }
       ],
       "notes": []
@@ -3114,6 +3146,14 @@ const catalog = {
           "url": "https://pinfin.io/en/news/china-sxt-agrees-to-buy-glory-intelligent-for-25-million-in-cash/",
           "grade": "A",
           "note": "新增垂直整合样本：收购100%股权，标的提供软件开发/数字健康/AI辅助中医药应用，买方称整合进中药制造分销；签约付1000万美元、交割付1500万美元，卖方赔偿上限500万美元，90天未交割可终止（监管延60天），预计3个工作日内交割。局限：标的收入利润与估值报告未披露，买方半年收入据报仅38.09万美元、净亏142万美元，对价与体量不匹配，退出锚可信度打折、不可作正常估值倍数。商业利益：交易双方利益方。"
+        },
+        {
+          "title": "HHS HTI-5生效：EHR预测AI模型卡与干预风险管理联邦认证要求取消",
+          "author": "HealthcareQuant Research Desk，编辑Peter Foy（HealthcareQuant）",
+          "date": "2026-12-28生效",
+          "url": "https://healthcarequant.com/news/hhs-hti5-final-rule-takes-effect-rolling-back-ehr-ai-model-cards-2026/",
+          "grade": "B",
+          "note": "新增合规门槛下调：HTI-5（91 FR 67916）12-28生效，60项ONC认证标准中删除14项、修订7项，取消45 CFR 170.315(b)(11)(iv)-(vi)的AI模型卡来源属性披露与干预风险管理强制要求，HHS估算监管节省逾15亿美元；2027-01-01还有分阶段删除与CMS-0057-F FHIR事前授权API上线叠加。降低医疗AI/EHR厂商联邦合规与文档成本，同时模型验证责任转移给医院本地治理，改变企业医疗AI交付与采购结构。局限：二手媒体转述，未直读Federal Register原文；15亿美元为HHS投影非实际节省。商业利益：站方有医疗AI数据业务。"
         }
       ],
       "notes": []
@@ -3712,6 +3752,22 @@ const catalog = {
           "url": "https://agentictrainers.com/blog/synthetic-data-vs-human-experts-post-training",
           "grade": "B",
           "note": "新增数据集定价锚：合成偏好对0.0102美元（helpfulness）/0.0194美元（summarization）对真人样本1.30-1.55美元，约100倍差；合成数据200-400美元即达强胜率后饱和，真人需约13000美元档（10000样本）才在helpfulness追平、summarization始终未追平。含义：通用偏好数据已被合成压至分级，付费意愿转向不可验证领域专家、评测环境与防污染，用合成数据冒充真人标注的定价空间收窄。局限：价格为实验设定价非市场成交价。商业利益：AI训练/数据服务内容站有获客利益。"
+        },
+        {
+          "title": "AWS将新GPU预留容量排除出企业协商折扣：P7 Vera Rubin按标价计费",
+          "author": "Corey Quinn（The Register专栏）",
+          "date": "2026-12-29发布、清单12-28更新",
+          "url": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
+          "grade": "A",
+          "note": "新增成本模型变化：12-28 AWS更新Ineligible Services清单，新增2026-12-01及之后GA的EC2 Capacity Blocks与SageMaker Flexible Training Plans，企业私有定价折扣不再适用（支出仍计入承诺额）；12-01 GA的P7-VeraRubin UltraServer标价2082.96美元/小时（约35万美元/周），以15%假设折扣计每周差额约52500美元/台；清单首次出现开放式GA日期截断，旧GPU预留不受影响。最新一代GPU算力从企业折扣体系切出，大额承诺不再换降价。局限：合同条款以样本推断，各客户实际折扣未公开，AWS未解释。商业利益：作者从事云成本咨询，有行业立场。"
+        },
+        {
+          "title": "Zettabyte开放自助按小时租H100：单卡起租3.20美元/GPU·小时、无最低时长",
+          "author": "Zettabyte官方定价页（zettabyte.com）",
+          "date": "2026-12-28自助开放",
+          "url": "https://zettabyte.com/zcloud/pricing",
+          "grade": "A",
+          "note": "新增渠道门槛下调：此前需直签合同，现开放自助注册，H100按需3.20美元/GPU·小时、单卡起租、无最低使用时长、按比例计费、流量免费、预付费充值；预留集群2.80美元/GPU·小时至少8卡至少1个月，H200/B300仅预留询价；按需价随容量浮动、控制台下单前显示。给出公开H100锚点价，改变中小团队算力获取成本与试错方式。局限：官方自述，容量与实际成交价未经独立实测，低于市场均价宣称为公司口径。商业利益：厂商官方页直接获客。"
         }
       ],
       "notes": []
@@ -4466,6 +4522,46 @@ const catalog = {
           "url": "https://www.robotsforreal.com/zh/stories/2026-12-29-emotiv-donut-brain-controlled-humanoid-ces/",
           "grade": "B",
           "note": "新增捆绑入口：以可训练脑电模式控制人形前进后退抓取，目标先工地后卧床人群，CES演示定于2027-01-06与01-07；EPOC X售价1599美元含一年研究软件、续费588美元/年，Insight 499美元，脑控版cinnamon 2未发售无价格日期。区别于普通机器人租赁，是BCI头戴硬件加软件年费与人形捆绑。局限：演示未发生，无准确率延迟数据；普通版Donut月租两口径不一致。商业利益：两家CES预热。"
+        },
+        {
+          "title": "元点M1宣称5000台消费级人形机器人量产交付：日产超100台、家庭版10999元",
+          "author": "归泷（IT之家）",
+          "date": "2026-12-29 22:56发布",
+          "url": "https://www.ithome.com/1/049/430.htm",
+          "grade": "B",
+          "note": "新增量产锚点：12-29晚苏州举行5000台下线交付仪式，官方称M1为全球首款达此量产规模的消费级人形机器人，自建约2000平方米工厂、日产能超100台；国内家庭版现价10999元、美国起售价2899美元，Gemini对话、续航约2小时。消费级人形首次给出5000台量产加日产100台加万元级价格组合，改变陪伴机器人量产可行性判断。局限：5000台为官方口径，未区分下线/交付/终端售出，无第三方审计，全球首款为官方宣称。商业利益：文内含京东购买外链。"
+        },
+        {
+          "title": "1X NEO首批交付亲友预订用户，开发者推迟至2027年，Expert Mode远程操控取消",
+          "author": "Humanoids Daily编辑部援引1X CEO公开信",
+          "date": "2026-12-29发布",
+          "url": "https://www.humanoidsdaily.com/news/1x-neo-deliveries-start-friends-family-developers-2027",
+          "grade": "B",
+          "note": "新增交付与模式变化：首批NEO于12月交付旧金山湾区亲友预订者，开发者改为2027年且需预订加申请批准，其余预订者无时间表；原销售卖点Expert Mode（1X员工远程操控做家务）已从核心产品移除，改为全自主世界模型加用户自控；CEO称首5天预订超10000人、200美元定金可退，9月曾称2027年目标出货50000台本次未再提。交付范围收窄、时间表后移且远程人力兜底取消，改变家用机器人服务模式与成本结构。局限：交付台数与任务成功率未披露，视频为公司自选片段。商业利益：行业媒体有付费简报引流。"
+        },
+        {
+          "title": "优必选累计第5000台工业人形机器人下线，Walker S3报18万元起",
+          "author": "硅基参考产业资讯综合优必选官方公众号等",
+          "date": "2026-12-26下线",
+          "url": "https://guijicankao.com/posts/ubtech-5000th-humanoid-robot-liuzhou-2026-12-26",
+          "grade": "B",
+          "note": "新增量产爬坡节点：12-26柳州工厂第5000台下线（Walker S3），一年内从1000台增至5000台，工厂设计年产能超10000台、约10分钟下线一台，5000台含Walker S系列与轮式Cruzr S2/Y1；Walker S3单价报18万元起、上一代S2为40万至50万元。若18万元属实工业人形单价较上一代腰斩以上，改变工厂采购门槛。局限：累计下线不等于交付/售出，机型拆分未披露；S3价格引自12-06二手报道，另有英文站称价格未公开，口径冲突需核官方。商业利益：产业资讯站无直接销售链接。"
+        },
+        {
+          "title": "荷兰法院命令Meta立即停止在荷兰销售AI智能眼镜，违令罚10万欧元/天",
+          "author": "AI Signal Today援引CNN与阿姆斯特丹地方法院裁决",
+          "date": "裁决2026-12-24、12-29更新",
+          "url": "https://www.aisignaltoday.com/2026/12/meta-smart-glasses-banned-from-sale-in.html",
+          "grade": "B",
+          "note": "新增渠道关闭信号：12-24裁决要求Meta立即停售带摄像头AI眼镜，并禁止处理荷兰居民录像用于AI训练，不合规自2027-01-18起罚10万欧元/天、上限1000万欧元，Meta称将上诉；已购用户未被要求停用，非全球禁令、非召回。AI眼镜首次在欧盟国家被法院级停售并附训练数据禁令，可能外溢至其他GDPR辖区，改变眼镜出海可行性与合规成本。局限：二手转述，未直读荷兰语裁决原文，上诉未定。商业利益：AI资讯站无带货链接。"
+        },
+        {
+          "title": "Meta五款自有品牌智能眼镜在澳大利亚正式召回（过热灼伤风险）",
+          "author": "RecallQuant Safety Desk援引ACCC召回通知",
+          "date": "2026-12-29报道、ACCC 12-22通知",
+          "url": "https://recallquant.com/news/meta-glasses-recall-australia-burn-risk-adventurer-fury-starfire-nova-capri/",
+          "grade": "B",
+          "note": "新增产品安全召回：Adventurer、Fury、Starfire、Nova、Capri五款因汗液/水分进入传感器致鼻梁与镜腿过热被澳方召回，2026-06-24至11-17售出，需升级软件v130自动关机，仍过热可免费换货或退款；Ray-Ban Meta/Oakley Meta不在列，美国CPSC截至12-29未见对应召回。AI眼镜从隐私争议升级为正式安全召回，带来换货/退款成本与区域渠道风险。局限：未打开ACCC原文，售出台数与受伤案例未披露。商业利益：召回资讯站。"
         }
       ],
       "notes": []
@@ -5182,6 +5278,14 @@ const catalog = {
           "url": "https://www.ajupress.com/view/20261229102908977",
           "grade": "A",
           "note": "新增执法信号：韩国查处365条社交媒体AI生成违法广告，其中348条为虚假/夸大疗效、17条为AI医生等假专家推荐，化妆品165条、食品118条、准药品70条、医疗器械12条；食品/药品/化妆品AI专家背书禁令2026-11-27生效、医疗器械12-10生效，监管方已请求屏蔽全部广告并计划现场检查及停业等行政处罚，8月起与国立科学搜查研究院使用深伪检测系统监测。AI数字人带货合规成本从加AI标识升级为专家资质、疗效证据与品类广告审查，健康品类假专家路线在韩国已进入批量执法期。商业利益：新闻媒体无明显带货利益。仅记录执法信号，不收操作方案。"
+        },
+        {
+          "title": "公安部刑侦局提示AI攻击银企直联：入侵企业ERP/OA后借合法证书伪造付款指令",
+          "author": "新浪财经转述公安部刑侦局等",
+          "date": "2026-12-29 17:35发布",
+          "url": "https://finance.sina.cn/2026-12-29/detail-inkfuvvn1892463.d.html",
+          "grade": "A",
+          "note": "新增禁区机制信号：攻击不攻银行核心，而是入侵企业侧ERP/OA、篡改后借合法证书经银企直联下发虚假划款；乌鲁木齐案例12-22晚至23日数百笔异常转出，多家媒体称50多家第三方支付机构端口受侵、个别企业被盗划数百万元、已有千万级损失；银行侧开始要求拔U盾、人工复核。合法签名指令使风控失效，防御成本转向人工复核/双人授权。局限：50多家与总损失为媒体/行业说法，无官方总额。商业利益：文中引安全厂商专家观点。仅记录趋势与执法，不收操作细节。"
         }
       ],
       "notes": [
@@ -5625,6 +5729,14 @@ const catalog = {
           "url": "https://abliterator.ai/alternatives/openrouter",
           "grade": "C",
           "note": "新增分发隔离量化：主流聚合目录零abliterated，仅Dolphin Mistral 24B Venice Edition 0.10/0.45美元与TheDrummer Cydonia 24B v4.1 0.30/0.50美元/百万Token（131K上下文），均不标reasoning/tool-calling；去拒绝前沿只能走专用托管、进不了主流聚合。卖家自家定价0.12/0.45与4.00/15.00美元。局限：关键词检索不排除未标注模型，496与定价页800+口径不一，自家效果卖家自测。商业利益：强，直接销售自家API。"
+        },
+        {
+          "title": "去拒绝API 12-27复核：Venice半价到期实际翻倍、Anti-Refusal转售价下探至0.075美元",
+          "author": "Abliterator团队（abliterator.ai）",
+          "date": "2026-12-27复核、含12-28价格回正",
+          "url": "https://abliterator.ai/blog/best-uncensored-llm-apis-2026",
+          "grade": "C",
+          "note": "新增价格结构变化：Venice半价12-23到期，Uncensored DeepSeek实际0.33/0.00825/1.32美元每百万token（输入/缓存/输出），但定价文档与models API在12-27仍显示半价；Anti-Refusal于12-24入表，转售Refuseless的DeepSeek V4.1 Flash去拒绝版报0.075/0.075/0.15美元，低于Refuseless直售0.10/0.013/0.38美元，但无缓存折扣、仅限个人成年人、欧盟/英国不可用、额度150天过期；AnonRouter 12-27新入表。低价锚继续下探且出现转售层，文档价与实际价不一致改写比价口径。局限：厂商公开页/端点快照，周度变动。商业利益：作者自营同类API并已披露，自列价格0.12/0.019/0.45美元。"
         }
       ],
       "notes": [

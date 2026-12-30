@@ -471,6 +471,14 @@ const catalog = {
           "url": "https://www.geekfan.net/news/1210396253.html",
           "grade": "B",
           "note": "新增凭据级清退：siliconflow.cn遭恶意攻击、部分API Key存在被非授权获取风险，12-09完成阻断加固并上线支持归属人标识与有效期管理的新版Key；2026-12-09 20:00前创建的旧Key未轮换者2027-01-01统一失效清理，风险明显且无调用者提前冻结，核实后异常消耗15个工作日内原路返还、异常欠费核销；国际站不受影响。依赖存量Key的中转/免费额度聚合面临批量断供与轮换成本。局限：受影响Key数量、泄露规模未披露，未直连官方原文。商业利益：媒体流量。"
+        },
+        {
+          "title": "2026虚拟卡25张大陆可开卡横评：Gate冻结50 USDT保证金、Bybit免地址证明、MuseWallet主力卡下架",
+          "author": "星环无限 Rinfinity（博客/视频）",
+          "date": "约2026-12-29更新（页面未标日期）",
+          "url": "https://rinfinity.net/video-dhnctk_mzos/",
+          "grade": "C",
+          "note": "中文补查存量侧费率门槛（与在册U卡停服集群互补）：Bybit身份证免地址证明0开卡费但2%返现月封顶5美元、非美元净磨损超额后2.9%；Gate 2026-11-20起开卡冻结50 USDT保证金；Solid 12-14付费档涨价、12-26起单笔仅前500美元享高档返现；MPChat综合损耗1.8%-2.2%、12-31起验证授权费改每月前5笔免后1美元；Kem官网12-02禁用名单已含中国大陆；MuseWallet Global/Elite Nova已下架维护、主力Global Direct美元1%/非美元3.5%；DogPay 10月底砍身份证通道。局限：满篇邀请码专属入口、代理利益明确，仅作机制费率信号不收入口，日期需再核。商业利益：邀请码代理。"
         }
       ],
       "notes": []
@@ -1078,6 +1086,38 @@ const catalog = {
           "url": "https://davefinances.com/kalshi-earnings-ai-polymarket-climate-derivatives/",
           "grade": "B",
           "note": "新增结算结构：Kalshi 12-28向CFTC提交40家公司财报发布时间合约（NVIDIA/Apple/AMD等，结算看实际公开时间戳而非EPS/营收，1美元面值、0.01美元最小价位、每strike 25000美元持仓问责阈值，12-15首批后扩容）；12-27提交Vending-Bench 3 AI经营基准合约2份，利用模拟环境漏洞的分数只要官方仍展示即可结算；Polymarket US 12-28提交首个Degree Days取暖需求衍生品（LaGuardia 2027年1月>900度日，1美元面值、100%抵押，拟不早于12-30上市），110个NFL/NBA合约最小价位降至0.001美元。局限：媒体转述CFTC登记未直读原文，40家实际上市/成交量与Vending-Bench合约可用性未核实。商业利益：媒体流量。"
+        },
+        {
+          "title": "欧盟DAC8税务截止：未提供税务信息者2027-01-01起被禁交易/提现",
+          "author": "CoinDesk（引Bitvavo/Bybit EU/Bitonic/OKX Europe警告）",
+          "date": "2026-12-30",
+          "url": "https://www.coindesk.com/policy/2026/12/30/crypto-exchanges-warn-european-users-of-trading-withdrawal-restrictions-as-tax-deadline-looms",
+          "grade": "A",
+          "note": "15:49后真新增：DAC8下平台须阻止未提供税务信息用户做应申报交易；Bitonic称不能买卖存提、Bitvavo禁提现、Bybit EU可全面禁加密交易（法币不受影响）；两次提醒加至少60天宽限，12月才被联系者1月仍可补；西班牙要求披露年末余额，Bitonic 2027-01-31前首报荷兰税局。量化套利欧盟账户出入金通道风险实质上升。局限：各国实施细则不一。商业利益：媒体流量。"
+        },
+        {
+          "title": "Polymarket×Propr资助挑战：付费考试换模拟资助账户、80%分成USDC链上付",
+          "author": "Finance Magnates / FX News Group（官方合作报道）",
+          "date": "2026-12-29宣布，12-22已对全部用户开放",
+          "url": "https://fxnewsgroup.com/forex-news/retail-forex/prop-firm-propr-adds-prediction-markets-trading-via-polymarket/",
+          "grade": "A/B",
+          "note": "新结算结构：100+预测市场，账户1000-25000美元、入场费18美元起一次性，目标+15%、日亏限4%、总回撤7%、无时限，达标后80%利润USDC链上付、需3个盈利日，支持API/AI Agent接入。预测市场首次出现prop-firm式付费考试换资助账户，改变小资金与Agent策略变现路径。局限：模拟账户非真实下单，费用是否退还与回撤口径未披露，Propr自称已付超500万美元未审计。商业利益：Propr获客。"
+        },
+        {
+          "title": "Polymarket阶梯挂单机器人日赚810美元证伪：近30天均值约-33美元/日",
+          "author": "GenAI Insight Pulse（链上钱包核查）",
+          "date": "2026-12-29",
+          "url": "https://genai-insight.com/pulse/notes/2026-12-29-polymarket-pspspsps5-ladder/",
+          "grade": "B",
+          "note": "反方数据：pspspsps5钱包终身经济PnL约31.4万美元（约805美元/日均值）但390天中100天为负、近30天均值约-33美元/日、近月-2496美元，稳定日赚810不成立；近期实际做15分钟BTC/ETH非宣称的5分钟三币种。局限：单钱包样本。商业利益：资讯站流量。"
+        },
+        {
+          "title": "Kalshi新户奖励上限500→100美元（12-31起），交易门槛同步上调",
+          "author": "ReferralFacts（引CFTC备案）",
+          "date": "备案2026-12-15，页面更新2026-12-28",
+          "url": "https://referralfacts.com/kalshi-vs-polymarket-us/",
+          "grade": "B",
+          "note": "拉新收益结构缩水：12-31前开户随机15-500美元（7天内交易25美元），12-31起上限100美元、门槛升至30天内至多100美元交易；Polymarket US 25美元不变作对照。局限：站点带自有邀请码有拉新利益，备案原文转述。商业利益：邀请码。"
         }
       ],
       "notes": []
@@ -1654,6 +1694,22 @@ const catalog = {
           "url": "https://www.agentsidekick.dev/categories/agent-infrastructure/agent-commerce/agent-monetization/",
           "grade": "B/C",
           "note": "深挖系统数据：该细分索引5630个产品（仅255个完整档案），近90天上线3813个对前90天1079个，形态98.5%为MCP server（5546个）；Digital Marketplaces 235个、Revenue Sharing 130个近90天增速跑赢目录，Payments 379个拥挤放缓，Usage Metering仅38个；中位stars为0、41%标开源、HHI 0.072未集中。卖Skills/MCP的市场与分成供给加速涌入但注意力中位数为零，与在册分成实测互补。局限：目录自建索引口径不透明、MCP疑似过度归类，stars不等于使用量收入。商业利益：目录站流量导流、榜单含自推广产品。"
+        },
+        {
+          "title": "SaaS脚手架十年复盘：主产品收入较峰值跌80%、合同工占57%时间",
+          "author": "Cory Zue（年度复盘），25学堂中文转述",
+          "date": "原文2026-12-22，转述12-29",
+          "url": "https://www.25xuetang.com/article/new-efb2720e-bf28-4cea-aae3-aedc7d0b7b93.html",
+          "grade": "B",
+          "note": "成熟方向衰退实证：SaaS Pegasus年收入较两年前峰值-80%，个人项目峰值年超30万美元降至2026约6万美元，整排小产品同步下滑，卖代码模板脚手架被AI生成替代。局限：本人披露加Stripe曲线未审计。商业利益：转述站流量。"
+        },
+        {
+          "title": "n8n付费模板全库普查：中位价20美元、6-12个月中位仅54次浏览",
+          "author": "Omar Yousaf / Digital Solo Hub",
+          "date": "数据采集2026-12-22",
+          "url": "https://digitalsolohub.com/how-to-sell-n8n-workflows/",
+          "grade": "B",
+          "note": "14173个模板实测：付费仅8.3%（1176个/276卖家），中位价20美元，前10卖家占36%，中位付费模板6-12个月54浏览约合1单18美元到手，流量而非价格是瓶颈，结账Gumroad占56%。局限：转化率2%为假设非实测。商业利益：站点流量。"
         }
       ],
       "notes": []
@@ -2237,6 +2293,22 @@ const catalog = {
           "url": "http://www.legaldaily.com.cn/legal_case/content/2026-12/30/content_9517455.html",
           "grade": "A",
           "note": "新增卖课社群履约风险定价锚：合同含实时答疑互动指导而实际只发录播、踢出群聊构成未全面履行，解除合同退六成；虚假宣传因举证不足未获认定。局限：非AI专属、属直播培训通用判例。商业利益：无。"
+        },
+        {
+          "title": "抖音AI剧分账版权系数上调：全版权60-120分钟1.2→1.5、非全版权首发>60分钟1→1.2",
+          "author": "Tiger Brokers（报抖音集团短剧版权中心公告）",
+          "date": "2026-12-30",
+          "url": "https://www1.skytigris.com/news/1159931709",
+          "grade": "A",
+          "note": "免费分账公式中版权系数上调，全版权>120分钟最高档2不变、60-120分钟档差距收窄，其他非全版权模式不变，与7月底全版权门槛120→60分钟衔接。局限：未直核抖音官方原文，每分钟单价与类型系数仍不透明、到手无法测算。商业利益：媒体流量。"
+        },
+        {
+          "title": "抖音2027Q1 AI剧重点品类限时激励：10个细分品类额外+10%分成60天可叠加",
+          "author": "duan.cn社区拆解帖",
+          "date": "政策称2026-12-29放出",
+          "url": "https://club.duan.cn/d/62",
+          "grade": "C",
+          "note": "成长爱情奇幻三大类共10个细分品类，2027-01-01至03-31上传首发AI剧、红果最高热度>4000万，免费模式原分成外额外+10%、激励60天、可与万象计划叠加，系列剧仅第一季。局限：单一社区帖转述无第二源，帖内含渠道算力价格有渠道利益，达标率未知。商业利益：渠道流量。"
         }
       ],
       "notes": []
@@ -2859,6 +2931,22 @@ const catalog = {
           "url": "https://mjzj.com/article/g8sn2zlgxfcw",
           "grade": "B",
           "note": "仅未在册项：Amazon美站W-8须12-30前重交逾期停账户加美源收入最高预扣30%；FBA容量监控12-29新增优先商品库容豁免加高库存天数分级发货限制；Amazon日本站锂电家电12-30停售、电动交通设备2027-01-06、锂电池01-08须授权第三方ASIN验证；Amazon Shipping美基础配送费2027-01-05平均+6.1%；TikTok Shop泰国2027-01-01跨境直邮按新进口关税计费海外仓不代扣；越南2027-01-04严处客服私聊扣AHR至可关店；Shopee异常面单换单费2027-01-01改卖家承担；Wildberries第106版要约固化B2B三级自动批发折扣未拒绝即激活成本卖家担。局限：聚合转述逐项官方通知。商业利益：卖家服务媒体。"
+        },
+        {
+          "title": "阿里B2B打通1688与国际站：跨境半托管+一店双开，Accio FDE扩至100产业带10万工厂",
+          "author": "品玩 PingWest（报阿里全球B2B宣布）",
+          "date": "宣布2026-12-24，报道12-25",
+          "url": "https://www.pingwest.com/w/321174",
+          "grade": "A",
+          "note": "深挖渠道结构变化：2027年1688推跨境半托管（1688聚焦亚太、国际站聚焦欧美），合规商家店铺商品资质一键同步国际站，1688货源成国际站代销选品池；Accio FDE定制从100家品牌扩至100产业带10万工厂，称1小时出Demo1周交付，使用过Accio商家近150万。局限：半托管与FDE收费准入未披露，商机转化率+90%为平台分组对比自述。商业利益：平台公关。"
+        },
+        {
+          "title": "UniUni美国尾程停摆被法院接管：至少10万件包裹滞留、Gofo付费捞货",
+          "author": "GSM News（引法院接管文件与Bloomberg）",
+          "date": "2026-12-25报道，12-23捞货安排",
+          "url": "https://gsment.com/article/d20261218-uniuni1.html",
+          "grade": "A",
+          "note": "履约风险新样本：欠RBC约2819.6万美元加395.8万加元，至少10万件包裹滞留，卖家自费补发退款，Gofo捞货须卖家另行授权直接付费无时效承诺；2025年美加投递约2.4亿件净亏损约1.18亿美元。局限：接管人不等于关闭，加拿大网络状态各源不一。商业利益：媒体流量。"
         }
       ],
       "notes": []
@@ -3370,6 +3458,22 @@ const catalog = {
           "url": "https://sapphirekit.com/blog/best-customer-service-ai-voice-technology/",
           "grade": "B",
           "note": "新增语音通道价格锚：Amazon Connect Customer 0.038美元/语音分钟加电话费无席位费；Fin Voice 1.99美元/结果（月最低49美元含50结果、重开退款、含转人工的已完成流程可能仍计费）；PolyAI Essentials 49美元/月含250分钟超额0.30美元/分钟；Retell示例栈0.105美元/分钟、Bland 0.14美元/分钟、Genesys 75至240美元/用户/月。补在册Zendesk/Sierra/Ada之外的语音价。局限：比价站可能含联盟链接。商业利益：联盟导流可能。"
+        },
+        {
+          "title": "MeetYu Mind Agents：56个企业应用一体工作台按席位129-200欧元/月、运行预算封顶",
+          "author": "MeetYu经EIN Presswire厂商稿",
+          "date": "2026-12-30",
+          "url": "https://www.einnews.com/pr_news/965535722/ai-agents-for-business-meetyu-mind-agents-do-the-work-across-56-apps-while-people-make-the-decisions",
+          "grade": "B/C",
+          "note": "捆绑价锚：聊天邮件CRM项目财务HR制造等56应用同一登录知识底座，Agent跨应用读工单找合同比价起草报价后交人工审批，每次运行预设预算上限，Team 129欧元、Business 200欧元/人/月年付不含VAT，套件79欧元起。局限：分阶段开放仅候补，无客户效果数据，厂商销售稿。商业利益：厂商获客。"
+        },
+        {
+          "title": "Multiforce无限用量AI员工：固定月费、配额耗尽自动降级轻量模型、零超额费",
+          "author": "Multiforce官网（香港）",
+          "date": "2026-12-30",
+          "url": "https://www.multiforce.app/ch/articles/multiforce-launches-first-infinite-usage-ai-workforce",
+          "grade": "C",
+          "note": "反计量定价样本：个人HK$390/月、企业HK$3900/月10席位全含无限用量，每周一重置标准配额，耗尽自动切轻量模型不断流程、复杂步骤切回主引擎，含每月40-500小时云端电脑。局限：首个为厂商自称，标准配额量与降级质量落差未披露。商业利益：官网销售。"
         }
       ],
       "notes": []
@@ -4016,6 +4120,30 @@ const catalog = {
           "url": "https://www.airadar.tv/ai-radar/pricing/zz-pricing-2026-12-30-4",
           "grade": "B",
           "note": "证伪式新增：12-29 Flash/MoE模型13%至60%降价次日反转，DeepSeek V4.1 Flash 1214标价输入0.02→0.30、输出0.10→1.20美元/百万token回到官方价，Qwen4 35B输入0.02→0.06输出0.15→0.36，GLM 5.2因路由切Wafer美国FP4线路输入0.62→0.065而输出2.42→5.20（DeepInfra另一档输出1.44）。聚合层降价多为单日渠道量化路由切换非厂商降价，低价锚不可按月预算锁定。局限：自动价格快照非OpenRouter官方公告，路由归因需官方页复核。商业利益：价格资讯站流量。"
+        },
+        {
+          "title": "Sharon AI签9.2亿美元GPU长约：10.6MW 4.75年、客户预付25%，总TCV仍净下降",
+          "author": "Sharon AI Holdings经PRNewswire",
+          "date": "2026-12-30",
+          "url": "https://www.tradingview.com/news/prnewswire:34cbb419345fe:0-sharon-ai-signs-us-920-million-gpu-contract-for-10-6-mw-over-4-75-years/",
+          "grade": "A",
+          "note": "深挖真新增：与未具名美国AI原生公司签约约10.6MW、4.75年、总合同价值约9.2亿美元、折合约1820万美元/MW/年高于上一份同容量合同，客户预付25%约2.3亿美元拟偿还集群高级债务；因BIS出口管制终止受影响客户后新签修订新增TCV逾25亿美元，但总TCV 89亿美元仍低于11-16的96亿美元，重签溢价但总量未修复。局限：客户未具名、GPU型号卡数未披露，TCV为承诺额非收入。商业利益：上市公司市值叙事。"
+        },
+        {
+          "title": "Oracle拟以157亿美元供应商融资购OpenAI定制芯片再租赁（未官方确认）",
+          "author": "CoinCentral转述The Information",
+          "date": "报道2026-12-29",
+          "url": "https://coincentral.com/oracle-taps-15-7b-financing-for-openais-custom-chips-report/",
+          "grade": "B",
+          "note": "三方结构若属实改变算力持有成本归属：Oracle安排最高157亿美元融资向Broadcom购买OpenAI定制推理芯片、保留所有权租赁给OpenAI；已披露信贷额度固定年利率5.5%、可提款至2029-03-29、每期5年还款、截至2026-11-30未提款。局限：财报均未点名对方、Reuters未能独立核实且与Semafor供应商说法冲突，不可作既定事实。商业利益：媒体流量。"
+        },
+        {
+          "title": "昆明OPC措施：5000元一次性补贴、电商项目最高3万元、鼓励算力贷Token贷",
+          "author": "昆明市人民政府办公室（昆政办〔2026〕47号）",
+          "date": "2026-12-24印发，12-25公开",
+          "url": "https://www.km.gov.cn/c/2026-12-25/5136365.shtml",
+          "grade": "A",
+          "note": "现金启动补贴加电商项目补贴加金融探索结构，区别于在册词元额度报销：社区免费工位普惠算力共享语料订单撮合，算力企业提供一定额度免费算力加阶梯优惠（未量化），政府国企5万元以下小额直采向OPC开放。局限：免费额度阶梯价兑付率未公布，算力贷Token贷仅鼓励无产品落地。商业利益：地方招商。"
         }
       ],
       "notes": []
@@ -4826,6 +4954,14 @@ const catalog = {
           "url": "https://www.csdnai.cn/2026/12/ji-qi-ren-shang-chang-dian-shi-di-tan/",
           "grade": "B",
           "note": "新增硬件租赁成本锚：2026上半年全球人形出货近2.5万台中国超1.9万台，但科研教育表演展示政府数据采集占69%，国内机器人线下门店截至11-26超40家；智元灵犀X2青春版售价9.8万元、上海第三方店日租约3000元多平台普遍约2000元，粗算需33至49个付费出租日收回设备钱（未含运输调试技术陪护关节磨损闲置）；擎天租称湖北合伙人单台月接7至8单每单3000至5000元、盈亏平衡中位数约6个月。局限：收益平台商家自述未审计，6个月为平台招商乐观口径。商业利益：CSDN流量、擎天租招商。"
+        },
+        {
+          "title": "Glidance Glide盲人导引机器人首批交付：3500美元+首年后40美元/月数据费",
+          "author": "The Autonomous Observer",
+          "date": "2026-12-30",
+          "url": "https://autonomousobserver.com/story/tech-a-robot-guide-for-blind-people-reaches-its-first-users",
+          "grade": "B",
+          "note": "刚需辅助硬件结算样本：两轮导引机器人首批客户开始收货，试用覆盖美英加，售价3500美元、前500名订金用户2800美元，首年后数据连接40美元/月，现在预订预计2027年末交付。局限：交付台数留存续费未披露，不能承重、初期无逐向导航。商业利益：公司预订获客。"
         }
       ],
       "notes": []
@@ -4963,10 +5099,10 @@ const catalog = {
         {
           "title": "AI训练岗位薪酬指数2026-12-18：岗位量升中位不动专家平台分化",
           "author": "TrainerGigs（岗位聚合）",
-          "date": "2026-12-18",
+          "date": "2026-12-30月末计数（指数页持续更新）",
           "url": "https://trainergigs.com/ai-training-pay-index",
           "grade": "B",
-          "note": "新增：28平台2,953个开放岗位，标时薪中位36.50美元/时（中间半数35-80美元）；同口径25平台岗位12-01的2,666增至12-18的2,831、中位持平40美元；micro1中位11-30的70美元升至85美元。为标注评测接单定价提供新锚。局限：标价非保证收入工时。商业利益：岗位聚合站可能有推荐收益。"
+          "note": "新增：28平台2,953个开放岗位，标时薪中位36.50美元/时（中间半数35-80美元）；同口径25平台岗位12-01的2,666增至12-18的2,831、中位持平40美元；micro1中位11-30的70美元升至85美元。为标注评测接单定价提供新锚。局限：标价非保证收入工时。商业利益：岗位聚合站可能有推荐收益。 12-30月末更新：30平台2413岗、标时薪中位36.50美元/时不动，同口径25平台岗位12-01的2765降至2328；Alignerr 531→49岗中位牌价60→82.50美元为供给骤缩推高非涨薪，软件工程中位62.50→50、通用岗33→15.25、法律岗97.50→115美元/时。"
         },
         {
           "title": "X创作者分成第二波暂停：发薪前夜以inauthentic activity整期冻结",
@@ -5566,6 +5702,22 @@ const catalog = {
           "url": "https://finance.sina.cn/2026-12-29/detail-inkfvhmh1748421.d.html",
           "grade": "A",
           "note": "新增执法机制：四川牵头九省市消协共同原告、自贡检察院支持起诉的消费民事公益诉讼调解经30日公告生效，为全国首例多省市消协跨省域共同原告案。涉案友米淘平台2019-2023年招募1.8万余名刷手、商家4000余户、充值总额4.1亿元、虚假订单40余万件、虚假评价29万余条、平台违法获利1262万余元；刑事判决之外，民事上平台组织者、付费商家、专职刷手全链条担责，须删除各平台刷单记录并公开道歉。局限：行为期至2023年，非AI刷量新案，价值在追责结构可复制。商业利益：无。仅记录执法信号。"
+        },
+        {
+          "title": "乌克兰捣毁深伪冒充波兰银行员工诈骗团伙：客户数据库+实时换脸+授权转账",
+          "author": "Tech Times UK转乌克兰总检察长办公室",
+          "date": "检方2026-12-29公布，报道12-30",
+          "url": "https://www.techtimes.co.uk/ukraine-ai-face-swapping-polish-bank-fraud-1811554",
+          "grade": "A",
+          "note": "只记执法趋势：基辅呼叫中心以波兰银行客户数据库为名单，视频通话数字面具换脸冒充银行员工诱使受害者自行转账，12-21八处搜查4人被通知涉嫌、组织者羁押。局限：受害人数损失未披露，涉嫌未定罪。商业利益：无。"
+        },
+        {
+          "title": "INTERPOL HAECHI-VII：封堵16.3万银行账户、Meta禁用22.2万账号",
+          "author": "The Hacker News转INTERPOL",
+          "date": "INTERPOL 2026-12-21公布，报道12-25",
+          "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html?m=1",
+          "grade": "A",
+          "note": "只记执法量级锚点：2026年7-11月48个司法辖区行动，识别5760名嫌疑人、查封约1.42亿美元资产、冻结50个虚拟资产钱包，Meta禁用22.2万余用户账号与1.1万广告账号。局限：非纯AI案件、AI占比未拆分，结果为暂定。商业利益：无。"
         }
       ],
       "notes": [
@@ -6025,6 +6177,22 @@ const catalog = {
           "url": "https://poixeai.github.io/blog/posts/zh/openuncensored-ai-api/",
           "grade": "C",
           "note": "新增渠道形态：去拒绝模型从单厂商托管升级为OpenRouter式聚合路由，官网称83个模型（公开榜39个）、一个OpenAI兼容端点、按quality/speed/cost/random选策略、上游失败回退与三次失败熔断；免注册，5美元起经Stripe卡/Apple Pay/Google Pay付款即发key、额度不过期、14天未用可退、宣称平台0抽成，榜内DeepSeek V4.1 Flash去审查版0.33/1.32美元每百万token。局限：作者为竞品平台且文末导流自家模型，0加价与速度为厂商口径未审计，key即账户丢失无找回。商业利益：竞品获客，降C。"
+        },
+        {
+          "title": "CrushOn AI安卓版12-29离开Google Play、iOS仍在架，分发收款双通道受损",
+          "author": "CompanionHunt Research（15国商店实查）",
+          "date": "事件2026-12-29，页面12-30更新",
+          "url": "https://companionhunt.com/data/ai-companion-app-shutdowns/",
+          "grade": "B",
+          "note": "补查缺口新增：CrushonU 12-28美东仍在架、12-29在所查15国全部Not Found，官网自有安卓下载仍可用、iPhone版仍在美国App Store；双方均未公布原因不可归因年龄验证，按Google规则应用移除后订阅未来付款终止。局限：站内成人陪伴排行导流利益明确。商业利益：排行导流。"
+        },
+        {
+          "title": "Venice官方定价文档12-29仍显示18个无审核模型半价，与到期回正说法矛盾待复核",
+          "author": "UsagePricing对照Venice官方定价文档",
+          "date": "2026-12-29观测",
+          "url": "https://www.usagepricing.com/blueprint/activity/venice-2026-12-29-uncensored-models-price-halved",
+          "grade": "B",
+          "note": "文档价与实际价不一致：12-21与12-29两份官方价目表逐行比对18个文本模型价减半，如Venice Uncensored 1.2为0.10/0.45美元/百万token；只能证明到期6天后文档仍显半价，不能证明实际结算价，勿写成新一轮降价。局限：第三方快照。商业利益：价格数据站流量。"
         }
       ],
       "notes": [

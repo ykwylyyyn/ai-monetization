@@ -1,5 +1,5 @@
 const catalog = {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "categories": [
     {
       "id": "guides-2",
@@ -479,6 +479,14 @@ const catalog = {
           "url": "https://rinfinity.net/video-dhnctk_mzos/",
           "grade": "C",
           "note": "中文补查存量侧费率门槛（与在册U卡停服集群互补）：Bybit身份证免地址证明0开卡费但2%返现月封顶5美元、非美元净磨损超额后2.9%；Gate 2026-11-20起开卡冻结50 USDT保证金；Solid 12-14付费档涨价、12-26起单笔仅前500美元享高档返现；MPChat综合损耗1.8%-2.2%、12-31起验证授权费改每月前5笔免后1美元；Kem官网12-02禁用名单已含中国大陆；MuseWallet Global/Elite Nova已下架维护、主力Global Direct美元1%/非美元3.5%；DogPay 10月底砍身份证通道。局限：满篇邀请码专属入口、代理利益明确，仅作机制费率信号不收入口，日期需再核。商业利益：邀请码代理。"
+        },
+        {
+          "title": "巴基斯坦PTA要求12-31前校验CNIC名下全部SIM、2027-01-01起登记人对滥用担责",
+          "author": "The Standard（引PTA声明，媒体）",
+          "date": "2026-12-19发布，截止2026-12-31",
+          "url": "https://thestandard.com.pk/pta-urges-citizens-to-validate-sims-against-cnics-by-dec-31/",
+          "grade": "B",
+          "note": "新增点：SIM须为本人或家人使用，未知号码须赴运营商更正，责任转移至登记人，影响代购/借名号码存续。局限：未宣布1月1日自动停机、未公布罚款。无商业利益。"
         }
       ],
       "notes": []
@@ -1118,6 +1126,38 @@ const catalog = {
           "url": "https://referralfacts.com/kalshi-vs-polymarket-us/",
           "grade": "B",
           "note": "拉新收益结构缩水：12-31前开户随机15-500美元（7天内交易25美元），12-31起上限100美元、门槛升至30天内至多100美元交易；Polymarket US 25美元不变作对照。局限：站点带自有邀请码有拉新利益，备案原文转述。商业利益：邀请码。"
+        },
+        {
+          "title": "Kalshi 12-31起按人头付费给创作者/媒体伙伴，CFTC拟让交易所为第三方营销担责",
+          "author": "Gary McFarlane/Gambling Insider（媒体，审阅CFTC备案）",
+          "date": "2026-12-30报道；备案2026-12-15，12-31生效",
+          "url": "https://www.gamblinginsider.com/news/229314/kalshi-referral-program-creators-media-partners-cftc",
+          "grade": "A/B",
+          "note": "新增点：伙伴无数量上限，被推荐客户30天内入金≥10美元即固定付费，分档金额在保密附录B，月度复核、发票后120天内付款、付至2028-12-31；须披露付费关系、仅推18+、不得推荐策略/具体合约。CFTC 12-03提案拟把第三方营销视为交易所自身行为，意见征询至2027-02-08。局限：伙伴单价保密、无价格锚。"
+        },
+        {
+          "title": "Binance TradFi永续12-30起VIP4-9 USDT taker折扣50%→45%，USDC保持50%",
+          "author": "Gems Economy（媒体，汇总Binance公告）",
+          "date": "公告2026-12-24，2026-12-30 16:00 GMT+8生效",
+          "url": "https://gemseconomy.com/2026/12/24/binances-futures-fee-change-raises-top-tier-usdt-costs-and-favors-usdc/",
+          "grade": "B",
+          "note": "新增点：普通至VIP9 maker费保持0；VIP4 USDT taker 0.0150%→0.0165%、VIP9 0.0085%→0.00935%，USDC同档约为其一半，高频/做市结算币种成本结构变化。局限：USDC费率为按公布费率表推算、促销可变。"
+        },
+        {
+          "title": "NFPrompt 12-30起逐步关停：AI交易平台停入金、全部AI模型暂停，提现暂开",
+          "author": "COINOTAG（媒体，引NFPrompt公告/X）",
+          "date": "2026-12-30",
+          "url": "https://en.coinotag.com/nfprompt-wind-down-closes-ai-trading-deposits",
+          "grade": "B",
+          "note": "新增点：理由为行业/市场条件不支持继续运营，未公布最终关停日与提现截止、未披露平台内余额；自托管资产不受影响，风险集中于平台内余额。AI交易机器人+AI创作/NFT双线退场，渠道关闭信号。"
+        },
+        {
+          "title": "Cielo Finance关停：跟单机器人OdinBot收购后不足五月，服务12-31前逐步终止",
+          "author": "FinanceFeeds（媒体）",
+          "date": "2026-12-23宣布，提现至2027-01-20",
+          "url": "https://financefeeds.com/cielo-finance-to-shut-down-crypto-trading-platform-five-months-after-odinbot-acquisition/",
+          "grade": "B",
+          "note": "新增点：自报用户逾75万；Pro 59美元/月、Whale 199美元/月，手动交易抽0.6%、自动Agent交易抽1%；OdinBot历史交易量约2.5亿美元、收入160万美元（收购时披露）。2027预付订阅按比例以加密货币退款。局限：未披露关停原因与付费转化。钱包追踪+跟单双轨订阅抽成仍关停的反方实证。"
         }
       ],
       "notes": []
@@ -1710,6 +1750,14 @@ const catalog = {
           "url": "https://digitalsolohub.com/how-to-sell-n8n-workflows/",
           "grade": "B",
           "note": "14173个模板实测：付费仅8.3%（1176个/276卖家），中位价20美元，前10卖家占36%，中位付费模板6-12个月54浏览约合1单18美元到手，流量而非价格是瓶颈，结账Gumroad占56%。局限：转化率2%为假设非实测。商业利益：站点流量。"
+        },
+        {
+          "title": "GitHub Copilot代码审查计费12-30起默认改记组织账",
+          "author": "GitHub Changelog（官方）",
+          "date": "2026-11-25发布，2026-12-30生效",
+          "url": "https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/",
+          "grade": "A",
+          "note": "新增点：未保存选择的Business/Enterprise组织由仓库所属组织付费，此前记成员个人权益；组织计费须启用AI Credits付费，官方明示可能增加组织支出。局限：未给单次审查价格锚。开发者工具成本承担方默认规则变化。"
         }
       ],
       "notes": []
@@ -2309,6 +2357,30 @@ const catalog = {
           "url": "https://club.duan.cn/d/62",
           "grade": "C",
           "note": "成长爱情奇幻三大类共10个细分品类，2027-01-01至03-31上传首发AI剧、红果最高热度>4000万，免费模式原分成外额外+10%、激励60天、可与万象计划叠加，系列剧仅第一季。局限：单一社区帖转述无第二源，帖内含渠道算力价格有渠道利益，达标率未知。商业利益：渠道流量。"
+        },
+        {
+          "title": "OpenTV开源短剧/漫剧工作室：Apache-2.0、210+模板、编码Agent经MCP驱动",
+          "author": "nexu-io（GitHub），openpick.ing核查页",
+          "date": "v0.1.16于2026-12-29发布，12-30核查2922 stars",
+          "url": "https://openpick.ing/r/opentv",
+          "grade": "B/C",
+          "note": "新增点：本地优先无限画布、剧本拆解/关键帧/口型/配音/FFmpeg导出、BYOK接631+模型、多语言配音与SRT一稿多投。局限：项目自宣1/10成本、10万美元爆款无实测账本，成本取决于所接模型API。商业利益：项目方有付费订阅导流。成熟度跨过此前剔除线。"
+        },
+        {
+          "title": "阿里云虚拟数字人退市：2026-11-30停止新购、2027-11-30全面停服",
+          "author": "阿里云公告，IT之家报道（漾仔）",
+          "date": "公告2026-10-16，停新购2026-11-30，12-25指南复核",
+          "url": "https://www.ithome.com/1/034/414.htm",
+          "grade": "A/B",
+          "note": "新增点：自研数字人SaaS整线退出，2027-05-31停续订与版本更新，官方引导迁移至云市场第三方；退市前价位锚2D形象定制6999元/个/年、2D实时交互3000元/年/设备、3D流媒体5749元/路/月。局限：迁移成本与形象资产导出规则未公开。"
+        },
+        {
+          "title": "加州SB 1050合成表演者广告披露法2027-01-01生效，违者罚至2500美元/次",
+          "author": "Honigman律所解读",
+          "date": "法案2026-09-16签署，2027-01-01生效",
+          "url": "https://www.honigman.com/the-matrix/understanding-californias-synthetic-performer-disclosure-law-impacts-businesses-steps-remain-compliant",
+          "grade": "A/B",
+          "note": "新增点：AI人物显著出镜广告须清晰披露无真人出演，义务落在创作者/发布者，广告媒介经法院命令须下架并停收投放费；与纽约GBL 396-b形成双州披露带。局限：静态商品图是否适用未定。商业利益：律所获客内容。直接抬高AI模特/数字人广告合规成本。"
         }
       ],
       "notes": []
@@ -2947,6 +3019,14 @@ const catalog = {
           "url": "https://gsment.com/article/d20261218-uniuni1.html",
           "grade": "A",
           "note": "履约风险新样本：欠RBC约2819.6万美元加395.8万加元，至少10万件包裹滞留，卖家自费补发退款，Gofo捞货须卖家另行授权直接付费无时效承诺；2025年美加投递约2.4亿件净亏损约1.18亿美元。局限：接管人不等于关闭，加拿大网络状态各源不一。商业利益：媒体流量。"
+        },
+        {
+          "title": "泰国政府自建电商平台：佣金5%，12-30开放卖家注册，2027-03试运行",
+          "author": "泰国总理府部长Napintorn Srisunpang宣布，OSMEP承建；tkkuajing转述",
+          "date": "2026-12-29宣布，12-30开放注册",
+          "url": "https://www.tkkuajing.com/news/show/2883.html",
+          "grade": "A/B",
+          "note": "新增点：对比外资平台15%-16%佣金、综合成本30%-37%，目标10万商户、50万件商品，配套直播与内容培训；同期要求TikTok Shop/Lazada/Shopee费率回调至2026-01-01水平维持到2027-05。局限：平台名称、附加费、境外主体入驻资格未公布，流量履约未验证。"
         }
       ],
       "notes": []
@@ -3474,6 +3554,14 @@ const catalog = {
           "url": "https://www.multiforce.app/ch/articles/multiforce-launches-first-infinite-usage-ai-workforce",
           "grade": "C",
           "note": "反计量定价样本：个人HK$390/月、企业HK$3900/月10席位全含无限用量，每周一重置标准配额，耗尽自动切轻量模型不断流程、复杂步骤切回主引擎，含每月40-500小时云端电脑。局限：首个为厂商自称，标准配额量与降级质量落差未披露。商业利益：官网销售。"
+        },
+        {
+          "title": "受监管行业AI项目预算中位数：保险4320美元/医疗4000/金融与法律3000",
+          "author": "VIZIO AI（引AI Build Index公开项目brief）",
+          "date": "样本2025-12至2026-11-04，2026-12-28复核",
+          "url": "https://www.vizio.ai/guides/ai-project-cost-in-regulated-industries",
+          "grade": "B/C",
+          "note": "新增点：API集成医疗4760美元 vs 电商1550美元约3倍，定制Agent医疗4800 vs 电商3550，合规提及率医疗25.3%/保险18.5%/法律16%/金融7.4%。局限：公开市场买家开价非成交价，保险样本仅84。商业利益：作者卖Agent开发服务。补项目制外包分行业价格锚。"
         }
       ],
       "notes": []
@@ -4144,6 +4232,14 @@ const catalog = {
           "url": "https://www.km.gov.cn/c/2026-12-25/5136365.shtml",
           "grade": "A",
           "note": "现金启动补贴加电商项目补贴加金融探索结构，区别于在册词元额度报销：社区免费工位普惠算力共享语料订单撮合，算力企业提供一定额度免费算力加阶梯优惠（未量化），政府国企5万元以下小额直采向OPC开放。局限：免费额度阶梯价兑付率未公布，算力贷Token贷仅鼓励无产品落地。商业利益：地方招商。"
+        },
+        {
+          "title": "Verda七卡降价：12-27至28 B200 9.405→9.029美元/卡时，自12-22累计-10.6%",
+          "author": "GPUJournal Price Watch（gpujournal.ai）",
+          "date": "2026-12-28核查",
+          "url": "https://gpujournal.ai/price-watch",
+          "grade": "B",
+          "note": "新增点：A100 80GB/L40S同降4%，spot维持按需价40%，H100 SXM 5.675/H200 7.976美元未动，其余核查厂商全平；单一厂商连续回吐12月涨价。局限：第三方读牌价，未验证成交与库存。商业利益：价格监测站本身。"
         }
       ],
       "notes": []
@@ -4461,6 +4557,14 @@ const catalog = {
           "url": "https://www.uaeindustryinsider.com/insights/ai-concierge-dubai-travel-platform-launch-web-ios-android",
           "grade": "C",
           "note": "新增旅行消费样本：对话规划后机票酒店接送活动eSIM同一购物篮一次结账，称可在Claude与ChatGPT内使用，自筹资金先在GCC获客再计划企业差旅版；公司称覆盖750多家航司、200多万家酒店、注册用户3000多、约80%付费用户在GCC。区别于陪伴融资，是跨品类单次结算加大模型助手分发。局限：公司数据未审计，比大型OTA低至30%为公司说法。商业利益：公司获客宣传，站点有付费发布入口。"
+        },
+        {
+          "title": "SiteMinder对AI渠道酒店订单收6%佣金且不可退出",
+          "author": "Vallois Choi/MaXch（博客，酒店AI优化服务商）",
+          "date": "研究日2026-12-30，收费自2026-12-01生效",
+          "url": "https://www.maxch-now.com/siteminder-now-charges-6-on-ai-bookings-here-is-what-hotels-are-actually-paying-for/",
+          "grade": "B",
+          "note": "新增点：Demand Plus酒店经DirectBooker插件在ChatGPT/Claude内成交的已完成入住按净额收6%+税，取消/no-show须次月7日前对账才免收，AI订单打包无opt-out；对照Wink约15%全包、有机AI推荐引流官网0佣金。局限：二手解读未直读官方原文。商业利益：作者卖酒店AI可见度优化。AI旅行助手内成交单独抽佣的新结算层。"
         }
       ],
       "notes": []
@@ -4962,6 +5066,14 @@ const catalog = {
           "url": "https://autonomousobserver.com/story/tech-a-robot-guide-for-blind-people-reaches-its-first-users",
           "grade": "B",
           "note": "刚需辅助硬件结算样本：两轮导引机器人首批客户开始收货，试用覆盖美英加，售价3500美元、前500名订金用户2800美元，首年后数据连接40美元/月，现在预订预计2027年末交付。局限：交付台数留存续费未披露，不能承重、初期无逐向导航。商业利益：公司预订获客。"
+        },
+        {
+          "title": "Envision视障AI眼镜停服反转：已找到接续伙伴，跨年继续运行不在12-31停止",
+          "author": "CyanBridge Labs（竞品应用厂商，博客）",
+          "date": "2026-12-24公告，12-29复核",
+          "url": "https://cyanbridgelabs.com/blog/envision-glasses-shutdown-alternatives",
+          "grade": "C",
+          "note": "新增点：推翻10-05无伙伴则12-31停开发、在线功能逐步关停、订阅取消的原计划。局限：伙伴未具名、协议未最终落定、订阅/保修/维修条款未公布。商业利益：作者销售替代应用并自荐。硬件渠道由关停转存续。"
         }
       ],
       "notes": []
@@ -5319,6 +5431,22 @@ const catalog = {
           "url": "https://finance.sina.cn/stock/jdts/2026-12-29/detail-inkfuexn9807626.d.html",
           "grade": "A",
           "note": "新增裁判尺度：科技公司以全面转型AI、岗位撤销为由解除3年多软件测试工程师合同，北京三中院认定裁撤团队、设AI部门属自主经营决策而非劳动合同法第40条第3项客观情况重大变化，且测试验收工作只是转给其他员工、公司未举证协商变更，判违法解除并继续履行；杭州AI质检主管降薪调岗、广州平面设计师案同判违法。AI替代用工不能单方把技术升级风险转嫁劳动者，须先培训、调岗、实质协商。局限：个案裁判非新法，赔偿数额未披露。商业利益：无直接带货。"
+        },
+        {
+          "title": "AI训练岗位时薪普查（美区）：通用任务典型35美元/时、专家约85美元/时",
+          "author": "aitrainer.work（岗位聚合站）",
+          "date": "数据日2026-12-30",
+          "url": "https://aitrainer.work/guides/how-much-can-you-make-training-ai",
+          "grade": "B",
+          "note": "新增点：24平台3018个对美开放岗位、去重时薪中位84美元，但通用评分/标注典型仅35美元/时、语言类20、编程90、法律110；56%注明工时岗位每周≤10小时或无最低量，90%含多为无偿的面试/测评，示例首月使35美元名义时薪降至26.92美元有效时薪。局限：样本偏专家岗、只计标价非到手，页面数字会漂移。商业利益：岗位板导流。"
+        },
+        {
+          "title": "美国AI工资保险法案H.R.11577：被AI替代者补50%工资差，上限1000美元/月",
+          "author": "EcoTechN引GovInfo官方文本（媒体）",
+          "date": "2026-12-17提出，12-25报道",
+          "url": "https://ecotechn.com/ai-wage-insurance-act-would-pay-displaced-workers-up-to-1000-a-month-funded-by-royalties-on-ai-model-revenue/",
+          "grade": "B",
+          "note": "新增点：覆盖全职满2年、年薪低于7万美元、高暴露职业且符合失业救济者，另最高7500美元转型支持；筹资为大型开发者0.2%/年模型收入特许费（可升至1%）加5% AI利润附加税。局限：仅提出阶段，无听证表决，不能当可申领权益。以AI收入税反哺被替代劳动者的立法机制。"
         }
       ],
       "notes": []
@@ -5718,6 +5846,14 @@ const catalog = {
           "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html?m=1",
           "grade": "A",
           "note": "只记执法量级锚点：2026年7-11月48个司法辖区行动，识别5760名嫌疑人、查封约1.42亿美元资产、冻结50个虚拟资产钱包，Meta禁用22.2万余用户账号与1.1万广告账号。局限：非纯AI案件、AI占比未拆分，结果为暂定。商业利益：无。"
+        },
+        {
+          "title": "小红书AI仿冒名人专项：11-01以来处置笔记11万余篇、封禁黑灰产账号1万余个",
+          "author": "小红书薯管家（平台公告），红星新闻/广州日报大洋网转述",
+          "date": "2026-12-30 18:02",
+          "url": "https://news.dayoo.com/society/202612/30/140000_55038094.htm",
+          "grade": "A",
+          "note": "新增点：仿冒名人类7.79万余篇、禁言4千余账号；打击未授权仿冒形象声音虚构发言、伪造名人代言引导购买/付费/打赏，两个带货账号已封。局限：处置数为平台自报未审计、无申诉恢复率。带货型深伪升级账号级封禁的新口径。"
         }
       ],
       "notes": [
@@ -6193,6 +6329,14 @@ const catalog = {
           "url": "https://www.usagepricing.com/blueprint/activity/venice-2026-12-29-uncensored-models-price-halved",
           "grade": "B",
           "note": "文档价与实际价不一致：12-21与12-29两份官方价目表逐行比对18个文本模型价减半，如Venice Uncensored 1.2为0.10/0.45美元/百万token；只能证明到期6天后文档仍显半价，不能证明实际结算价，勿写成新一轮降价。局限：第三方快照。商业利益：价格数据站流量。"
+        },
+        {
+          "title": "去拒绝API供给扩至16家横评：同模型Venice限时0.075/0.30美元每百万token",
+          "author": "Nodecode/Foresight Labs（厂商自营比价页）",
+          "date": "2026-12-30更新，价格12-28核查",
+          "url": "https://nodecode.ai/uncensored-llm-api",
+          "grade": "C",
+          "note": "新增点：DeepSeek V4.1 Flash 1214去拒绝版Venice标准价0.15/0.60、Refuseless 0.10/0.38、Nodecode Cyber v1 0.33/1.32且1024并发、5美元起无KYC可付Monero，11家支持Anthropic Messages原生接入。局限：厂商自排第一、拒绝率题集不可横比、牌价非账单。商业利益：自售Cyber v1。灰色托管多厂商渠道结构，只记机制风险。"
         }
       ],
       "notes": [

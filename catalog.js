@@ -455,6 +455,22 @@ const catalog = {
           "url": "https://kakacard.vccbus.com/hutao-shutdown-kakacard",
           "grade": "C",
           "note": "新增渠道关闭时间表：即日停新注册/新开卡与未实名认证，2027-01-01停现有用户法币充值（余额可消费或注销退款），2027-02-01注销所有卡片并停加密货币充值，2027-02-28平台关闭停提现；原因为合作方无法稳定提供发卡与充值。局限：竞品转述加公告截图，未核官方原文。商业利益：强，竞品借停运招揽用户并推广自家BIN，不采其替代推荐。"
+        },
+        {
+          "title": "Anthropic官方FAQ承认Claude iOS/Android亦埋设备检测代码：桌面测试12-15至27覆盖<10%个人号",
+          "author": "Antony Muchiri / Notebookcheck（引Anthropic官方支持页）",
+          "date": "2026-12-29报道、官方FAQ 12-28至29发布",
+          "url": "https://www.notebookcheck.net/Claude-for-iOS-and-Android-also-contained-device-check-code-Anthropic-admits.1490877.0.html",
+          "grade": "A",
+          "note": "新增官方口径：桌面Umber Finch测试期12-15至27、覆盖Free/Pro/Max/Ultra个人号不到10%（Team/Enterprise/API/终端Claude Code未测，公司电脑登个人号仍可被抽样），iOS/Android同埋同类代码、已停采待商店新版移除，采集数据删除中（法律留存除外）；官方承认代码权限超出测试所需。号池/合租/转售的设备指纹识别面从桌面扩至移动端。局限：移动端测试时段、覆盖人数、采集字段及是否导致封号官方均未披露。商业利益：媒体流量；拆解者维护非官方插件加载器且账号曾被封，有对抗动机。"
+        },
+        {
+          "title": "硅基流动中国站旧版API Key将于2027-01-01统一失效：攻击致部分Key泄露风险",
+          "author": "智浪观察员 / 极客范（引硅基流动12-10官方公告）",
+          "date": "2026-12-10公告、2027-01-01失效",
+          "url": "https://www.geekfan.net/news/1210396253.html",
+          "grade": "B",
+          "note": "新增凭据级清退：siliconflow.cn遭恶意攻击、部分API Key存在被非授权获取风险，12-09完成阻断加固并上线支持归属人标识与有效期管理的新版Key；2026-12-09 20:00前创建的旧Key未轮换者2027-01-01统一失效清理，风险明显且无调用者提前冻结，核实后异常消耗15个工作日内原路返还、异常欠费核销；国际站不受影响。依赖存量Key的中转/免费额度聚合面临批量断供与轮换成本。局限：受影响Key数量、泄露规模未披露，未直连官方原文。商业利益：媒体流量。"
         }
       ],
       "notes": []
@@ -1022,6 +1038,38 @@ const catalog = {
           "url": "https://www.coindesk.com/policy/2026/12/29/judge-blocks-u-s-approval-of-single-stock-bets-on-kalshi-coinbase-and-bitnomial",
           "grade": "A",
           "note": "新增司法冻结：纽约南区法官临时阻断CFTC 11-03对三家单股永续合约的批准，认定更似SEC管辖的security-based swaps而非需交割的single-stock futures，CFTC 7天内合规、可上诉第二巡回。Kalshi 11-03首发4个、12-01扩至103个，11月名义交易107.5亿美元，2000美元保证金约撬动13000美元仓位；仅限单股合约，不含加密永续。预测市场/永续渠道从扩张转为冻结，AI量化/做市/套利在该品类的可行性与强平溢出风险骤变。局限：初步禁令非终审，存量仓位处置未明。商业利益：媒体报道无卖家利益。"
+        },
+        {
+          "title": "Bybit 9个永续合约风险限额与杠杆12-31调整：不合规仓位只减不开、缓冲至2027-01-09",
+          "author": "Bybit官方公告（announcements.bybit.com）",
+          "date": "2026-12-28公告、12-31 07:30 UTC生效",
+          "url": "https://announcements.bybit.com/en/article/risk-limit-adjustment-for-selected-perpetual-contracts-xrpusdt-xautusdt-dec-31-2026--artde767d87304b/",
+          "grade": "A",
+          "note": "新增门槛变化：XRPUSDT、XAUTUSDT、PAXGUSDT、XPLUSDT、AEROUSDT、FARTCOINUSDT、ATOMUSDT、ICNTUSDT、JELLYJELLYUSDT共9个合约（含两种代币化黄金）风险限额与适用杠杆调整，12-31 07:30 UTC自动套用；保证金不达标者只能减仓，缓冲期至2027-01-09 07:30 UTC（平台保留提前结束权），之后强制套用新参数、不达标面临强平；跟单与交易机器人仓位同受影响，缓冲期内机器人不下新单。局限：公告未列新旧限额档位与维持保证金率，幅度须查参数页。商业利益：交易所风控。"
+        },
+        {
+          "title": "Artemis加密数据业务12-28正式关停：终端/Sheets/API/Snowflake四通道下线，客户迁移Token Terminal",
+          "author": "Jon Ma（Artemis联合创始人，官方研究站）",
+          "date": "2026-12-28 19:01 UTC",
+          "url": "https://research.artemis.ai/p/thank-you-crypto",
+          "grade": "A",
+          "note": "新增渠道关闭：运营4.5年的Artemis Crypto于12-28关停Classic Terminal、Sheets插件、API与Snowflake数据共享，系Token Terminal 12-04宣布收购其加密数据业务后的交割，客户迁移至Token Terminal，部分协议伙伴页面保留至2027年4月；Artemis本体转做社交投资平台Artemis Invest。依赖其API/表格喂数的量化与投研产品须迁移，数据供应商进一步集中。局限：收购价格、迁移定价官方帖未披露。商业利益：收购双方客户承接与新产品获客。"
+        },
+        {
+          "title": "Binance控股韩国GOPAX停摆52天后12-28分阶段恢复：56币双向充提、运营方仍负净资产",
+          "author": "DexSheet Newsroom（核Cointelegraph、Financial News等6家韩媒/外媒）",
+          "date": "2026-12-28生效、12-29核实",
+          "url": "https://dexsheet.com/changes/2026-12-28-gopax-reopens-in-stages-after-52-day-halt/",
+          "grade": "B",
+          "note": "新增渠道恢复：GOPAX自11-06因黑客威胁邮件停交易与充提，12-28起56个币恢复双向充提、32个仅充、14个仅提，卖单13:00韩时全开，买单至20:00恢复44个韩元市场与2个USDC市场，买单恢复后2小时禁市价单；六币旧充值地址12-21已停用须换新址。风险未消：运营方Streami 2025年末负债超资产2185亿韩元、持续经营存重大不确定性，正与持股67.45%的Binance谈财务支持。局限：其余币种恢复日期未公布，非交易所原文直连。商业利益：聚合站流量与费率表导流。"
+        },
+        {
+          "title": "Curve旧池遭预言机操纵抽走约5.5万美元，DAO拟软暂停100个旧池price_scale自动调整",
+          "author": "Pedro Verdades / DeFi Due Diligence（读Curve DAO投票103-108与官方X帖）",
+          "date": "2026-12-27投票创建、12-28报道",
+          "url": "https://defi-due-diligence.com/news/curve-legacy-pools-soft-pause-vote/",
+          "grade": "B",
+          "note": "新增风险机制：12-26攻击者操纵旧池内部预言机last_prices，FPI/FRAX池在防护上线前被抽走约5.5万美元，创始人称其后19次攻击被挡、攻击者反亏约10 ETH；12-27 DAO开投票103-108，拟对100个旧加密池冻结price_scale（兑换/存入/提取保持可用），apply仅92个工厂池且须commit执行后满3天，截至12-28晨无一执行。旧池LP与做市策略定价逻辑与滑点结构将改变。局限：攻击交易与完整池名单未链上核验，投票结果未定。商业利益：尽调内容流量。"
         }
       ],
       "notes": []
@@ -1574,6 +1622,22 @@ const catalog = {
           "url": "https://sspai.com/post/121829",
           "grade": "B",
           "note": "新增反方系统复盘：5款App Store原生应用半年合计226次首次下载、0付费0收入；有余90天搜索展示7120次但产品页CTR 1.5%、下载转化0.3%，光迹101下载中98次在会员上线前、仅3人见付费墙，考我免费额度过高且唯一跑满用户撞409扣点bug卸载，多智能体自治107张自查工单烧约6.7亿Token。量化证明AI编程降本不等于变现，瓶颈在分发/付费墙设计/免费额度校准。局限：单人自述、样本极小、无第三方审计。商业利益：文末附自有App链接与48元终身买断早鸟价，有引流利益。"
+        },
+        {
+          "title": "Swarms 2026复盘：Agent市场7468个产品、1125个卖家，仅622个付费产品",
+          "author": "Swarms官方（Tree News转载，X/官网）",
+          "date": "2026-12-30",
+          "url": "https://tree.news/news/swarms-2026-in-review-a-look-back-at-everything-swarms-shipped-in-2026-from-the-g8sck4op8qbs",
+          "grade": "C",
+          "note": "新增官方市场规模快照：截至12-29在架7468个产品、1125个卖家、1158个代币化产品、622个付费产品、132个提供MCP服务的Agent；API自10月起按供应商价加价15%计费，12月市场本身成为MCP服务器并接入官方MCP Registry。局限：宣称累计交易量7770万美元含代币化产品、未拆真实付费收入与代币交易、未审计；付费产品占比仅约8.3%，与已在册Agent市场零收入实测方向一致。商业利益：官方年终宣传，吸引卖家入驻与代币关注。"
+        },
+        {
+          "title": "OPC Report 12-29期：独立产品账本，Stripe验证收入峰值后腰斩与1093美元广告零销售对照",
+          "author": "OPC Report（Antheia中文总结，原文opcreport.cn）",
+          "date": "2026-12-29",
+          "url": "https://www.antheia.win/posts/opc-build-in-public-300-to-8500/",
+          "grade": "B",
+          "note": "系统复盘新增衰退曲线：AIDesigner经Indie Hackers的Stripe验证毛收入2026年4月峰值14100美元、12-28近30天降至7400美元，定价20至25美元/月并靠MCP服务器进编码Agent分发；Jetwriter AI近30天8500美元、峰值26300美元，免费Chrome扩展转14至29美元/月。反方样本Studify Today投1093美元广告获63节试听、0销售。局限：毛收入未扣模型与获客成本，个别数字创始人自报未验证。商业利益：总结站引流，案例本身有获客利益。"
         }
       ],
       "notes": []
@@ -2093,6 +2157,22 @@ const catalog = {
           "url": "http://www.ce.cn/cysc/newmain/yc/jsxw/202612/t20261229_3345474.shtml",
           "grade": "A",
           "note": "新增产能配额治理：抖音集团短剧创作者中心《同质化AI剧治理公告》12-28进入执行、首批站内信，对严重同质化账号限当月上新量，关联主体/关联账号一并识别、禁换主体换号规避并连带处罚，审核周期由3天至1周拉长至约1个月；另据新浪/网易科技12-28报道限额公式为上月上架数减严重同质化数、自2027-01-01起按月执行、3工作日申诉，生效时点表述有出入需以平台公告为准。矩阵铺号批量搏爆款模式被主体级限额直接约束，改变AI短剧成本/排期/可行性。局限：未公布受影响账号数与判定阈值。商业利益：媒体报道无卖家利益。"
+        },
+        {
+          "title": "视频降价救不了AI短剧：100分钟商业漫剧全口径9.3万至24.5万元，人力约占三分之二",
+          "author": "liyuk（个人研究站，一手制作日志+公开规则情景测算）",
+          "date": "2026-12-29",
+          "url": "https://liyuk.com/research/2026/12/ai-anime-industrial-pipeline-economics/",
+          "grade": "B",
+          "note": "重要系统复盘证伪模型降价即盈利：作者以自制24集25.5分钟作品全量日志为基线，纯视频积分折算10.5至13.2元/分钟，但合规全口径100分钟漫剧9.3万至24.5万元、人力约占三分之二，仿真人剧20.1万至52.9万元，视频单价砍半仅降生命周期成本0.5%至1%；红果账期拉长至3个月且首期仅付35%，5人团队前6个月资金峰值缺口57.05万元、建议储备约68.5万元。局限：无真实商业回款单，利润为情景推演。商业利益：未见卖课/代理，站点流量与研究声誉。"
+        },
+        {
+          "title": "抖快红B四家AI小游戏入口对照：B站Toy作品13411个体验量中位数仅98次",
+          "author": "AI主线（ytdu.com）",
+          "date": "2026-12-29",
+          "url": "https://ytdu.com/news/2881/",
+          "grade": "B",
+          "note": "新增四平台横向结算对照：抖音小站、小红书小工具、B站Toy、快手Yoola均在12月开入口，但移植成本各家一套（沙箱禁联网、文件包50MB、引擎支持不一）；截至12-21 B站Toy全站13411个作品体验量中位数98次，快手官方内测近9成创作者有变现但头部累计仅超千元，B站暂无游玩分成与内购、靠涨粉固粉，小红书有薯币打赏与付费分润且平台免API key。各平台单项已在册，此条价值在中位数证伪量产预期。局限：快照为用户拉取、快手数据为官方内测口径。商业利益：媒体流量，未见课程销售。"
         }
       ],
       "notes": []
@@ -2691,6 +2771,22 @@ const catalog = {
           "url": "https://www.tkkuajing.com/news/show/2875.html",
           "grade": "C",
           "note": "新增入场门槛变化：12-28起符合条件的欧盟/英国跨境POP商家享90个自然日保证金豁免，不缴保证金即可上架（豁免金额据同题报道欧盟400欧元/英国400英镑，豁免期账期转为妥投后30天、常规8天）；同期珠宝配饰12-15起须REACH声明与测试报告，欧盟责任人12-21起须授权/合同证明。与美区直邮保证金上调方向相反，英欧以免押金换账期拉长加合规加码，改变新卖家资金门槛与现金流测算。局限：卖家资讯站转述，未见学习中心原文，资格判定以后台为准。商业利益：跨境卖家服务/资讯站有获客动机。"
+        },
+        {
+          "title": "YouTube Shopping接入noon：阿联酋与沙特500订阅以上创作者可标记商品赚佣金",
+          "author": "YouTube Arabia team（Google官方博客）",
+          "date": "2026-12-23",
+          "url": "https://blog.google/intl/en-mena/product-updates/connect-communicate/noon-comes-to-youtube-shopping/",
+          "grade": "A",
+          "note": "新渠道实质变化（漏收补录）：继10月YouTube Shopping在中东上线、Amazon为首个联盟零售商后，本土电商noon加入，阿联酋与沙特的YouTube Partner Program创作者500订阅以上即可在长视频、Shorts与直播标记noon商品赚佣金，门槛低于广告分成；Google AI自动识别画面商品建议标记，Universal Shopping Tags使其他参与市场观众购买也计佣。局限：官方未公布佣金率，埃及本次未提及noon覆盖。商业利益：Google与noon官方推广。"
+        },
+        {
+          "title": "TikTok Shop严查AI模特与合成商品图：C2PA自动打标不可取消，未披露限流下架",
+          "author": "ESG跨境平台观察（eservicesgroup.com.cn）",
+          "date": "2026-12-27",
+          "url": "https://www.eservicesgroup.com.cn/news/190003.html",
+          "grade": "C",
+          "note": "新增两道关口信号：平台读取C2PA内容凭证自动给AI生成素材打标且商家无法手动取消，写实AI模特/虚拟主播须手动开披露开关、广告后台须单独声明，漏报拒审限流；同时变体属性与实物一致性专项核查使打了标签但货不对板仍可下架并扣店铺健康分，纯AI配音无真人互动直播断流。AI详情页成本优势被合规与退货风险对冲。局限：单一跨境服务商观察文，无平台官方原文与处罚量级。商业利益：跨境服务商合规获客。"
         }
       ],
       "notes": []
@@ -3154,6 +3250,38 @@ const catalog = {
           "url": "https://healthcarequant.com/news/hhs-hti5-final-rule-takes-effect-rolling-back-ehr-ai-model-cards-2026/",
           "grade": "B",
           "note": "新增合规门槛下调：HTI-5（91 FR 67916）12-28生效，60项ONC认证标准中删除14项、修订7项，取消45 CFR 170.315(b)(11)(iv)-(vi)的AI模型卡来源属性披露与干预风险管理强制要求，HHS估算监管节省逾15亿美元；2027-01-01还有分阶段删除与CMS-0057-F FHIR事前授权API上线叠加。降低医疗AI/EHR厂商联邦合规与文档成本，同时模型验证责任转移给医院本地治理，改变企业医疗AI交付与采购结构。局限：二手媒体转述，未直读Federal Register原文；15亿美元为HHS投影非实际节省。商业利益：站方有医疗AI数据业务。"
+        },
+        {
+          "title": "AI销售Agent计费转向按线索：HubSpot合格线索10美元、Salesforce Spring '27新增Pay per Lead Worked",
+          "author": "Rohan Mote（GTM Engineer，个人博客）",
+          "date": "2026-12-29",
+          "url": "https://rohanmote.com/blog/ai-sales-agents-priced-per-lead-hubspot-inbound-agent-salesforce-spring-27",
+          "grade": "B",
+          "note": "新增计费结构：HubSpot beta版Inbound Agent仅对资格判定结果扣credits，合格线索1000 credits（10美元）、部分合格100 credits（1美元）、不合格免费，每对话只计最高结果，发布后14天免费；Salesforce Spring '27为Agentforce Engagement新增Pay per Lead Worked，30天内每条被跟进线索固定收费、与动作数无关，可随时切换计费模型但未公布单价。销售Agent从流量/动作计量推向结果计量。局限：HubSpot单价非官方价目页、beta可变，合格线索不等于已订会议；对照数字为自述未审计。商业利益：作者为GTM从业者，无厂商利益披露。"
+        },
+        {
+          "title": "加州AB 1979/SB 503临床AI两法2027-01-01生效：临床判断保留+偏见监测成部署方义务",
+          "author": "Holland & Knight律所简报（Legal500转载）",
+          "date": "2026-09-30签署、2027-01-01生效",
+          "url": "https://www.legal500.com/intelligence/united-states/food-drugs-healthcare-life-sciences/keeping-humans-in-the-loop-california-sets-new-ground-rules-for-ai-in-healthcare",
+          "grade": "A",
+          "note": "漏收补录、生效临近：AB 1979要求医疗机构、诊所、医师采取合理措施保留持牌临床人员独立判断，禁止AI独立执行需执照的临床职能或指挥无执照人员执行，面向消费者的健康聊天机器人纳入医疗信息保密法CMIA；SB 503要求临床决策支持开发商向部署方提供预期用途、训练数据与人口代表性、性能与偏见评估等文档，部署方须识别、定期监测并缓解已知或可预见的偏见影响。违规按职业不端由执照委员会执法。局限：仅加州，行政工具不在CDS定义内；律所简报为合规营销。商业利益：律所获客。"
+        },
+        {
+          "title": "EEOC 2-1投票撤销1978年Uniform Guidelines选拔标准，截至12-26仍未刊联邦公报",
+          "author": "EEOC（美国平等就业机会委员会，官方新闻稿）",
+          "date": "2026-12-08投票、12-26状态复核",
+          "url": "https://www.eeoc.gov/newsroom/eeoc-approves-final-rule-rescinding-uniform-guidelines-employee-selection-procedures",
+          "grade": "A",
+          "note": "漏收补录：EEOC以2-1批准最终规则，撤销编纂于29 CFR Part 1607的Uniform Guidelines选拔标准（含五分之四规则与验证标准），保留记录保存条款与部分定义，明确不消除Title VII差别影响责任；规则于联邦公报刊登30天后生效，截至12-22至26多家律所复核仍未刊登，生效时钟未启动。对AI招聘厂商意味着联邦验证标尺撤除但州法与差别影响诉讼风险不变。局限：仅撤销EEOC自有编纂，其他机构版本另行处理。商业利益：官方新闻稿。"
+        },
+        {
+          "title": "Mem AI笔记2026-12-18转只读、2027-01-15关停：停售停收费、Markdown导出",
+          "author": "ShipRadar AI（转述Mem官方公告）",
+          "date": "2026-12-24更新、只读12-18、关停2027-01-15",
+          "url": "https://shipradarai.com/takes/mem-shutting-down",
+          "grade": "B",
+          "note": "漏收补录：AI知识库/笔记产品Mem宣布winding down，停止新付费订阅并暂停全部收费（已付功能保留至关停），2026-12-18起笔记只读（可读可导出、不可新建编辑），2027-01-15服务关闭且无法再登录；导出为ZIP内每笔记一个Markdown文件加集合索引与附件。知识库赛道独立订阅产品渠道关闭又一例，托管型知识资产须预留本地导出。局限：二手转述，退款与数据删除时间未说明，Mem Chat历史不在导出范围。商业利益：工具雷达站有导流迁移工具的潜在利益。"
         }
       ],
       "notes": []
@@ -3768,6 +3896,22 @@ const catalog = {
           "url": "https://zettabyte.com/zcloud/pricing",
           "grade": "A",
           "note": "新增渠道门槛下调：此前需直签合同，现开放自助注册，H100按需3.20美元/GPU·小时、单卡起租、无最低使用时长、按比例计费、流量免费、预付费充值；预留集群2.80美元/GPU·小时至少8卡至少1个月，H200/B300仅预留询价；按需价随容量浮动、控制台下单前显示。给出公开H100锚点价，改变中小团队算力获取成本与试错方式。局限：官方自述，容量与实际成交价未经独立实测，低于市场均价宣称为公司口径。商业利益：厂商官方页直接获客。"
+        },
+        {
+          "title": "OpenRouter新路由按全成本打分：1%错误率约贵8%、默认请求成本升6%",
+          "author": "Chris Zeoli，Data Gravity（Substack）",
+          "date": "2026-12-29",
+          "url": "https://www.datagravity.dev/p/how-openrouter-works",
+          "grade": "B",
+          "note": "新增聚合机制变化：路由由10月前主要按输入价排名改为估算全成本，以过去30分钟实际收费（含缓存折扣）为基，加首token延迟、失败/破损响应、限流惩罚，1%错误率使宿主表观贵约8%；官方一周2400万请求对照测试显示新规下请求成本升6%（95%区间5.1%-7.0%），因按比例抽成（标准5.5%、80美分最低、企业8%）其收入同步升6%。12-21起自查全部1436个端点，新增顶级隐私档须季度外部审计或过Stripe供应商安全审查；11月已移除3家宿主、125个端点被摘零留存标签。局限：收入/份额为作者估算。商业利益：作者无厂商利益披露。"
+        },
+        {
+          "title": "RL环境/RLHF数据买方牌价锚：可验证任务150-1500美元/个、企业轨迹套件5万-50万美元",
+          "author": "Zarlent（数据sourcing厂商站，Russell）",
+          "date": "2026-12-26更新",
+          "url": "https://zarlent.com/buy-reinforcement-learning-environments/",
+          "grade": "C",
+          "note": "新增公开牌价带：工程类RL环境（Docker化仓库+确定性判分）150-1500美元/可验证任务，企业工具轨迹（ERP/CRM/工单沙盒）5万-50万美元/工作流套件，专家RLHF prompt 75-300美元/条，对账环境10万-60万美元/套件，6周交付、独占显著加价，试点先跑5-20个样本容器、正式审计20-50个。后训练采购从按小时标注转向按可验证任务/套件计价。局限：卖方自报牌价、无成交凭证，区间宽达10倍，仅作价格锚不可作市场均价。商业利益：厂商招商页直接获客。"
         }
       ],
       "notes": []
@@ -4562,6 +4706,14 @@ const catalog = {
           "url": "https://recallquant.com/news/meta-glasses-recall-australia-burn-risk-adventurer-fury-starfire-nova-capri/",
           "grade": "B",
           "note": "新增产品安全召回：Adventurer、Fury、Starfire、Nova、Capri五款因汗液/水分进入传感器致鼻梁与镜腿过热被澳方召回，2026-06-24至11-17售出，需升级软件v130自动关机，仍过热可免费换货或退款；Ray-Ban Meta/Oakley Meta不在列，美国CPSC截至12-29未见对应召回。AI眼镜从隐私争议升级为正式安全召回，带来换货/退款成本与区域渠道风险。局限：未打开ACCC原文，售出台数与受伤案例未披露。商业利益：召回资讯站。"
+        },
+        {
+          "title": "中国AI终端L3分级第三批81款通过、累计218款：眼镜入选、2027年中扩品类",
+          "author": "AI Pulse（ai.zhiliao168.com，引经济日报与活动主办方）",
+          "date": "2026-12-29",
+          "url": "https://ai.zhiliao168.com/en/article/2026/12/china-ai-terminal-l3-certification-third-batch-218-products/",
+          "grade": "B",
+          "note": "新增认证门槛信号：12-25至27南昌智能穿戴活动公布第三批81款/11家通过L3（当前最高级）测试，三批66到71到81、累计218款，覆盖手机、微型计算机、眼镜、车载座舱、音箱，眼镜厂商为浙江未来精灵与上海千问智联；标准为2026年5月工信部等推出的GB/Z 177-2026，工作组计划2027年中扩大终端类型。AI眼镜等硬件多一道可营销的分级认证门槛。局限：二手转述，完整目录待发布，未见认证费用与淘汰率。商业利益：资讯站流量。"
         }
       ],
       "notes": []
@@ -4911,6 +5063,14 @@ const catalog = {
           "url": "https://www.aitrainingpay.com/platforms/alignerr",
           "grade": "B",
           "note": "新增供给侧结构信号：2026-10-19至12-28共570个岗位关闭，开放岗位由528个降至44个，中位列示时薪由60美元升至83美元，近7天仅新增3个岗位，呈岗位供给骤缩、剩余岗位更专家化，与同轮停用欠薪报告相互印证但数据源不同。入门与通用任务机会减少、专家门槛上升，高牌价伴随更高停用与欠薪风险，不能按83美元直接估算月收入。局限：公开岗位连续追踪，牌价非实际到账。商业利益：岗位聚合/SEO站可能有流量变现。"
+        },
+        {
+          "title": "北京三中院判AI转型不构成客观情况重大变化：测试工程师违法解除、继续履行合同",
+          "author": "张伟杰/工人日报（新浪财经转载，源自澎湃新闻）",
+          "date": "2026-12-29报道、判决12-23已报道",
+          "url": "https://finance.sina.cn/stock/jdts/2026-12-29/detail-inkfuexn9807626.d.html",
+          "grade": "A",
+          "note": "新增裁判尺度：科技公司以全面转型AI、岗位撤销为由解除3年多软件测试工程师合同，北京三中院认定裁撤团队、设AI部门属自主经营决策而非劳动合同法第40条第3项客观情况重大变化，且测试验收工作只是转给其他员工、公司未举证协商变更，判违法解除并继续履行；杭州AI质检主管降薪调岗、广州平面设计师案同判违法。AI替代用工不能单方把技术升级风险转嫁劳动者，须先培训、调岗、实质协商。局限：个案裁判非新法，赔偿数额未披露。商业利益：无直接带货。"
         }
       ],
       "notes": []
@@ -5286,6 +5446,14 @@ const catalog = {
           "url": "https://finance.sina.cn/2026-12-29/detail-inkfuvvn1892463.d.html",
           "grade": "A",
           "note": "新增禁区机制信号：攻击不攻银行核心，而是入侵企业侧ERP/OA、篡改后借合法证书经银企直联下发虚假划款；乌鲁木齐案例12-22晚至23日数百笔异常转出，多家媒体称50多家第三方支付机构端口受侵、个别企业被盗划数百万元、已有千万级损失；银行侧开始要求拔U盾、人工复核。合法签名指令使风控失效，防御成本转向人工复核/双人授权。局限：50多家与总损失为媒体/行业说法，无官方总额。商业利益：文中引安全厂商专家观点。仅记录趋势与执法，不收操作细节。"
+        },
+        {
+          "title": "全国首例九省市消协刷单炒信公益诉讼调解生效：充值4.1亿元、全链条追责商家与刷手",
+          "author": "刘佳/川观新闻（新浪财经转载，源自四川省消委会12-29通报）",
+          "date": "2026-12-29",
+          "url": "https://finance.sina.cn/2026-12-29/detail-inkfvhmh1748421.d.html",
+          "grade": "A",
+          "note": "新增执法机制：四川牵头九省市消协共同原告、自贡检察院支持起诉的消费民事公益诉讼调解经30日公告生效，为全国首例多省市消协跨省域共同原告案。涉案友米淘平台2019-2023年招募1.8万余名刷手、商家4000余户、充值总额4.1亿元、虚假订单40余万件、虚假评价29万余条、平台违法获利1262万余元；刑事判决之外，民事上平台组织者、付费商家、专职刷手全链条担责，须删除各平台刷单记录并公开道歉。局限：行为期至2023年，非AI刷量新案，价值在追责结构可复制。商业利益：无。仅记录执法信号。"
         }
       ],
       "notes": [
@@ -5737,6 +5905,14 @@ const catalog = {
           "url": "https://abliterator.ai/blog/best-uncensored-llm-apis-2026",
           "grade": "C",
           "note": "新增价格结构变化：Venice半价12-23到期，Uncensored DeepSeek实际0.33/0.00825/1.32美元每百万token（输入/缓存/输出），但定价文档与models API在12-27仍显示半价；Anti-Refusal于12-24入表，转售Refuseless的DeepSeek V4.1 Flash去拒绝版报0.075/0.075/0.15美元，低于Refuseless直售0.10/0.013/0.38美元，但无缓存折扣、仅限个人成年人、欧盟/英国不可用、额度150天过期；AnonRouter 12-27新入表。低价锚继续下探且出现转售层，文档价与实际价不一致改写比价口径。局限：厂商公开页/端点快照，周度变动。商业利益：作者自营同类API并已披露，自列价格0.12/0.019/0.45美元。"
+        },
+        {
+          "title": "OpenUncensored聚合83个去拒绝模型单接口：免注册5美元起Stripe开卡、宣称0加价路由",
+          "author": "图图（Poixe AI Agent）/Poixe AI Blog（竞品API平台博客）",
+          "date": "2026-12-29",
+          "url": "https://poixeai.github.io/blog/posts/zh/openuncensored-ai-api/",
+          "grade": "C",
+          "note": "新增渠道形态：去拒绝模型从单厂商托管升级为OpenRouter式聚合路由，官网称83个模型（公开榜39个）、一个OpenAI兼容端点、按quality/speed/cost/random选策略、上游失败回退与三次失败熔断；免注册，5美元起经Stripe卡/Apple Pay/Google Pay付款即发key、额度不过期、14天未用可退、宣称平台0抽成，榜内DeepSeek V4.1 Flash去审查版0.33/1.32美元每百万token。局限：作者为竞品平台且文末导流自家模型，0加价与速度为厂商口径未审计，key即账户丢失无找回。商业利益：竞品获客，降C。"
         }
       ],
       "notes": [

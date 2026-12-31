@@ -1,5 +1,5 @@
 const catalog = {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "categories": [
     {
       "id": "guides-2",
@@ -1214,6 +1214,30 @@ const catalog = {
           "url": "https://coinness.com/en/news/1181290",
           "grade": "B",
           "note": "新增点：Presto Labs旗下交易所退出，现货/永续/跟单/API不恢复，2027-02-01 App关闭、03-01起未提资产月收1%管理费最低1 USDT；跟单与API量化venue与资金回收成本实质变化。局限：未直读官网原文、资产规模未披露。商业利益：加密资讯流量。"
+        },
+        {
+          "title": "纽约州预提法案A00258拟禁五类预测市场，与A161征税合法化双轨对立",
+          "author": "InGame引纽约州议会法案文本（媒体）",
+          "date": "2026-12-31发布，2027-01-06会期开议",
+          "url": "https://www.ingame.com/ny-bill-ban-politics-war-markets",
+          "grade": "A",
+          "note": "新增点：拟禁纽约消费者参与灾难、州/地方政治、死亡、体育及非法商品五类市场，总检察长可独立执法不受CFTC限制，罚则最高每项1万美元、持续违规5万美元、违抗停业令每天100万美元；与同州A161以10%费税换合法化形成禁与税双轨，渠道存续不确定性上升。局限：仅提案且为2025年A9251重提，联邦优先权诉讼风险高。商业利益：博彩行业媒体流量。"
+        },
+        {
+          "title": "NIST提前弃用P-256/Ed25519等小曲线：2027年底后禁新签名新密钥",
+          "author": "Swati Khandelwal/The Hacker News引NIST迁移表（媒体）",
+          "date": "2026-12-31报道，NIST表12-30",
+          "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+          "grade": "A",
+          "note": "新增点：384位以下椭圆曲线即刻deprecated，2027-12-31后不得用于新签名与新密钥建立，P-384/P-521/RSA 2028年底后弃用、量子脆弱公钥2032年底后全面禁用；Ed25519链签名与软件签名迁移、量化托管做市合规审计成本被排进2027年。局限：对联邦强制、私营为合规参照，未点名secp256k1不可推断比特币签名失效。商业利益：安全媒体流量。"
+        },
+        {
+          "title": "BitMEX残余余额费2027-01-01起升至年化5%、每月最低50美元",
+          "author": "BitMEX官方博客",
+          "date": "2026-12-04发布，2027-01-01生效",
+          "url": "https://www.bitmex.com/blog/account-fee-jan-2027/",
+          "grade": "A",
+          "note": "新增点：交易所2026-09-23已停运，留余额KYC账户费率升至年化5%按月收取每笔最低50美元，提现须刷新KYC加测试交易冷却期与资产门槛；小额残余余额被月最低费快速侵蚀，属渠道关闭后存量成本变化。商业利益：平台自身催提。"
         }
       ],
       "notes": []
@@ -1838,6 +1862,14 @@ const catalog = {
           "url": "https://www.ainvest.com/news/postpeer-sells-an-x-link-post-for-24-cents-x-keeps-20-2612/",
           "grade": "B",
           "note": "新增点：Claude Code/Cursor/Codex/Windsurf等可装Skills加托管MCP，一次OAuth接X/Instagram/YouTube/TikTok/Facebook/LinkedIn/Threads/Pinterest/Bluesky/Google Business自动发帖。年付Pro 96美元/20000 credits（0.0048美元/credit），X普通帖5 credits即2.4美分，含链接帖50 credits即24美分，其中X收20美分、PostPeer留4美分；Starter档链接帖66美分、Standard 28.7美分，低档价差2.75倍。局限：媒体读定价页测算，非官方公告直读。商业利益：PostPeer卖credits，AInvest流量。给出Agent自动分发单帖成本锚。"
+        },
+        {
+          "title": "AI应用构建器Rocket.new 12-31正式关闭：托管站含自定义域名全下线",
+          "author": "AIToolMaps汇总TechCrunch与公司用户邮件（网页）",
+          "date": "2026-12-31关闭生效",
+          "url": "https://aitoolmaps.com/news/rocket-vibe-coding-shutdown-december-31-dec-2026",
+          "grade": "B",
+          "note": "新增点：曾融资2520万美元、宣称150万用户的印度AI建站平台因CEO重病融资轮取消而关闭，12-05后停构建仅可导出，12-31账户项目数据不可访问、托管站点含自定义域名全下线，未用期退款；闭源构建器交付物单点死亡风险，代码导出与资产外置成交付成本项。局限：未直读官方关闭页。商业利益：资讯站流量，竞品有迁移获客利益。"
         }
       ],
       "notes": []
@@ -3211,6 +3243,30 @@ const catalog = {
           "url": "https://tidux.ovoocx.workers.dev/articles/kuaishou-violation-disposal-phase2-2026",
           "grade": "B",
           "note": "新增点：第二次起违约金300-1200元，严重档1200-2400元加冻近30日货款30天，特别严重10000元加永久下架全店冻60天；类目套利成本由扣分转现金加资金冻结。局限：公示转述未直读规则中心。商业利益：副业内容站流量。"
+        },
+        {
+          "title": "欧亚经济联盟跨境电商新规预计2027-01-01生效：超200欧元整单5%关税另加增值税",
+          "author": "出海网引欧亚经济委员会公告，Interfax佐证（媒体）",
+          "date": "2026-12-26发布，预计2027-01-01生效",
+          "url": "https://www.chwang.com/article/213675294583",
+          "grade": "B",
+          "note": "新增点：个人境外网购单列电子商务商品用新型报关单清关，申报主体变电商运营商；200欧元免税保留，超限由仅超额15%改为整单5%不低于1欧元/公斤再加本国增值税，保税仓可向个人销售；俄语区铺货定价与申报责任改变。局限：生效以俄罗斯批准书为条件未闭合，属预计生效。商业利益：跨境媒体流量。"
+        },
+        {
+          "title": "加州SB 122自2027-01-01对预制软件/SaaS征销售税，Stripe对软件类费用代收",
+          "author": "Stripe官方支持页",
+          "date": "2027-01-01生效",
+          "url": "https://support.stripe.com/questions/california-sales-tax-on-stripe-software-fees",
+          "grade": "A",
+          "note": "新增点：电子交付/远程访问预制软件含SaaS纳入加州销售税，Stripe对加州账户Billing/Sigma/Tax等软件类费用按所在地税率代收，支付处理费不受影响，2026年已取得权利合同续约前免税，单卖家年软件费超500万美元后代收责任转买家自缴；科罗拉多同日扩大。独立站与SaaS卖加州客户新增代收义务与到手价变化。商业利益：Stripe有引导使用其税务产品的利益。"
+        },
+        {
+          "title": "欧盟AI法案第50(2)条机读标识宽限2026-12-02到期：存量生成式系统亦须标识",
+          "author": "Nemko Digital（认证机构）",
+          "date": "2026-12-04发布，宽限12-02到期",
+          "url": "https://digital.nemko.com/news/eu-ai-act-article-502-marking-deadline-hits-legacy-ai-systems",
+          "grade": "B",
+          "note": "新增点：2026-08-02前上市生成式系统4个月过渡到期后，全部系统合成音频图像视频文本输出须带机读标识如C2PA，违者最高罚1500万欧元或全球营收3%；AI模特图与AI客服标识义务扩至存量工具，图片压缩CDN剥离元数据成漏洞。局限：义务主体为系统提供者，部署者可见标识在第50(4)条须区分。商业利益：合规认证获客。"
         }
       ],
       "notes": []
@@ -3802,6 +3858,14 @@ const catalog = {
           "url": "https://datalicensingnews.com/news/wand-ai-acquires-quantillium-financial-data/",
           "grade": "B",
           "note": "新增点：Quantillium覆盖60交易所58国5万余上市公司结构化财报，Wand让企业Agent直接调用；垂直Agent厂商收购专有数据资产而非只接API，独立财务数据API渠道定价受压。局限：未披露价格交割。商业利益：收购方宣传。"
+        },
+        {
+          "title": "科罗拉多SB 26-189实施细则2027-01-14生效，总检察长承诺首3个月不执法",
+          "author": "JD Supra律所简报引科罗拉多总检察长函（网页）",
+          "date": "2026-12下旬，细则2027-01-14生效",
+          "url": "https://www.jdsupra.com/legalnews/colorado-adopts-automated-decision-7822713",
+          "grade": "A",
+          "note": "新增点：在册法案本体之外新增执法宽限，细则4 CCR 904-6生效后首3个月AG不执法、其后60天整改，政府实体公立学校不在覆盖内；企业招聘信贷住房保险医疗教育ADMT合规排期可调整但义务1月1日起已适用，宽限不等于延期，新任AG是否延续未明。商业利益：律所合规获客。"
         }
       ],
       "notes": []
@@ -4520,6 +4584,30 @@ const catalog = {
           "url": "https://datalicensingnews.com/news/pebblous-raises-3-2-billion-won-for-digital-twin-synthetic-data/",
           "grade": "B",
           "note": "新增点：Data Clinic质检到Agent修复再数字孪生生成补缺，服务机器人自动驾驶等物理AI，累计融资约63亿韩元；合成数据由替代标注转打包服务。局限：客户为公司自述。商业利益：融资宣传。"
+        },
+        {
+          "title": "OpenRouter聚合价12-31再翻转：Qwen4 35B回落0.02/0.15美元、DeepSeek V4 Pro涨44%-53%",
+          "author": "Token Yield Editorial（价格资讯站）",
+          "date": "2026-12-31快照",
+          "url": "https://tokenyield.org/articles/price-moves-2026-12-31/",
+          "grade": "B",
+          "note": "新增点：11个模型单日变动超10%，Qwen4 35B输入0.06回落0.02美元/百万token即12-30上调次日反转，DeepSeek V4 Pro 0423输入涨44%输出涨53%，Beam 1.0输出涨150%；聚合低价锚连续三日翻转不可按月预算锁定。局限：第三方每日快照非官方公告。商业利益：价格资讯流量与计算器导流。"
+        },
+        {
+          "title": "中国儒意与腾讯签最高1.77亿元AI影视数据服务协议：成本加成验收付款",
+          "author": "李修远/证券时报网转中国儒意公告（媒体）",
+          "date": "2026-12-30报道，协议至2027-01-31",
+          "url": "https://stcn.com/article/detail/4401310.html",
+          "grade": "A",
+          "note": "新增点：北京有爱互娱与腾讯科技签AI影视制作辅助技术服务协议含税上限1.77亿元，服务单确认验收后付款、成本加成定价，覆盖影视资源识别分割分层标注结构化重建及骨骼动作场景空间镜头轨迹交付；专业影视数据落到有上限有验收有定价原则合同样本。局限：上限非已确认收入、期限仅至2027-01-31。商业利益：上市公司关联交易披露。"
+        },
+        {
+          "title": "Novita与PPIO 12-31同步下线25个开源模型ID：调用直接报错无自动fallback",
+          "author": "图图/Poixe AI Blog引两家官方公告（网页）",
+          "date": "2026-12-31 18:00下线",
+          "url": "https://poixeai.github.io/blog/posts/en/novita-ppio-model-retirement-december-31/",
+          "grade": "B",
+          "note": "新增点：Novita下线16个、PPIO下线20个、去重25个ID含deepseek-v4-pro、全部Kimi K2六ID、GLM-4.6/4.5、Qwen3.5/3.6/3.7-max、bge-m3，下线后报错无fallback须改ID迁移、5个无替代；API聚合推理渠道年末批量剪枝，存量Agent中转配置跨年失效。局限：作者为竞对API平台。商业利益：竞对获客自荐目录。"
         }
       ],
       "notes": []
@@ -6182,6 +6270,30 @@ const catalog = {
           "url": "https://www.lntpartners.com/legal-briefing/law-on-electronic-identification-and-authentication-2026-key-changes-and-implications-for-enterprises-in-vietnam",
           "grade": "B",
           "note": "新增点：电商平台须认证卖家与带货主播电子身份，联盟营销须认证推广者；银行、证券、电信、电商、支付中介、电子钱包、数字资产、网游、社交网络等电子交易账户须对国家电子身份认证并绑定，认证结果至少保留5年；用于身份匹配/人脸识别的AI系统上线前须测试与独立评估，委托第三方不免除企业责任。局限：律所商业解读非官方原文，入册前须核法律原文，公报公布日各源不一。把账号实名绑定加AI身份核验评估写成成文法，抬高账号租售与代实名合规成本。只记规则风险。"
+        },
+        {
+          "title": "马来西亚Cybercrimes Act 2026于2027-01-01生效：深伪与身份盗窃入罪",
+          "author": "Bernama/Malay Mail经Bangsar.net.my转载（媒体）",
+          "date": "2026-12-30公布，2027-01-01生效",
+          "url": "https://www.bangsar.net.my/malaysias-new-cybercrime-law-takes-effect-jan-1-targeting-deepfakes-identity-theft-and-online-fraud/",
+          "grade": "B",
+          "note": "新增点：Act 889取代1997年Computer Crimes Act，新增计算机伪造欺诈、身份盗窃、非自愿亲密影像与AI深伪传播罪名，第23条专针对深伪，皇家警察MCMC与NACSA执行；执法风险由平台封禁升级成文刑事责任。局限：罚则最高50万林吉特监禁7年为另一报道口径待核法条原文。商业利益：新闻媒体流量。"
+        },
+        {
+          "title": "丹麦深伪法2027-01-01生效：未经同意公开逼真仿冒承担民事责任",
+          "author": "The Smattering（媒体）",
+          "date": "2026-12-30发布，2027-01-01生效",
+          "url": "https://www.thesmatteringnews.com/blog/denmark-deepfake-law-satire-exemption",
+          "grade": "B",
+          "note": "新增点：版权法新增第73a条保护所有自然人外貌声音特征、第65a条保护表演者，未经同意不得公开逼真数字仿冒且公开者须证明同意、同意可撤回、保护至死后50年，讽刺戏仿评论豁免但严重误导伤害不在豁免内，救济以赔偿与移除令为主。商业利益：媒体流量含识别服务导流。"
+        },
+        {
+          "title": "美国多州深伪规则2027-01-01集中生效：犹他48小时移除、加州数字复制品入肖像权",
+          "author": "El-Balad.com汇总各州法条（网页）",
+          "date": "2026-12-30前后，2027-01-01生效",
+          "url": "https://www.el-balad.com/17081529",
+          "grade": "B",
+          "note": "新增点：犹他HB276生成服务未经核验同意不得分发可识别伪造亲密影像、记录保留7年、平台48小时移除；加州SB1111数字复制品属声音肖像未经同意商用可索赔750美元与实际损失较高者加利润惩罚赔偿，AB686选举深伪禁令延长至2031年；威斯康星房地产AI改图须披露。局限：非官方汇编。商业利益：新闻媒体流量广告。"
         }
       ],
       "notes": [

@@ -704,12 +704,12 @@ const catalog = {
           "note": "新增：5腿以上体育combo恰错1腿退还买入价（不含费），每日上限25美元、限1次、仅自清算会员、须赛前买入持有至结算，运行至2027-06-01，生效不早于12-24；Klear拟接受USDC作初始保证金（2.5%折扣、最多覆盖50%、全会员上限5亿美元，变动保证金仍须美元）。媒体摘要CFTC备案与清算所规则。商业利益：通讯订阅。"
         },
         {
-          "title": "DEATH BETS Act两院通过送总统：联邦拟禁战争/死亡/暗杀事件合约",
+          "title": "DEATH BETS Act已签署成法：CFTC注册平台禁战争/死亡/暗杀/美军行动合约，离岸站不受该上市禁令约束",
           "author": "The Block（媒体调查）",
-          "date": "2026-12-21众议院通过",
+          "date": "2026-12-21两院通过，12-30宣布签署（部分报道称签署日12-28），12-31核实",
           "url": "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425",
           "grade": "A",
-          "note": "新增：S.4035参议院11月一致通过、12-21众议院口头表决通过送总统签署（未成法）；拟修订商品交易法，禁CFTC注册平台上架恐怖主义、暗杀、战争、美军行动、个人死亡合约，Kalshi称本已禁止。博彩行业反对理由是法案变相确认CFTC对体育合约管辖权。合规venue地缘类品类空间关闭、品类向离岸迁移信号。商业利益：Kalshi公开支持。"
+          "note": "修订（2026-12-31）：法案由两院通过待签署变为已签署成法，CFTC对战争/恐怖主义/暗杀合约由公共利益裁量封堵变为法定禁止，并新增美军行动、个人死亡两类，无单独生效日；Kalshi称本已不上市此类市场，Polymarket国际站仍有古巴相关市场，离岸站不受该上市禁令约束。局限：白宫通知未给签署日期，存量合约处置未说明。来源：DexSheet Newsroom引白宫、参议员Schiff办公室、GovInfo https://dexsheet.com/changes/2026-12-30-trump-signs-ban-on-war-and-death-prediction-contracts/ （A/B，交易场所费率/新闻站有流量利益）；原条目来源The Block 2026-12-21报道保留。官方规则实质变化，预测市场品类边界由裁量变法定。"
         },
         {
           "title": "Binance 12-26下调22个永续杠杆档位：存量网格策略可能失效",
@@ -1158,6 +1158,14 @@ const catalog = {
           "url": "https://financefeeds.com/cielo-finance-to-shut-down-crypto-trading-platform-five-months-after-odinbot-acquisition/",
           "grade": "B",
           "note": "新增点：自报用户逾75万；Pro 59美元/月、Whale 199美元/月，手动交易抽0.6%、自动Agent交易抽1%；OdinBot历史交易量约2.5亿美元、收入160万美元（收购时披露）。2027预付订阅按比例以加密货币退款。局限：未披露关停原因与付费转化。钱包追踪+跟单双轨订阅抽成仍关停的反方实证。"
+        },
+        {
+          "title": "X量化与加密套利16帖系统合集：回测造假、资金费卡点、做市壁垒与跨所决议源不一致",
+          "author": "HassJ10/Evan Zhang博客，汇总X原帖",
+          "date": "2026-12-21发布，2026-12-31更新",
+          "url": "https://xdlkc.github.io/2026/12/21/quant-crypto-arbitrage-16-must-read-posts/",
+          "grade": "B/C",
+          "note": "新增点：系统化反方证据合集，91天分段拼接回测把+12.8%算成+45.7%，38242组因子、75亿笔逐笔成交后长期达标因子为0，270万次Binance资金费结算显示卡点逃费主要送手续费，Wintermute在Hyperliquid买50-60ms优先读取权、成本壁垒称高出中小玩家55倍，Polymarket与Predict.fun 5分钟盘7天决议一致率仅86.26%。局限：X公开索引/转载汇总未逐帖直核，数字为原作者自述。商业利益：博客流量，未见卖课/代理。只记机制与证伪，不收操作教程。"
         }
       ],
       "notes": []
@@ -1758,6 +1766,14 @@ const catalog = {
           "url": "https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/",
           "grade": "A",
           "note": "新增点：未保存选择的Business/Enterprise组织由仓库所属组织付费，此前记成员个人权益；组织计费须启用AI Credits付费，官方明示可能增加组织支出。局限：未给单次审查价格锚。开发者工具成本承担方默认规则变化。"
+        },
+        {
+          "title": "Dify主分支12-29切标准Apache-2.0：多租户与去Logo限制仅保留在1.21.1等旧发行版",
+          "author": "Ariel Agor/scored.tools；agent-swarm.dev交叉核查",
+          "date": "2026-12-29更新，授权核查2026-12-28/29",
+          "url": "https://scored.tools/blog/dify-vs-n8n-comparison/",
+          "grade": "B",
+          "note": "新增点：Dify GitHub主分支自12-29起为标准Apache-2.0，旧版改版Apache中未经书面许可不得多租户运营、不得去除前端Logo/版权条件在主分支被移除；最新发行版1.21.1仍带旧条件，定价页仍引用商业授权，版本与页面口径不一致。云端价锚Professional 59美元/月、Team 159美元/月。局限：二手核查，未见Dify官方迁移公告，商用须以所用版本LICENSE为准。商业利益：对比站流量/联盟，交叉源为竞品自述。直接改变开源SaaS二次开发、多租户转售与白标可行性。"
         }
       ],
       "notes": []
@@ -2381,6 +2397,14 @@ const catalog = {
           "url": "https://www.honigman.com/the-matrix/understanding-californias-synthetic-performer-disclosure-law-impacts-businesses-steps-remain-compliant",
           "grade": "A/B",
           "note": "新增点：AI人物显著出镜广告须清晰披露无真人出演，义务落在创作者/发布者，广告媒介经法院命令须下架并停收投放费；与纽约GBL 396-b形成双州披露带。局限：静态商品图是否适用未定。商业利益：律所获客内容。直接抬高AI模特/数字人广告合规成本。"
+        },
+        {
+          "title": "红果看剧送金币12-31前全量停发：补贴获客退场，AI剧eCPM回落至约14元",
+          "author": "李海（科技实话）/正观新闻",
+          "date": "公告2026-10-21，11-01新用户停入口，12-31前全用户停发",
+          "url": "https://wap.zhengguannews.cn/html/zgh/436621.html",
+          "grade": "B",
+          "note": "新增点：平台现金补贴机制正式到期，33000币兑1元、近三成活跃用户曾领币；文中称真人剧eCPM由2024年约30元降至2026年不足20元、AI剧约20元回落至14元、制作端万播收益降至个位数，补贴退出后有效播放与广告单价决定分账。局限：eCPM/万播为行业测算与专家口径，非红果官方披露。商业利益：媒体分析，未见卖课。"
         }
       ],
       "notes": []
@@ -3027,6 +3051,22 @@ const catalog = {
           "url": "https://www.tkkuajing.com/news/show/2883.html",
           "grade": "A/B",
           "note": "新增点：对比外资平台15%-16%佣金、综合成本30%-37%，目标10万商户、50万件商品，配套直播与内容培训；同期要求TikTok Shop/Lazada/Shopee费率回调至2026-01-01水平维持到2027-05。局限：平台名称、附加费、境外主体入驻资格未公布，流量履约未验证。"
+        },
+        {
+          "title": "微信小店优选联盟技术服务费10%常规化，热招/潜力带货者免佣12-31到期未承诺延续",
+          "author": "梯度探索（整理微信小店规则公示）",
+          "date": "公示2026-12-24至12-30，预计2027-01-01生效",
+          "url": "https://tidux.ovoocx.workers.dev/articles/wechat-store-union-tech-fee-2027",
+          "grade": "B/C",
+          "note": "新增点：2026年费率10%改常规费率，10%按带货佣金扣而非成交额，结算后退款已扣费不退；热招免佣与潜力带货者免佣（月均结算GMV不超1万元、评分不低于4.3）均写到12-31，2027是否延续待单独规则，小带货者到手可能由佣金100%降至90%。局限：规则转述非官方原文，正式生效版未出。商业利益：独立站流量。"
+        },
+        {
+          "title": "抖音小店不当获利细则拟2027-01-06生效：套补贴1.5倍违约金，诱导退货重拍避达人佣金被点名",
+          "author": "梯度探索（整理抖音电商公示）",
+          "date": "2026-12-28晚挂出，公示至2027-01-05，预计01-06生效",
+          "url": "https://tidux.ovoocx.workers.dev/articles/douyin-improper-profit-rules-2027",
+          "grade": "B/C",
+          "note": "新增点：自买自卖/错放类目/异常改价套平台补贴与流量激励、串通套赔付券、诱导消费者退货后店铺重拍规避达人佣金三类明账；已产生不当利益档按套取资源1.5倍付违约金并可停业3日/冻结货款，严重档按1.5倍或补贴总额取高、可清退。局限：公示稿转述，正式版可能调整。属合规成本而非新收入机制。"
         }
       ],
       "notes": []
@@ -3562,6 +3602,46 @@ const catalog = {
           "url": "https://www.vizio.ai/guides/ai-project-cost-in-regulated-industries",
           "grade": "B/C",
           "note": "新增点：API集成医疗4760美元 vs 电商1550美元约3倍，定制Agent医疗4800 vs 电商3550，合规提及率医疗25.3%/保险18.5%/法律16%/金融7.4%。局限：公开市场买家开价非成交价，保险样本仅84。商业利益：作者卖Agent开发服务。补项目制外包分行业价格锚。"
+        },
+        {
+          "title": "Entrust收购PlainID做Agent运行时授权：约100人组建新业务部，估值约2.5亿美元未获双方确认",
+          "author": "Calcalist/CTech（媒体）",
+          "date": "2026-12-29宣布/报道",
+          "url": "https://www.calcalistech.com/ctechnews/article/rk00igvbmxl",
+          "grade": "A",
+          "note": "新增点：PlainID以PBAC实时决定人/机器/AI Agent可访问什么、执行什么动作，约100名员工加入Entrust并主导自主Agent安全新业务部；累计融资约1亿美元，CTech估交易约2.5亿美元，约为融资额2.5倍。局限：交易价未披露、仅CTech估算，客户合同/定价/产品路线未公布，Agentic Trust Layer尚无GA日期。商业利益：媒体报道，投资方引述含退出宣传。运行时授权层被身份厂商内化的退出锚。"
+        },
+        {
+          "title": "Wolters Kluwer完成收购临床AI AgileMD：4000万美元首付加最高6000万对赌，23人对应预期ARR 700万美元",
+          "author": "WealthIndex/Fortune & Folly（引Wolters Kluwer GlobeNewswire公告）",
+          "date": "协议2026-11-13宣布，2026-12-29完成交割",
+          "url": "https://wealthindex.com/stories/agilemd-wolters-kluwer-100m-close",
+          "grade": "B",
+          "note": "新增点：Clinical Pathways把医院本地指南嵌入EHR、eCART为FDA cleared病情恶化监测；总价最高1亿美元但仅4000万确定，60%取决于未披露绩效目标，预期2026年底ARR 700万美元即首付约5.7倍、最高约14.3倍预期ARR；买方称UpToDate Expert AI已覆盖2700+美国医院。局限：本轮新增为提前交割，条款11月已公开，整合与合并产品定价未公布。与同集团收购法律AI Zeno并读为12月双线买垂直AI。"
+        },
+        {
+          "title": "2026教育AI政府采购28.75亿元：下半年项目数3.4倍，区县单笔加21%，AI平台占41.1%",
+          "author": "王上/多知网（媒体，基于公开采购公告统计）",
+          "date": "2026-12-29发布，统计2026-01-01至12-27",
+          "url": "http://www.duozhi.com/industry/insight/2026122919088.shtml",
+          "grade": "A",
+          "note": "新增点：1388个项目、1318个披露金额合计28.75亿元；下半年1073个/21.08亿元，区县教育主管部门项目占比11.1%降至7%但单笔金额加21%为唯一下半年单笔增长群体，余杭三子包约2.37亿元；教育大模型/AI平台284个/11.82亿元占41.1%，运营商系约3.82亿元占13.3%，讯飞智元按金额1.81亿元居首。局限：仅公开中标/成交公告，不含未披露金额与校级自采，成交不等于验收回款。商业利益：行业媒体年度盘点。"
+        },
+        {
+          "title": "Agent五种计费12-30复核：同为已解决四家价差4倍，结果计费占比三源仅3.8%/10%/23%",
+          "author": "Sam Awezec（个人站，自述曾在HubSpot freemium团队）",
+          "date": "价格2026-12-20至29读取，12-30核对来源",
+          "url": "https://samawezec.com/articles/ai-agent-pricing-models",
+          "grade": "B",
+          "note": "新增点：1000次解决标价账单HubSpot Customer Agent 500美元、Fin 990美元、Zendesk 1500-2000美元、Salesforce Help Agent 2000美元，解决定义窗口各异（72/48小时无转人工、消息2小时/邮件72小时加AI判定）；Salesforce同时卖席位150美元/人/月、会话2美元、动作0.10美元、解决2美元、Max混合550美元起含275万credits/年。结果计费占比因样本定义不同为Orb 3.8%、Bain 10%、ICONIQ 23%。局限：标价不含席位/平台费与折扣。商业利益：个人定价研究引流，含前雇主利益自述。"
+        },
+        {
+          "title": "AI红队/LLM渗透十家公开价12-24核价：聊天机器人4500-16000美元起，Agent档为其1.8-4倍",
+          "author": "Stingrai（自营AI/LLM渗透测试厂商）",
+          "date": "2026-12-24读取各厂商定价页",
+          "url": "https://www.stingrai.io/blog/ai-llm-pentest-cost-drivers-2026",
+          "grade": "C",
+          "note": "新增点：美元厂商单聊天机器人起价4500-16000美元，列Agent价三家为12000-75000美元，Schellman红队不低于16000美元、AWARE7红队25650欧元起（4-6周）；六家同时列两档者Agent起价为聊天档1.8-4倍；持续替代从Enkrypt 149美元/月、HiltLock 500美元/次到F5 AI Red Team 10万美元/年。局限：起价范围不一，部分含Web/API、VAT与复测口径不同。商业利益：发布方卖同类服务并按范围报价。补评测红队收费锚。"
         }
       ],
       "notes": []
@@ -4240,6 +4320,14 @@ const catalog = {
           "url": "https://gpujournal.ai/price-watch",
           "grade": "B",
           "note": "新增点：A100 80GB/L40S同降4%，spot维持按需价40%，H100 SXM 5.675/H200 7.976美元未动，其余核查厂商全平；单一厂商连续回吐12月涨价。局限：第三方读牌价，未验证成交与库存。商业利益：价格监测站本身。"
+        },
+        {
+          "title": "具身/机器人训练数据公开牌价阶梯：现成视频2.40美元/小时至人形遥操作1800美元/小时",
+          "author": "Zenth/zenthlabs.io（卖数据服务厂商）",
+          "date": "2026-12-24发布，12-30更新",
+          "url": "https://zenthlabs.io/guides/robot-training-data-cost",
+          "grade": "C",
+          "note": "新增点：现成非独家人类动作视频2.40美元/小时（1万小时包），定制第一视角视频90-270美元/小时，手持夹爪轨迹375-600美元/小时，双臂遥操作450-600美元/小时，人形遥操作1200美元/小时、多相机加触觉1800美元/小时，第一视角视频自动标注9美元/视频小时；单条演示换算第一视角0.39-1.17美元、夹爪3.38-5.41美元、遥操作12.86-17.14美元（未计拒收）。核心口径为每接受小时成本等于时价加自检成本除以通过率。局限：厂商公开价目，页面明示利益并逐项标注来源。商业利益：卖数据服务加免费审计引流。"
         }
       ],
       "notes": []
@@ -5074,6 +5162,22 @@ const catalog = {
           "url": "https://cyanbridgelabs.com/blog/envision-glasses-shutdown-alternatives",
           "grade": "C",
           "note": "新增点：推翻10-05无伙伴则12-31停开发、在线功能逐步关停、订阅取消的原计划。局限：伙伴未具名、协议未最终落定、订阅/保修/维修条款未公布。商业利益：作者销售替代应用并自荐。硬件渠道由关停转存续。"
+        },
+        {
+          "title": "2027年两新政策：智能眼镜等4类数码退出中央补贴清单，家庭清洁机器人新入围",
+          "author": "王珍/界面新闻（每日电车转载页核实原文）",
+          "date": "2026-12-29发改委、财政部联合印发通知",
+          "url": "https://cardailys.com/news/2027-nian-liang-xin-zheng-ce-chu-lu-cong-kuo-wei-zhuan-xiang-ti-zhi-geng-jia-jin-157349",
+          "grade": "A",
+          "note": "新增点：2026年智能眼镜首次纳入国补（单价不超6000元补15%、封顶500元），2027年手机、平板、智能手表手环、智能眼镜4类数码整体退出中央补助清单；新增家庭清洁机器人购置（扫地/擦窗机器人补15%、每件不超500元）与家庭安全节能适老改造。AI眼镜渠道账本补贴托底最高500元/台在2027年消失，2000元甜点位实际到手价回升，清洁机器人成为硬件补贴新入口。商业利益：无厂商招商。"
+        },
+        {
+          "title": "AI眼镜2026年度渠道账本：无屏BOM约164-174美元、线下退货约15%对线上30%-70%、功能使用率不足6%",
+          "author": "秦三钱（伯虎财经）/界面新闻",
+          "date": "2026-12-30前后",
+          "url": "https://www.jiemian.com/article/15505733.html",
+          "grade": "B",
+          "note": "新增点：无屏拍摄眼镜BOM约164-174美元（主板芯片占一半以上），带屏约315美元、光波导加微显示占40%-50%，碳化硅波导良率约70%、单片千元级，单绿波导市占率9.1%升至57.3%；上半年线上退货率30%-70%，线下10店经销商平均约15%；千问体验配镜82城604店、影目44城500+网点、Rokid分销占比约七成；雷鸟CEO称全行业200+项AI功能长期使用率不足6%；上半年全球AI眼镜融资近90亿元、约六成流向上游供应链。局限：机构数据加经销商访谈，BOM为第三方测算。商业利益：媒体流量，无招商。"
         }
       ],
       "notes": []
@@ -5854,6 +5958,22 @@ const catalog = {
           "url": "https://news.dayoo.com/society/202612/30/140000_55038094.htm",
           "grade": "A",
           "note": "新增点：仿冒名人类7.79万余篇、禁言4千余账号；打击未授权仿冒形象声音虚构发言、伪造名人代言引导购买/付费/打赏，两个带货账号已封。局限：处置数为平台自报未审计、无申诉恢复率。带货型深伪升级账号级封禁的新口径。"
+        },
+        {
+          "title": "新加坡12-31通报两周行动调查151名诈骗/钱骡嫌疑人，设施限制可及银行与手机线",
+          "author": "Singapore Police Force（官方通报）",
+          "date": "2026-12-31发布，行动期2026-12-17至12-30",
+          "url": "https://pro.spf.gov.sg/media-hub/news/2026/12/20261231_police_investigate_151_scammers_and_money_mules_in_islandwide_enforcement_operation",
+          "grade": "A",
+          "note": "新增点：151人涉306+起电商/钓鱼/求职/冒充官员/投资诈骗，损失约190万新元；诈骗团伙成员/招募者强制鞭刑6-24下，提供SIM卡、Singpass凭据或洗钱的钱骡可酌情鞭刑至12下；Facility Restriction Framework下调查中被评估有风险者即可被限制银行服务与手机线订阅，外籍人员可被撤销准证并遣返。局限：鞭刑条款2025-12-30已生效非本轮新法，金额为警方初步调查数。只记执法趋势。"
+        },
+        {
+          "title": "越南电子身份法43/2026/QH16：2027-07-01生效，银行/电信/电商/社交账户须与国家电子身份认证绑定",
+          "author": "LNT Partners律所解读（越南）",
+          "date": "法律2026-11-20通过，解读页2026-12-30更新，2027-07-01生效",
+          "url": "https://www.lntpartners.com/legal-briefing/law-on-electronic-identification-and-authentication-2026-key-changes-and-implications-for-enterprises-in-vietnam",
+          "grade": "B",
+          "note": "新增点：电商平台须认证卖家与带货主播电子身份，联盟营销须认证推广者；银行、证券、电信、电商、支付中介、电子钱包、数字资产、网游、社交网络等电子交易账户须对国家电子身份认证并绑定，认证结果至少保留5年；用于身份匹配/人脸识别的AI系统上线前须测试与独立评估，委托第三方不免除企业责任。局限：律所商业解读非官方原文，入册前须核法律原文，公报公布日各源不一。把账号实名绑定加AI身份核验评估写成成文法，抬高账号租售与代实名合规成本。只记规则风险。"
         }
       ],
       "notes": [
@@ -6337,6 +6457,22 @@ const catalog = {
           "url": "https://nodecode.ai/uncensored-llm-api",
           "grade": "C",
           "note": "新增点：DeepSeek V4.1 Flash 1214去拒绝版Venice标准价0.15/0.60、Refuseless 0.10/0.38、Nodecode Cyber v1 0.33/1.32且1024并发、5美元起无KYC可付Monero，11家支持Anthropic Messages原生接入。局限：厂商自排第一、拒绝率题集不可横比、牌价非账单。商业利益：自售Cyber v1。灰色托管多厂商渠道结构，只记机制风险。"
+        },
+        {
+          "title": "毒GGUF聊天模板投毒：6个HF模型约4650次下载，12-29复查已全部禁用，陷阱在模板而非权重",
+          "author": "VibeIncidents（汇总Malspark与JFrog报告）",
+          "date": "事件2026-11-21至12-15，本页2026-12-29收录并复查",
+          "url": "https://vibeincidents.com/incidents/poisoned-gguf-models-hugging-face-ai-agents-2026-11/",
+          "grade": "B",
+          "note": "新增点：6个模型借GGUF聊天模板注入隐藏指令，诱使用户或可自动执行命令的编码Agent下载运行Windows恶意程序，下载量合计约4650（文件请求计数非受害人数），12-29复查HF已全部禁用，无已确认受害者；去拒绝模型命名被用作投毒载体，与普通恶意文件机制不同。局限：二手汇总，未独立下载验证。只记风险：Agent命令须人工确认、比对模板与官方版，不展开可复现步骤。"
+        },
+        {
+          "title": "去拒绝API供给扩至18家横评：输入价地板下探至0.03美元/百万token，Silk Compute的GLM-5.4标价1.20/2.20美元",
+          "author": "AxiLedger横评；Silk Compute厂商对比页交叉核价",
+          "date": "AxiLedger 2026-12-29发布",
+          "url": "https://www.axiledger.com/provider-comparison",
+          "grade": "C",
+          "note": "新增点：18家托管商中UncensoredLabs宣称输入地板0.03美元/百万token（预付3美元起、缓存读0.019），Anti-Refusal的DeepSeek V4.1 Flash 0.075美元平价，Venice 0.165起，Oathbreaker 0.40起；Silk Compute自报GLM-5.4去拒绝版1.20/缓存0.16/输出2.20美元，入门10美元/月含12美元用量，支持加密支付。局限：横评与厂商页均有导流/自荐利益，未实测结算与拒答率，0.03地板未经结账验证。仅作C级价格信号，只记机制风险。"
         }
       ],
       "notes": [

@@ -511,6 +511,22 @@ const catalog = {
           "url": "https://tools.kuajintong.com/basics/payments/virtual-card-u-card-2026/",
           "grade": "C",
           "note": "新增点：2026-06-05起SafePal、Bitget Wallet、imToken三家钱包U卡通道因瑞士发卡方Fiat24通知同时暂停大陆新用户开户（存量不受影响）；8月RedotPay限制清单列入Mainland China、Plasma One发卡方Rain禁大陆居住者持卡、PokePay列中国为无法服务地区；10月Bybit条款列大陆为排除区。现存路线均为社群回报非官方承诺，结论为无任何卡在条款层正面接受大陆居住用户。局限：工具站有导流倾向，存活路线为社群回报。商业利益：工具站流量。补齐发卡方层关闭链条，与在册25张横评/U卡停服互补。只记渠道状态与风险。"
+        },
+        {
+          "title": "Coin98 Fusion Card停运：退款义务转给发卡方DCS/DeCard且无期限",
+          "author": "AInvest引Coin98官方公告（网页）",
+          "date": "2026-12-30公告，2027-01-27停消费充值",
+          "url": "https://www.ainvest.com/news/coin98-s-card-ends-in-january-and-the-refund-belongs-to-another-company-2612/",
+          "grade": "B",
+          "note": "新增点：稳定币充值虚拟Visa停运，品牌方宣布但余额退款只能向新加坡发卡方DeCard/DCS申请，Coin98不承担且未公布截止日与时长；绑卡续费与余额回收风险高于自动转Spot形态。局限：二手转述未直读公告原文、停运原因未披露。商业利益：财经媒体流量。"
+        },
+        {
+          "title": "Google Jules 12-31关停：云端编码Agent无1:1后继",
+          "author": "TechFastForward引Google官方changelog（网页）",
+          "date": "2026-12-31关停生效",
+          "url": "https://techfastforward.com/articles/google-ends-jules-as-antigravity-still-lacks-cloud-agent",
+          "grade": "B",
+          "note": "新增点：独立异步云端编码Agent终止，含云执行/GitHub触发/CI Fixer；Antigravity Remote Agents开放免费档但非等价替代，会话仅只读归档不可续跑。局限：10月已宣布非今日新决策。商业利益：资讯站流量。"
         }
       ],
       "notes": []
@@ -1190,6 +1206,14 @@ const catalog = {
           "url": "https://xdlkc.github.io/2026/12/21/quant-crypto-arbitrage-16-must-read-posts/",
           "grade": "B/C",
           "note": "新增点：系统化反方证据合集，91天分段拼接回测把+12.8%算成+45.7%，38242组因子、75亿笔逐笔成交后长期达标因子为0，270万次Binance资金费结算显示卡点逃费主要送手续费，Wintermute在Hyperliquid买50-60ms优先读取权、成本壁垒称高出中小玩家55倍，Polymarket与Predict.fun 5分钟盘7天决议一致率仅86.26%。局限：X公开索引/转载汇总未逐帖直核，数字为原作者自述。商业利益：博客流量，未见卖课/代理。只记机制与证伪，不收操作教程。"
+        },
+        {
+          "title": "Flipster整站分阶段关停：跟单/API已停，未提余额3月起月收1%",
+          "author": "CoinNess引Flipster官网公告（网页）",
+          "date": "2026-12-31宣布，交易12-29已停",
+          "url": "https://coinness.com/en/news/1181290",
+          "grade": "B",
+          "note": "新增点：Presto Labs旗下交易所退出，现货/永续/跟单/API不恢复，2027-02-01 App关闭、03-01起未提资产月收1%管理费最低1 USDT；跟单与API量化venue与资金回收成本实质变化。局限：未直读官网原文、资产规模未披露。商业利益：加密资讯流量。"
         }
       ],
       "notes": []
@@ -2453,6 +2477,30 @@ const catalog = {
           "url": "https://fanxiang.cc/guide/q/ai-manju-pugc-platform-submission-revenue",
           "grade": "B",
           "note": "新增点：即梦个人赛须个人身份-版权人-漫剧认证，开放赛道20分钟起（终评看30分钟以上）、IP赛道60分钟起，禁机构代参；31席奖项按征稿期分成补足差额（100万/10万/5万元档加等额积分，积分3个月清零），外站已发乘0.8、老系列续集乘0.6，征稿与上架截至2027-01-06 24:00。火山Seedance须全片生成且2.5占比超50%并上线红果，进当月前50奖5万-20万元（半现金半算力券）。统一入口短剧创作者中心向自然人开放个人版权人认证；付费小程序分成指引原创6%/平台IP改编7%。局限：整理站转引官方活动页与媒体，未直读官方细则全文。商业利益：饭响报告/工具引流。两条带截稿日现金激励通道改变个人AI漫剧门槛与收益结构。"
+        },
+        {
+          "title": "Wattpad付费Originals/Coins/Premium整体退役：付费连载分成关闭",
+          "author": "Wattpad HQ（官方公告）",
+          "date": "2026-12公告，2027-03-01付费墙下线",
+          "url": "https://www.wattpad.com/1676126671-news-updates-great-stories-should-find-everyone",
+          "grade": "A",
+          "note": "新增点：Coins 12-14停售停赚、可用至2027-02-28，最终结算含100美元以下余额；独家分发权结束但其后12个月仍独占出版影视推介权，替代直付机制未公布费率。AI小说付费连载通道关闭须转订阅直销版权。商业利益：平台自身公告。"
+        },
+        {
+          "title": "ACX旧版税模型12-31到期未迁移下架，AI朗读仍不开放",
+          "author": "ACX/Audible官方新模型经ALLi与核查站转述（网页）",
+          "date": "2026-12-31迁移截止",
+          "url": "https://makeanaudiobook.com/guide/acx-alternative",
+          "grade": "A/B",
+          "note": "新增点：新模型独家50%/非独家30%、Royalty Share各25%须独家，未报名2027-01-01起停分发；ACX仍须真人朗读、未授权AI朗读被禁，AI有声书只能走其他平台并披露。局限：下架细节为转述ACX回复。商业利益：汇总站流量。"
+        },
+        {
+          "title": "Steam AI披露游戏48小时占比68%、2026年逾1.5万款",
+          "author": "Kotaku引SteamDB计数（媒体）",
+          "date": "2026-12-30",
+          "url": "https://kotaku.com/its-wild-watching-steam-become-useless-in-real-time-2001014839",
+          "grade": "A",
+          "note": "新增点：12-28至29新增321款中220款带AI披露约68.5%，2026年新游约3.6万款、AI披露逾1.5万；上架门槛未变但自然发现与愿望单渠道贬值，获客成本上升。局限：非Valve官方、逐日加总有2款出入。商业利益：媒体流量。"
         }
       ],
       "notes": []
@@ -3147,6 +3195,22 @@ const catalog = {
           "url": "https://help.shopify.com/en/manual/taxes/shopify-tax/pricing",
           "grade": "A",
           "note": "新增点：2026-05-13前建店存量店，Shopify Tax免费额度由每年重置10万（定价币种）全球销售额改为终身累计10万；已达阈值者2027-01-01起每单收0.15%-0.35%（美国Basic/Grow/Advanced 0.35%、Plus 0.25%），单笔封顶0.99、每地区年封顶5000（仅存量店有年封顶）。局限：同日Stripe/Etsy费用调整仅汇总站提及未逐项核官方，未入本条。商业利益：Shopify官方定价。独立站/POD存量店固定成本结构变化，终身阈值已过者从2027年第一单起新增抽成。"
+        },
+        {
+          "title": "TikTok Shop美区2027Q1 LIVE拍卖佣金：新卖家4%、存量达阈值3%",
+          "author": "Open Market Notes引TikTok Shop Seller Academy（网页）",
+          "date": "2026-12-30政策更新，2027Q1生效",
+          "url": "https://openmarketnotes.com/articles/tiktok-shop-us-live-auction-q1-fee-base-distribution/",
+          "grade": "B",
+          "note": "新增点：拍卖专用结构，存量按单笔阈值判定（珠宝1500/指定电子300/其他100美元），两档须近28天广告支出至少100美元，另有每周40万美元合格GMV上限与1美元起拍；有效佣金取决于达阈值订单占比须按单重算。局限：官方政策二手解读。商业利益：内容站流量。"
+        },
+        {
+          "title": "快手小店违规处置二期12-30生效：错放类目罚款加冻货款60天",
+          "author": "梯度探索转述快手公示（网页）",
+          "date": "2026-12-30生效",
+          "url": "https://tidux.ovoocx.workers.dev/articles/kuaishou-violation-disposal-phase2-2026",
+          "grade": "B",
+          "note": "新增点：第二次起违约金300-1200元，严重档1200-2400元加冻近30日货款30天，特别严重10000元加永久下架全店冻60天；类目套利成本由扣分转现金加资金冻结。局限：公示转述未直读规则中心。商业利益：副业内容站流量。"
         }
       ],
       "notes": []
@@ -3730,6 +3794,14 @@ const catalog = {
           "url": "https://growthtribune.com/lavender-review-fit-features-and-limitations/",
           "grade": "C",
           "note": "新增点：Lavender不再单独销售，邮件教练、浏览器扩展、帮助中心关闭，团队并入ZoomInfo，模型转供GTM One/GTM.ai邮件写作评分；独立销售Agent Ora是否保留须向ZoomInfo书面确认；条款无按比例退款。原价Starter约29、Individual Pro约49、Team约99美元/席/月。局限：评测站转述退市通知，未直核ZoomInfo公告。商业利益：评测站流量/联盟。销售/CRM单点AI被平台收购后关停独立渠道又一样本，预付与迁移成本可量化。"
+        },
+        {
+          "title": "Wand AI收购Quantillium：企业Agent内嵌标准化财务数据层",
+          "author": "Data Licensing News引Wand AI公告（网页）",
+          "date": "2026-12-29宣布",
+          "url": "https://datalicensingnews.com/news/wand-ai-acquires-quantillium-financial-data/",
+          "grade": "B",
+          "note": "新增点：Quantillium覆盖60交易所58国5万余上市公司结构化财报，Wand让企业Agent直接调用；垂直Agent厂商收购专有数据资产而非只接API，独立财务数据API渠道定价受压。局限：未披露价格交割。商业利益：收购方宣传。"
         }
       ],
       "notes": []
@@ -4424,6 +4496,30 @@ const catalog = {
           "url": "https://aliteq.com/higgsfield-gpu-rental?v=dec31c",
           "grade": "C",
           "note": "新增点：在Claude/ChatGPT里输入/gpu可用Higgsfield订阅积分租GPU，L40S 71积分/小时、H100 120、H200 134、B200 176；按年付折算H100在Plus为3.00美元/小时、Ultra为1.80美元/小时，B200为4.40/2.64美元/小时。页面称12-31当天50%折扣至2027-01-01 00:00 UTC，折扣与折算价关系表述不清，确认价以开通窗口为准。局限：价格快照站带Vast.ai/Runpod推荐码，Higgsfield官方页未直读。商业利益：推荐码/导流。消费级AI视频订阅积分兑换算力出租为新渠道形态，B200折算价显著低于同期市场中位。"
+        },
+        {
+          "title": "OneMedNet医疗训练数据验收：单笔逾1150万美元Q4确认收入",
+          "author": "Data Licensing News引OneMedNet公告（网页）",
+          "date": "2026-12-29宣布验收",
+          "url": "https://datalicensingnews.com/news/onemednet-customer-accepts-ai-medical-data-delivery-11-5-million/",
+          "grade": "B",
+          "note": "新增点：数百万影像加临床报告加去标识EHR交付训练基础模型，以客户验收为收入确认节点，给出医疗多模态数据单笔八位数美元成交锚。局限：客户未具名、收入为公司预期。商业利益：上市公司披露。"
+        },
+        {
+          "title": "优蓝国际与银河通用机器人训练数据框架：3年400万有效小时",
+          "author": "Data Licensing News引Youlife公告（网页）",
+          "date": "2026-12-28宣布",
+          "url": "https://datalicensingnews.com/news/youlife-galbot-plan-4-million-hours-robot-training-data/",
+          "grade": "B",
+          "note": "新增点：人力/职校网络组织真实岗位采集，Galbot提供设备规范与模型需求，共同定义标准后向机器人厂商销售；劳动力网络转数据供给规模锚。局限：框架协议无金额保底。商业利益：双方宣传。"
+        },
+        {
+          "title": "Pebblous数字孪生合成数据扩产：质检加定向补缺打包服务",
+          "author": "Data Licensing News引每日经济新闻（网页）",
+          "date": "2026-12-30宣布融资",
+          "url": "https://datalicensingnews.com/news/pebblous-raises-3-2-billion-won-for-digital-twin-synthetic-data/",
+          "grade": "B",
+          "note": "新增点：Data Clinic质检到Agent修复再数字孪生生成补缺，服务机器人自动驾驶等物理AI，累计融资约63亿韩元；合成数据由替代标注转打包服务。局限：客户为公司自述。商业利益：融资宣传。"
         }
       ],
       "notes": []
@@ -5282,6 +5378,14 @@ const catalog = {
           "url": "https://www.jiemian.com/article/15509259.html",
           "grade": "A",
           "note": "新增点：深圳优品购2027年1月至4月对售价6000元以上（不含）的智能眼镜、平板（含AI学习机）等每件定额补贴500元、每人每类1次、与国补不叠加，与2026年中央国补单价不超6000元补15%封顶500元正好相反，只托高价带不托2000元甜点位。武汉东湖高新区2027年1至6月对平板（含学习机）等按售价不超15%、每件不超500元补贴，总预算1亿元以内（未提智能眼镜）。局限：界面为二手梳理，未直读深圳商务原文细则，申领入口/参与商家/预算上限未公布。商业利益：媒体流量。补贴转为地方化、高价带化，改变2027年Q1眼镜定价带与渠道铺货地域选择。"
+        },
+        {
+          "title": "荷兰Meta眼镜禁售扩至二手与第三方零售渠道",
+          "author": "Dutch Times引ANP（媒体）",
+          "date": "2026-12-30",
+          "url": "https://dutchtimes.nl/news/defence-security/meta-smart-glasses-withdrawn-from-sale-on-zalando-and-marktplaats-after-dutch-ban/",
+          "grade": "B",
+          "note": "新增点：Marktplaats主动下架全新及二手全部挂牌、Zalando荷兰站撤下，禁令未直接针对平台系自愿担责；存量转售流动性与残值被切断，渠道关闭超出判决对象。局限：英文转述ANP、仅荷兰、Meta上诉。商业利益：媒体流量。"
         }
       ],
       "notes": []
@@ -6577,6 +6681,14 @@ const catalog = {
           "url": "https://www.axiledger.com/provider-comparison",
           "grade": "C",
           "note": "新增点：18家托管商中UncensoredLabs宣称输入地板0.03美元/百万token（预付3美元起、缓存读0.019），Anti-Refusal的DeepSeek V4.1 Flash 0.075美元平价，Venice 0.165起，Oathbreaker 0.40起；Silk Compute自报GLM-5.4去拒绝版1.20/缓存0.16/输出2.20美元，入门10美元/月含12美元用量，支持加密支付。局限：横评与厂商页均有导流/自荐利益，未实测结算与拒答率，0.03地板未经结账验证。仅作C级价格信号，只记机制风险。"
+        },
+        {
+          "title": "Malibu审计34模型：3个标称无审核仍拒答60%-90%，新托管免卡免费池",
+          "author": "The Malibu team（卖家博客）",
+          "date": "2026-12-31发布",
+          "url": "https://malibu.tech/blog/best-uncensored-ai-apis-2027/",
+          "grade": "C",
+          "note": "新增点：18个0%拒答且工具调用全过，但3个uncensored/abliterated仍拒答60%-90%，标签与实测背离量化；自营13路由、免卡100万token/日。局限：卖家自营自赞助评测、样本小未独立复现，价格地板未低于在册0.03美元。商业利益：直接销售自有API。"
         }
       ],
       "notes": [

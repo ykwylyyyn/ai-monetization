@@ -535,6 +535,14 @@ const catalog = {
           "url": "https://www.thehindubusinessline.com/info-tech/social-media/bl-explainer-sim-binding-rule-kicks-off-from-friday-why-is-it-important/article71876998.ece",
           "grade": "A",
           "note": "新增点：WhatsApp、Telegram、Signal等8个消息应用新账号只能以注册号码活跃SIM在机创建，应用至少每24小时核验SIM在机，2026-12-31前存量账号分阶段核验、通知、限制直至登出；号码注册后弃卡或异地托管账号模式在印度通道失效，账号池持有成本上升。局限：eSIM是否满足绑定官方未明确。商业利益：媒体流量。"
+        },
+        {
+          "title": "OpenAI地区与旅行规则收紧：非支持区付款方式由可能受限变将会拦截，锁号后无法自助退订",
+          "author": "toolai.io（汇总OpenAI帮助中心与媒体条款整理）",
+          "date": "2026-12-29至31规则更新，2027-01-01报道",
+          "url": "https://www.toolai.io/zh/info/openai-tightens-region-and-travel-rules-what-breaks-now-and-how-to-spot-silent-luna-routing",
+          "grade": "B",
+          "note": "新增边界：海外注册老号不再免疫，当前登录网络在非支持区时Plus/Pro亦可能被拦，设备残留会话可致回到支持区后仍报错；访问措辞为可能受限，付款卡段措辞为将会拦截，锁号后直扣订阅无法自助退订须人工客服。直接抬高代充/合租/号池的封号与续费尾部风险。局限：二手汇总官方文档，未逐字核官方原文；静默降档部分为社区样本。商业利益：内容站流量，未见卖号利益。"
         }
       ],
       "notes": []
@@ -1262,6 +1270,30 @@ const catalog = {
           "url": "https://mabonchain.com/news/us-crypto-brokers-24-percent-backup-withholding-january-1-2027-w9-coinbase/",
           "grade": "B",
           "note": "新增点：数字资产出售预扣过渡宽免到期，无有效纳税人识别号或未核验W-9的非豁免客户出售含币币交易按1099-DA总价款非利润预扣24%，加州、缅因、佛蒙特再加7%、5%、7.2%，Coinbase称未核验者多数交易将被阻断；预扣可在报税抵免但亏损出售亦占现金流，量化做市合规账户可用性成硬约束。局限：未直读IRS原文。商业利益：媒体流量。"
+        },
+        {
+          "title": "Polymarket国际版交易API改按30日加权交易量分级限速：Public 40单/秒，Tier 4门槛1000万美元",
+          "author": "CryptoNews（引Polymarket官方文档）",
+          "date": "2026-12-31文档更新，2027-01-14生效",
+          "url": "https://cryptonews.mobile/news/polymarket-volume-tiers-api-limits-january",
+          "grade": "B",
+          "note": "新增准入分层：加权量按成交额乘(1-价格)计，95美分成交刷量效率仅为50美分的十分之一；Public订单40/秒取消80/秒，Tier 0门槛8万美元翻倍，Tier 4门槛1000万美元达1600/3200次每秒；AWS PrivateLink都柏林绑Tier 0、伦敦绑Tier 1以上且须身份核验，关联账号合并计。量化做市/套利门槛从连接工程变为持续加权量维护。局限：仅国际版，各档人数未披露。商业利益：新闻流量。"
+        },
+        {
+          "title": "香港与新加坡CARF加密申报2027-01-01启动：新客自证税务居民，存量2027年底前补齐",
+          "author": "BitNewsBot（引香港税务局与新加坡IRAS）",
+          "date": "2027-01-01生效，2028年首次交换",
+          "url": "https://bitnewsbot.com/hong-kong-singapore-carf-crypto-tax-data-2027-exchange-2028/",
+          "grade": "B",
+          "note": "新增合规成本：港新平台2027年起收集税务居民地与税号、按币种汇总年度交易含转出外部钱包，2028年跨境自动交换；新加坡存量用户2027-12-31前未交有效自证，2028-01-01起停相关交易。跨境量化与多账户资金的税务可见性与账户可用性门槛上升，不新增税种本身。局限：媒体转述官方指引，交换伙伴名单未定。商业利益：新闻流量。"
+        },
+        {
+          "title": "Sterling融资3000万美元推AI投资组合pods：注册投顾牌照加30美元/月加算力费",
+          "author": "AI Understanding（引公司公告转述）",
+          "date": "2026-12-31",
+          "url": "https://aiunderstanding.org/news/sterling-raises-30-million-to-launch-ai-powered-investment-portfolio-pods",
+          "grade": "C",
+          "note": "新增产品结构：用户以自然语言定策略预算与回撤容忍度，AI在客户本人券商账户内构建并交易美股/ETF组合并记录决策理由；公司为注册投资顾问，收费30美元/月加按算力用量费，区别于卖信号/跟单/无牌机器人。局限：融资与产品公告，收益留存与算力费实际量级未审计。商业利益：公司融资获客宣传。"
         }
       ],
       "notes": []
@@ -2589,6 +2621,14 @@ const catalog = {
           "url": "https://storetoolguide.com/guides/teachers-pay-teachers-opt-in-deadline-fees/",
           "grade": "A/B",
           "note": "新增点：原Premium 80%分成终结，Exclusive年费59.95美元、分成77.5%、3美元以下订单另收0.15美元每资源，代价是数字教育资源只能在TPT卖含会员订阅授权；Basic分成55%减0.30美元每资源可多平台卖。AI课件模板卖家渠道排他成本明码标价。商业利益：平台自身，整理站工具导流。"
+        },
+        {
+          "title": "B站创作激励与充电规则账本：基础激励月上限2000元、充电70%分成与苹果新费率口径冲突",
+          "author": "饭响（汇总B站官方客服与Apple公告）",
+          "date": "2026-03至05规则，2026-12-31整理核查",
+          "url": "https://fanxiang.cc/guide/q/bilibili-creator-incentive-and-charging-rules",
+          "grade": "B",
+          "note": "漏收结算锚：权益等级3级加信用分80可申请，稿件基础激励月上限2000元、框下广告分成无上限，每月2/12/22日结算贝壳；自定义充电含税收益为(支付-成本)乘70%，但B站2026-04客服文仍写苹果扣30%，与Apple中国内地2026-03-15起25%/续订12%新率冲突，包月充电苹果端到手率与60天延迟须登录创作中心核。AI内容在B站的现金天花板主要靠广告与充电而非基础激励。商业利益：站内报告引流。"
         }
       ],
       "notes": []
@@ -3497,7 +3537,7 @@ const catalog = {
           "date": "2026-12-03通知，2027年1-2月两阶段生效",
           "url": "https://www.microsoft.com/en-us/licensing/news/d365agents-copilot-credits",
           "grade": "A",
-          "note": "新增：财税/供应链/CRM/客服Agent由固定credits改按模型+运行时+上下文+工具调用复杂度浮动；应付发票Agent预估70-300 credits/张（0.70-3.00美元）高于现行约0.65美元；MCP工具调用0.1 credit/次；Premium许可含1,000 credits/人/月。按执行收费转浮动价，交付报价须留复杂度区间。区间为官方预估无上限承诺。"
+          "note": "新增：财税/供应链/CRM/客服Agent由固定credits改按模型+运行时+上下文+工具调用复杂度浮动；应付发票Agent预估70-300 credits/张（0.70-3.00美元）高于现行约0.65美元；MCP工具调用0.1 credit/次；Premium许可含1,000 credits/人/月。按执行收费转浮动价，交付报价须留复杂度区间。区间为官方预估无上限承诺。 2026-12-30服务商账本补充（Torck，B级）：制造/批发每月1260封询盘约22 credits/封、月耗27720 credits约277美元，换推理模型月账升至1537-4057美元；销售线索研究估110-210 credits/条。工作量为服务商假设，作者销售Agent实施。"
         },
         {
           "title": "企业Agent计费单位全景：席位/积分/结果三轨价格锚",
@@ -5045,6 +5085,14 @@ const catalog = {
           "url": "https://cms.llms.blog/a-65-cat-or-a-6-000-seal-the-companion-robot-price-list-of-late-2026/",
           "grade": "B",
           "note": "新增点：ElliQ 249美元启动费加39至59美元每月、停付失去设备与人格；LOVOT 3.0日本价599500日元至1月12日、1月13日涨至649000日元，强制care计划9900至19800日元每月，取消后停动且记忆清除、二手不可转让订阅；PARO约6000美元医保不普遍覆盖。老人陪护谁付费决定市场有完整价锚。局限：引牌价未实测。商业利益：评测与进口服务导流。"
+        },
+        {
+          "title": "加州SB 1111数字复制品法2027-01-01生效：肖像声音用于商品广告须事先同意",
+          "author": "LawSignals（州法追踪汇总）",
+          "date": "2026-09-30制定，2027-01-01生效",
+          "url": "https://lawsignals.com/ai-legislation/deepfake-laws",
+          "grade": "B",
+          "note": "新增合规门槛：未经事先同意不得在产品/商品/广告销售中使用他人姓名声音签名照片肖像含数字复制品，以数字复制品冒充他人亦被禁。数字分身带货与真人AI代言的授权链成本法定化，与合成表演者披露法同日生效。局限：追踪站汇总，例外与罚则须回法条原文。商业利益：法律信息站订阅咨询。"
         }
       ],
       "notes": []
@@ -5635,10 +5683,10 @@ const catalog = {
         {
           "title": "Best AI training and data annotation platforms in 2026",
           "author": "Humans Wanted",
-          "date": "2026-12-16更新",
+          "date": "2026-12-31更新，2027-01-01读取",
           "url": "https://humanswanted.io/projects",
           "grade": "B",
-          "note": "新增点：实时索引8911个开放付费项目、48平台，标示起始价中位数如Mercor 69美元/时、AfterQuery 75美元/时、OneForma 10美元/时，含结算周期。标示价非到手价，地区资格未逐项核验。"
+          "note": "新增点：实时索引8911个开放付费项目、48平台，标示起始价中位数如Mercor 69美元/时、AfterQuery 75美元/时、OneForma 10美元/时，含结算周期。标示价非到手价，地区资格未逐项核验。 2027-01-01快照修订：59个平台各有20+开放项目、合计11637个开放项目（此前8911个/48平台），美国相关2877条/49平台；中位起始价Mercor 68、micro1 60、Alignerr 50、Your Personal AI 48、OneForma 10美元/时，专家与低价标注平台差约5-7倍。计数为listing非录用人数，同一岗位多城市重复计。"
         },
         {
           "title": "Surge AI确认逐步退出中国训练数据销售",
@@ -5654,7 +5702,7 @@ const catalog = {
           "date": "2026-12-12",
           "url": "https://chipdispatch.com/articles/6-45m-surge-labs-settlement-covers-california-data-annotators",
           "grade": "B",
-          "note": "新增点：DataAnnotation母公司Surge和解金645万美元，净基金约398.6万美元按工作周自动发放均值约518美元，Surge否认违法。局限：法院初步批准、仅加州2021-05-20后人群。给承包商模式定出合规成本锚点，可能传导用工收紧与地区准入变化。"
+          "note": "新增点：DataAnnotation母公司Surge和解金645万美元，净基金约398.6万美元按工作周自动发放均值约518美元，Surge否认违法。局限：法院初步批准、仅加州2021-05-20后人群。给承包商模式定出合规成本锚点，可能传导用工收紧与地区准入变化。 节点补充：2027-01-23为退出/异议/更正工作周截止，2027-03-05终审，付款自动无需索赔。"
         },
         {
           "title": "Instagram未标注写实AI内容失去推荐资格，YouTube门槛将翻倍",
@@ -5975,6 +6023,14 @@ const catalog = {
           "url": "https://www.ichaoqi.com/guandian/2026/1202/91279.html",
           "grade": "B/C",
           "note": "新增点：腾讯智行计划、字节、阿里专家平台按题付费200至5000元每题，岗位时薪普遍150至500元、顶尖约1000元，签约奖100元加首单激励200元拉专家库；阿里晓天睿士芯片半导体专家岗标200至2000元每小时、邀请制禁跨平台复用题目，对照通用标注15至45元每小时，专家层与通用层价差约10倍。局限：标价非实结、未审计。商业利益：招聘导流与平台招募。"
+        },
+        {
+          "title": "AI Trainer Jobs周报新增7个训练平台：临床、药物发现、3D创作者与母语音频垂直扩散",
+          "author": "AI Trainer Jobs（行业周报站）",
+          "date": "2026-12-30发布，周报期12-28至01-03",
+          "url": "https://aitrainer.jobs/news/2026-12-28",
+          "grade": "B",
+          "note": "新增渠道：GetData医生自定价标临床影像、DeepLabel临床网络、越南Smart Annotahub带薪培训、DataNow美区专家标90-300美元/时但按任务固定价30天内付、Tacit Labs药物发现博士按件付费、Quarrybuild Blender/Unreal估25-80美元/时、Jeenius母语音频。标价与到手结算分离，多家无独立付款评价与付款日期。商业利益：招聘目录导流。"
         }
       ],
       "notes": []

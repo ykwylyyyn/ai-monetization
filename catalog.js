@@ -543,6 +543,22 @@ const catalog = {
           "url": "https://www.toolai.io/zh/info/openai-tightens-region-and-travel-rules-what-breaks-now-and-how-to-spot-silent-luna-routing",
           "grade": "B",
           "note": "新增边界：海外注册老号不再免疫，当前登录网络在非支持区时Plus/Pro亦可能被拦，设备残留会话可致回到支持区后仍报错；访问措辞为可能受限，付款卡段措辞为将会拦截，锁号后直扣订阅无法自助退订须人工客服。直接抬高代充/合租/号池的封号与续费尾部风险。局限：二手汇总官方文档，未逐字核官方原文；静默降档部分为社区样本。商业利益：内容站流量，未见卖号利益。"
+        },
+        {
+          "title": "Anthropic承认两年半误将聊天/项目/Artifact标题发给反欺诈供应商Sift",
+          "author": "Digital Marketing Observer（转述Anthropic Help Center披露）",
+          "date": "2027-01-01披露，事件期2024-06至2026-12",
+          "url": "https://www.digitalmarketingobserver.com/2027/01/anthropic-admits-it-sent-chat-titles-to-a-fraud-vendor-for-two-and-a-half-years/",
+          "grade": "A/B",
+          "note": "新增风控链证据：Claude网页/桌面全计划标题另涉页面地址与有限移动定位长期送第三方反欺诈供应商Sift，Sift承诺不训练并配合删除但未公布删除完成日，另有2026-12-30提交的Boswell v. Anthropic拟议集体诉讼（仅指控）。说明账号农场/转售检测除Umber Finch设备指纹外还依赖第三方指纹风控，合规与申诉风险上升。商业利益：媒体流量，Anthropic为利益相关方。"
+        },
+        {
+          "title": "Bitget亚太交易所卡返现2027-01-01终止，按结算时间判定",
+          "author": "Bitget Support Center（官方）",
+          "date": "2027-01-01 00:00 UTC+8生效",
+          "url": "https://www.bitget.com/support/articles/12560603904247",
+          "grade": "A",
+          "note": "收益结构收紧：亚太用户Bitget Card返现终止，按结算而非消费时间判定，1-2天结算延迟使2026-12-30后消费可能无返现；与Bitget Wallet Card短期10%活动不是同一产品。虚拟卡靠返现回本的账本须重算。商业利益：交易所官方公告。"
         }
       ],
       "notes": []
@@ -1294,6 +1310,14 @@ const catalog = {
           "url": "https://aiunderstanding.org/news/sterling-raises-30-million-to-launch-ai-powered-investment-portfolio-pods",
           "grade": "C",
           "note": "新增产品结构：用户以自然语言定策略预算与回撤容忍度，AI在客户本人券商账户内构建并交易美股/ETF组合并记录决策理由；公司为注册投资顾问，收费30美元/月加按算力用量费，区别于卖信号/跟单/无牌机器人。局限：融资与产品公告，收益留存与算力费实际量级未审计。商业利益：公司融资获客宣传。"
+        },
+        {
+          "title": "Bybit 2027-01-01下架6个USDT永续：自动撤单平仓，跟单/网格机器人停支持",
+          "author": "MABOnChain（转述Bybit官方公告）",
+          "date": "2026-12-30公告，2027-01-01 09:00 UTC下架",
+          "url": "https://mabonchain.com/news/bybit-delists-six-usdt-perpetuals-january-1-2027-the-nom-alpine-inx-avaai-sto/",
+          "grade": "A/B",
+          "note": "渠道收缩：THE/NOM/ALPINE/INX/AVAAI/STO六个USDT永续自动撤单，未平仓按前30分钟指数均价自动平仓，Trading Bots不再支持、Copy Trading未成交单取消；仅永续非现货。存量网格/跟单策略须迁移标的。商业利益：媒体流量。"
         }
       ],
       "notes": []
@@ -2629,6 +2653,14 @@ const catalog = {
           "url": "https://fanxiang.cc/guide/q/bilibili-creator-incentive-and-charging-rules",
           "grade": "B",
           "note": "漏收结算锚：权益等级3级加信用分80可申请，稿件基础激励月上限2000元、框下广告分成无上限，每月2/12/22日结算贝壳；自定义充电含税收益为(支付-成本)乘70%，但B站2026-04客服文仍写苹果扣30%，与Apple中国内地2026-03-15起25%/续订12%新率冲突，包月充电苹果端到手率与60天延迟须登录创作中心核。AI内容在B站的现金天花板主要靠广告与充电而非基础激励。商业利益：站内报告引流。"
+        },
+        {
+          "title": "Fortnite UEFN创作者分成腰斩：Sponsored Row入池100%→50%，岛内销售2027-02-01起100%→50%",
+          "author": "FortniteBoards（汇总Epic官方文档）",
+          "date": "2027-01-01入池比例生效，2027-02-01岛内分成生效",
+          "url": "https://fortniteboards.com/drop/fortnite-creator-v-bucks-cut-february-1",
+          "grade": "B",
+          "note": "结算结构变化：UEFN岛屿创作者两条收入线先后腰斩，岛内销售分成约零售额74%→37%；部分聚合站误写岛内分成1月1日生效，Epic口径100%延至1月31日。AI游戏/岛屿变现的平台抽成风险样本。局限：二级汇总未直读Epic原文。商业利益：创作者资讯站流量。"
         }
       ],
       "notes": []
@@ -3387,6 +3419,22 @@ const catalog = {
           "url": "https://www.iholyshit.com/en/china-douyin-severe-marketing-freeze-180days-dec29-20261230",
           "grade": "B/C",
           "note": "新增点：新增捆绑视频会员等服务权益宣传期限上限，五类违规14天内二次违规可永久关闭商品分享权、冻结佣金账户180天、违约金1000至20000元，关联主体续作冻结延至3年，首次违规亦冻违规订单额15%达30天。局限：单一整理源未直读官方原文，且为征求意见稿。商业利益：整理站流量。"
+        },
+        {
+          "title": "Grailed免佣促销结束恢复6%/9%佣金，Etsy非美卖家监管运营费1月1日更新待核官方",
+          "author": "SellerGauge（费用追踪站，Grailed官方帮助页佐证）",
+          "date": "2027-01-01生效",
+          "url": "https://sellergauge.com/guides/2027-seller-fee-and-shipping-changes-tracker",
+          "grade": "B",
+          "note": "费率变化：Grailed Holiday免佣2026-12-31结束，恢复售价120美元以下6%（最低1.99美元）、120美元及以上9%，支付处理费另计，卖家佣金0%跳回6%/9%。同页称Etsy英法意西土耳其等非美卖家Regulatory Operating Fee1月1日更新但未给新旧对照，入册前须核Etsy官方，未确认数值不作锚。商业利益：追踪站流量与工具导流。"
+        },
+        {
+          "title": "Dreamscape开店上线：订阅档换佣金率6.5%/4%/2%加AI素材点数另售",
+          "author": "Dreamscape Team（平台官方博客）",
+          "date": "2027-01-01上线",
+          "url": "https://trydreamscape.com/blog/sell-anything-on-dreamscape",
+          "grade": "C",
+          "note": "新渠道观察：无上架费、佣金只按商品价不含运费，Free档0美元/月佣金6.5%限10件，Shop档9.99美元/月佣金4%无限上架，Business档29.99美元/月佣金2%，年付送2个月；卡处理费2.9%加0.30美元另收，订单后7天释放、满25美元打款。卖家另购不过期AI点数生成商品图/mockup/社媒帖。局限：小平台自述，无卖家数/GMV/流量，价值未验证。商业利益：平台收订阅佣金与AI点数招募卖家。"
         }
       ],
       "notes": []
@@ -4736,6 +4784,14 @@ const catalog = {
           "url": "https://poixeai.github.io/blog/posts/en/novita-ppio-model-retirement-december-31/",
           "grade": "B",
           "note": "新增点：Novita下线16个、PPIO下线20个、去重25个ID含deepseek-v4-pro、全部Kimi K2六ID、GLM-4.6/4.5、Qwen3.5/3.6/3.7-max、bge-m3，下线后报错无fallback须改ID迁移、5个无替代；API聚合推理渠道年末批量剪枝，存量Agent中转配置跨年失效。局限：作者为竞对API平台。商业利益：竞对获客自荐目录。"
+        },
+        {
+          "title": "OrcaCompute：API聚合商同账户同余额租专用GPU托管3497种开源模型，多数2.43美元/小时",
+          "author": "LabMemo（整理FlashLabs新闻稿与官方页核价）",
+          "date": "2026-12-27宣布，2027-01-01核价",
+          "url": "https://labmemo.com/orcacompute-dedicated-gpu-open-models-2027-01/",
+          "grade": "B",
+          "note": "结构变化：OrcaRouter从卖token扩到卖专用推理机时，同账户同美元余额把开源模型自托管成OpenAI兼容API（vLLM自动配置专属key），多数含GPU/磁盘/IP定额2.43美元/小时按分钟计费无合约；GPU单租可中断0.15美元/GPU时起、不可中断0.34起，H100 SXM不可中断3.24起、A100 80GB 1.08起，可选机密GPU。局限：价格库存浮动，无用户量稳定性数据，日本独家代理口径。商业利益：FlashLabs日本独家提供方收租金。"
         }
       ],
       "notes": []
@@ -7009,6 +7065,14 @@ const catalog = {
           "url": "https://thelonious.net/ai-laws-january-2027/",
           "grade": "B",
           "note": "新增点：应用商店须收集核验用户年龄类别，未成年下载应用或应用内购买须家长同意并向开发者提供年龄类别信息，年龄核验数据使用受限，总检察长细则仍在制定、公众意见截止2027-01-08；与加州AB 1043设备侧同日形成商店加设备双路年龄信号，影响陪伴与无审核类应用分发内购。局限：二手法律汇总未核原文。商业利益：法律数据平台获客，Proton有议题立场。"
+        },
+        {
+          "title": "2027-01-01单日新增28个去拒绝构建目录390→418，扩至omni与扩散架构",
+          "author": "wahloon.net（汇总Hugging Face模型卡）",
+          "date": "2027-01-01",
+          "url": "https://www.wahloon.net/news/jan01-roundup",
+          "grade": "B",
+          "note": "供给扩散：MiniCPM-o 5.5 omni版Q4_K_M 22.14GB自报0/181拒答，LLaDA3.0扩散模型仅编辑2.74%权重拒答93.48%→约8%，小模型Oblit-MiniCPM5-2B Q4_K_M仅1.56GB。去拒绝从纯文本扩到omni/扩散且小模型部署门槛下探，属波次增量非新机制。局限：拒答/KL均发布者自测未独立复现，多条口径冲突。商业利益：指南站流量，未见直接销售。"
         }
       ],
       "notes": [

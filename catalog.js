@@ -294,7 +294,7 @@ const catalog = {
           "date": "2026-12-25汇总，样本12-23至12-24",
           "url": "https://ping4u.cc/article/wiki-daily-brief",
           "grade": "B",
-          "note": "新增风险量化：写明付款时间的34例中19例付款当天被封、24例3天内被封；28例完成KYC后仍被封、其中20例当天封。另253张官方仓库工单指向防蒸馏reasoning_extraction拦截误伤正常会话。局限：社区自报样本有自选择偏差，不能推导全体封号率；汇总站有流量利益，未见直接售卖代充/KYC。只记风险信号，不提供规避方法。 12-25/26触发面扩张（@澜知AI复盘，Ping4U 12-26栏）：跑数月号仅因让Claude Code读Clash代理信息、会话出现http_proxy等关键字即按地区政策秒封；claude.ai的WebRTC漏代理默认组IP，主站与遥测出口不一致等于自曝。反例：5x号30天按API价烧6204美元、16并发会话未扣分，真正连坐是死号设备直接切登备用号；12月下旬异常暂停审核约10天、违规封号拒退。社区实测单一样本为主，无官方说明。"
+          "note": "新增风险量化：写明付款时间的34例中19例付款当天被封、24例3天内被封；28例完成KYC后仍被封、其中20例当天封。另253张官方仓库工单指向防蒸馏reasoning_extraction拦截误伤正常会话。局限：社区自报样本有自选择偏差，不能推导全体封号率；汇总站有流量利益，未见直接售卖代充/KYC。只记风险信号，不提供规避方法。 12-25/26触发面扩张（@澜知AI复盘，Ping4U 12-26栏）：跑数月号仅因让Claude Code读Clash代理信息、会话出现http_proxy等关键字即按地区政策秒封；claude.ai的WebRTC漏代理默认组IP，主站与遥测出口不一致等于自曝。反例：5x号30天按API价烧6204美元、16并发会话未扣分，真正连坐是死号设备直接切登备用号；12月下旬异常暂停审核约10天、违规封号拒退。社区实测单一样本为主，无官方说明。 2027-01-02新增（C级单源）：称自定义域名批量起号整域连坐、苹果退款后立刻重订Ultra触发护照加人脸KYC、Sift追踪置于第一方子域s-cdn.anthropic.com；个案转述无样本量无官方确认，仅风险观察。"
         },
         {
           "title": "Devin借ChatGPT订阅免费30天：模型耗自有额度、Cognition另给200美元云额度，2027-01-03前兑换",
@@ -583,6 +583,14 @@ const catalog = {
           "url": "https://medium.com/@TheAIWhisperer/google-cancelled-my-plans-twice-in-a-month-its-support-team-says-it-cant-see-why-76907f048828",
           "grade": "B",
           "note": "风险从优惠资格复核扩到付费计划连带取消：12-26付费计划扣款6秒后退款取消，2027-01-01客服书面拒绝恢复且称无触发日志，Gmail存储倒计时。局限：单人账本加论坛帖，未获Google官方说明，触发条件不明。商业利益：作者流量。"
+        },
+        {
+          "title": "Grok条款澄清：允许用第一方模型构建自有AI产品，蒸馏与提取仍禁",
+          "author": "SpaceX Super Intelligence @SpaceXSI（X宣布）；CryptoBriefing报道",
+          "date": "2027-01-01宣布，01-02报道",
+          "url": "https://cryptobriefing.com/grok-terms-allow-ai-model-building-distillation-ban/",
+          "grade": "A",
+          "note": "覆盖Grok app、Grok Build、API第一方模型；禁止蒸馏/提取，第三方模型竞品开发限制保留。与Anthropic限制形成对照，改变用订阅/API额度做AI研发的合规边界，但不等于允许转售额度或蒸馏竞品权重。局限：修订条款宣布时尚未上线，定义待定。商业利益：官方获客。"
         }
       ],
       "notes": []
@@ -1366,6 +1374,30 @@ const catalog = {
           "url": "https://openfinance.tech/agents/win-polymarket-with-ai-agent",
           "grade": "B",
           "note": "Prediction Arena六模型57天实盘Polymarket平均负1.1%、Kalshi负16%至负30.8%；Horus 23260钱包样本机器人型67%盈利但合计扣费前亏53298美元。支撑胜率高不等于净盈利。局限：二手汇总口径与费用奖励处理不一。商业利益：站方自有交易产品另收0.25%/笔，有导流利益。"
+        },
+        {
+          "title": "Polymarket国际版API限速延期至1月22日并新增12万/50万美元档，都柏林PrivateLink向活跃交易者开放",
+          "author": "Polymarket Developers（X宣布）；CryptoWatchDesk报道",
+          "date": "2027-01-01宣布，01-02报道",
+          "url": "https://cryptowatchdesk.com/news/polymarket-delays-api-rate-limits-22-january-1600-orders",
+          "grade": "A",
+          "note": "修订在册12-31版：生效1月14日推迟至22日，新增30日量12万美元150单/秒、50万美元300单/秒，Public 40单/秒与顶档1000万美元1600单/秒不变；都柏林PrivateLink任一近30天有API成交者可申请无KYC无量门槛，伦敦仍需KYC加25万美元量、现用户2月5日前达20万美元否则迁都柏林。降低中小机器人做市连接门槛。局限：官方口径，执行待观察。"
+        },
+        {
+          "title": "Kalshi被华盛顿州法院判藐视法庭：经14家券商中介继续提供被禁合约，每日罚12万美元",
+          "author": "Legal Sports Report（引法院命令与州总检察长宣布）",
+          "date": "2027-01-01报道，命令2026-12-23签署",
+          "url": "https://www.legalsportsreport.com/293826/washington-judge-finds-kalshi-in-contempt-over-banned-event-contracts/",
+          "grade": "A",
+          "note": "8月初步禁令后仍经券商中介向华盛顿用户提供体育/选举等被禁合约；罚金12万美元/日自2026-11-05起算至12-31约684万美元，另12.5万美元消费者保护罚金；1月12日前会商切断券商渠道，1月19日前证明合规可使日罚减半。机制信号：分销通道不能绕开州级地理封锁，关闭风险扩到中介层。局限：单州初步禁令阶段，Kalshi将上诉。"
+        },
+        {
+          "title": "韩国K-Agent支付协议与金融AI智能体沙盒：通用智能体不得接触卡号，逐笔确认",
+          "author": "韩国金融委员会FSC方案；AIBIZ News报道",
+          "date": "2026-12-30会议方案，2027-01-01报道，2月沙盒",
+          "url": "https://abiz.kiam.kr/en/article/ai%EA%B0%80-%EB%8C%88%80-%EA%B2%B0%EC%A0%9C%ED%95%9C%EB%8B%A4%EB%8A%94%EB%8D%B0-%EC%B9%B4%EB%93%9C%EB%B2%88%ED%98%B8%EB%8A%94-%EA%B8%88%EC%9C%B5%EA%B6%8C%EC%9D%B4-%EC%A5%94%EB%8B%A4",
+          "grade": "A",
+          "note": "角色分离：选品通用智能体禁访问卡号账户，付款只能由银行/卡公司/预付支付商运营的金融智能体执行；共享枢纽做KYA身份权限核验与留痕，须过安全评估预注册；16家机构扩至2月，沙盒一期仅本人账户转账/改还款日/限额消费且逐笔确认不得一揽子预授权。为智能体代付给出国家级准入框架，抬高无牌智能体碰资金门槛。局限：政策方案非正式规则，赔付标准未公布。"
         }
       ],
       "notes": []
@@ -2054,6 +2086,14 @@ const catalog = {
           "url": "https://www.bytewoops.com/zh-CN/stories/1-29",
           "grade": "B",
           "note": "81条6章未通过生效日空白；第26条生成物权益依法律/合同，第27条智能体意思表示视为行为人本人，第47条须明示授权范围，第57条关键AI停服提前30日公告，第74条开源免费提供并公开功能与安全风险者可免侵权责任（故意/重大过失除外），罚则最高1000万元。改变开源产品化与内容变现合规成本预期。商业利益：资讯站流量。"
+        },
+        {
+          "title": "Copilot代码审查与Fusion双30%折扣1月1日到期，1月14日默认档切Adaptive可自动选到Max",
+          "author": "AI Workflows from Japan（Medium，核GitHub官方Changelog与Docs）",
+          "date": "2027-01-01核查，01-14默认切换",
+          "url": "https://medium.com/ai-workflows-from-japan/copilot-code-review-now-bills-your-organization-by-default-check-two-settings-before-january-14-469fd75e18ae",
+          "grade": "B",
+          "note": "补齐在册条目缺失的价格锚：Lite约0.25、Balanced约1.50、Max约10美元/次（Max区间1.50至25美元）另加Actions分钟；自动审查30%折扣与Fusion模型30%折扣均2026-12-31到期恢复全价；未保存档位者1月14日起默认由Balanced改Adaptive可按复杂度选到最贵Max。自动化交付未锁档则单PR成本上限与波动放大。局限：未直读官方原文，多家二手一致转述。商业利益：流量型内容。"
         }
       ],
       "notes": []
@@ -3181,12 +3221,12 @@ const catalog = {
           "note": "12-18起自有结账与Prints店停止接单，Gumroad接管结账支付下载；迁移至2027-02-28，商品以未发布草稿到达须逐个发布，空窗无销售；旧订单评价销售历史不迁移，历史下载保留至2028-12-31；公告后新卖家须Pro/Studio才能展示店铺；Gumroad直销10%加0.50美元加卡费、Discover 30%，ArtStation不另收交易费。数字产品/POD渠道整体关闭样本。"
         },
         {
-          "title": "粤深杭9610税收试点征求意见：平台按销售收入1%按季代办预缴所得税",
-          "author": "GiganticBear/David Monkey Studio、链知12，源三地税务局商务厅征求意见稿",
-          "date": "2026-11-20发布，12-20截止，未生效",
-          "url": "https://www.giganticbear.com/blog/cross-border-ecommerce-tax-prepayment-1-percent-guangdong-shenzhen-dec-2026/",
+          "title": "9610税收征管新模式落地：深粤浙三地12月31日公告，1月1日起平台代办1%预缴",
+          "author": "初海视野（微信公众号）经卖家之家转载；AMZ123同日报道",
+          "date": "公告2026-12-31，2027-01-01起平台可代办",
+          "url": "https://mjzj.com/article/g90gdpho8pog",
           "grade": "B",
-          "note": "仅9610零售出口、自愿双向确认；平台/代理按销售收入1%代办预缴企业所得税或经营所得个税，季终5个工作日内缴款、经营者所在地入库；1%为预缴率非最终税负，年度汇算多退少补；低毛利卖家现金流占用显著。跨境结算结构变化，非平台佣金。商业利益：跨境咨询内容站。"
+          "note": "由征求意见变为三地正式公告进入执行期：深圳2026年第4号、浙江杭州第7号、广东不含深圳第5号；试点平台/代理按9610零售出口销售收入1%代办预缴所得税，季终5个工作日内申报，核定应税所得率统一4%（1%为预缴率非最终税负）；平台代办报关申请代理出口货物证明清单填实际委托方统一社会信用代码，打通无票免税与核定征收；多平台预缴自动合并抵减未抵完次年汇算退税；浙江版允许委托代理企业。局限：二手转述未直读公告原文。商业利益：行业媒体流量。"
         },
         {
           "title": "电商规则组12-20至24：拼多多保证金加收、京东0元开店结算拉长、抖音飞鸽考核扩至AI客服",
@@ -3538,7 +3578,7 @@ const catalog = {
           "date": "2027-01-01生效",
           "url": "https://sellergauge.com/guides/2027-seller-fee-and-shipping-changes-tracker",
           "grade": "B",
-          "note": "费率变化：Grailed Holiday免佣2026-12-31结束，恢复售价120美元以下6%（最低1.99美元）、120美元及以上9%，支付处理费另计，卖家佣金0%跳回6%/9%。同页称Etsy英法意西土耳其等非美卖家Regulatory Operating Fee1月1日更新但未给新旧对照，入册前须核Etsy官方，未确认数值不作锚。商业利益：追踪站流量与工具导流。"
+          "note": "费率变化：Grailed Holiday免佣2026-12-31结束，恢复售价120美元以下6%（最低1.99美元）、120美元及以上9%，支付处理费另计，卖家佣金0%跳回6%/9%。同页称Etsy英法意西土耳其等非美卖家Regulatory Operating Fee1月1日更新但未给新旧对照，入册前须核Etsy官方，未确认数值不作锚。商业利益：追踪站流量与工具导流。 2027-01-02复核：SellerFeeTools核Etsy费率卡称1月1日无费率变化、现行卡为2026-06-22版，监管运营费更新说法多源未见，以Etsy官方费率页为准。"
         },
         {
           "title": "Dreamscape开店上线：订阅档换佣金率6.5%/4%/2%加AI素材点数另售",
@@ -3571,6 +3611,110 @@ const catalog = {
           "url": "https://globalselling.amazon.com/news/news-notics-261105",
           "grade": "A",
           "note": "此前无单独促销费，现与优惠券/秒杀费结构对齐，退货不退费，2月起促销费改月结。改变多买促销边际成本与选品/广告素材测算，小额促销固定费占比高。商业利益：官方条款。"
+        },
+        {
+          "title": "TikTok Shop泰国站1月1日新佣金表：Mall多数类目上调2.14个百分点，广告支出超营收3%换1.07个百分点抵扣",
+          "author": "AMZ123跨境导航（引TikTok Shop商家学习中心规则）",
+          "date": "2027-01-01生效并报道",
+          "url": "https://www.amz123.com/kx/EvLh4NBh",
+          "grade": "B",
+          "note": "Mall与非Mall按三级子类目新表，手机/电脑/相机/金饰等不变；佣金基数税前售价减卖家优惠不含运费补贴；非Mall近30天GMV Max广告支出超总营收3%再降1.07个百分点，贵金属不计营收；整单退货全额退佣。与泰国政府小卖家回调区间11.24%至17.66%是两套口径不可混。局限：非Mall新表未单独发布，以后台扣费为准。商业利益：导航媒体流量。"
+        },
+        {
+          "title": "eBay美国站2月1日起Top Rated Plus 10%成交费折扣与Service Metrics挂钩，Very High即失去折扣",
+          "author": "Value Added Resource（引eBay致卖家邮件）",
+          "date": "2026-12-30邮件，2027-02-01生效",
+          "url": "https://www.valueaddedresource.net/ebay-top-rated-plus-update/",
+          "grade": "B",
+          "note": "未收到或与描述不符任一Very High即失去徽章与10%可变成交费折扣至重新达标；每月20日评估，Very High须至少10个不同买家。13.6%标准类目叠加既有附加费有效费率由17.24%升至18.6%，单失去折扣约每10万美元合格销售额多付1360美元。注意INAD附加费5%至6%是既有规则非新增。局限：邮件截图转述，帮助页未更新，单类目影响范围未明。"
+        },
+        {
+          "title": "Amazon印度站2027两波费改：1月5日结单费与24类目转介费，2月1日FBA区域/全国重量处理费合并54卢比",
+          "author": "出海网（引Amazon.in卖家论坛公告与费用页）",
+          "date": "2026-12-14公告，2027-01-05与02-01生效",
+          "url": "https://www.chwang.com/article/213802006600",
+          "grade": "B",
+          "note": "结单费500卢比及以下加1卢比、以上加2卢比；24类目转介费重定价新增4类，1000卢比以内多数仍0%，户外运动玩具10.5%降至3.5%、电子设备11%升至12%；FBA首500克区域39/全国65卢比合并统一54卢比，全国单占比约57.7%为盈亏分界；费用另加18% GST。中国主体多经本地主体参与。局限：二手整理，个别类目口径待核。"
+        },
+        {
+          "title": "抖音千川全域投放1月4日强制升级乘方：达人佣金纳入综合营销ROI，24小时净成交出价",
+          "author": "亿邦动力（转平台通知）",
+          "date": "2026-12-24报道，2027-01-04起旧全域计划停新建",
+          "url": "https://m.ebrun.com/731291.html",
+          "grade": "B",
+          "note": "乘方新增达人营销含佣金出价、素材创意撮合、平台出资优惠券/运费险/分期免息、24小时净成交出价；优化目标由净成交ROI改综合营销ROI，达人佣金与团长服务费纳入成本，开启含佣金出价后ROI数值可能因口径降低；一键升级保留计划与模型。直接改变广告素材与达人佣金成本核算。局限：平台称GMV最高增26%至45%未披露样本，不可作保底。"
+        },
+        {
+          "title": "USPS 1月17日包裹价平均涨5.9%并转11%永久燃油附加费，20%邮资误差费12月31日被叫停",
+          "author": "Tech Labs与Value Added Resource（引USPS申报与PRC批准）",
+          "date": "2027-01-17生效，误差费2026-12-31暂缓",
+          "url": "https://tech-labs.co/guides/usps-rate-increase-2027/",
+          "grade": "B",
+          "note": "Ground Advantage/Priority等基础价平均加5.9%、国际加7.9%；临时8%附加费到期转永久11%燃油附加费，净涨约8.8%非简单叠加；条码错误5美元/件、缺重量尺寸3美元扩至全部包裹、超大超重上限200升至400美元；原定20%邮资误差补收在多平台反对后暂缓无新日期。独立站/POD/二手卖家履约成本确定上移，平台按含运费总额抽佣会二次放大。局限：以Postal Explorer价表为准，平台折扣各异。"
+        },
+        {
+          "title": "美国232木制品关税1月1日上调：软垫木家具25%升至30%，橱柜浴室柜25%升至50%",
+          "author": "AEG Accelerator（引官方公告文件整理）",
+          "date": "2027-01-01生效",
+          "url": "https://aegaccelerator.com/blog/us-tariffs-january-2027-brand-pricing/",
+          "grade": "B",
+          "note": "有协议国家除外；到岸成本为MFN加301加232品类税三层；观察点1月5日新301意见截止、1月9日对华178项301排除到期，800美元de minimis仍暂停。家具/橱柜跨境大类目品类税跳升。局限：咨询机构获客内容，逐SKU须按HTS与原产地核，301新提案未生效不可写成已征。"
+        },
+        {
+          "title": "中国22类电池产品出口退税1月1日归零：6%降至0%以报关出口日判定",
+          "author": "INSIGHT BRIEF（引财政部/税务总局公告）",
+          "date": "2026-12-30报道，2027-01-01起取消",
+          "url": "https://insightbriefnews.com/zh/a/battery-vat-rebate-6-to-zero-1007-20261230.html",
+          "grade": "B",
+          "note": "含锂离子蓄电池在内22税目退税由2026年4至12月6%降至0%（2024年底13%）；2026年已定价已生产订单只要2027年报关同样无退税，直接改写电芯/模组/储能柜及含电池跨境品FOB报价。局限：预定节点到期，合同涨幅分担未确认；仅22税目非所有含电产品。"
+        },
+        {
+          "title": "TikTok Shop客服执法取消48小时预警1月4日起直接扣分，墨西哥直邮本地段按较大重量计费",
+          "author": "云登指纹浏览器汇总；AMZ123墨西哥价卡",
+          "date": "2027-01-01报道，客服执法01-04起",
+          "url": "https://www.yunlogin.com/news/6320",
+          "grade": "C",
+          "note": "客户沟通违规处罚前48小时预警取消，违规直接扣AHR分严重可关店；AHR 1至50分交易处罚由永久禁改暂停14天。墨西哥站中国直邮本地段计费重量取维护重量与中转仓出库计费重量较大值，体积重超实重1.5倍按长宽高除8000。AI客服话术与人工排班成本上升。局限：厂商引流汇总未附官方原文，以后台为准。"
+        },
+        {
+          "title": "Shopee罚分按配送渠道拆分（印尼1月12日、马来1月19日）附国内电商规则组1月1至9日",
+          "author": "云登汇总（印尼）；AMZ123（马来卖家通知）",
+          "date": "2027-01-12与01-19起",
+          "url": "https://www.yunlogin.com/news/6321",
+          "grade": "C",
+          "note": "印尼取消率/退货率/延迟率按常规、即时、即时优先、当天四渠道分别核算，即时骑手取件至交付超15分钟判延迟，服务限制延至2月22日；马来3PF及一店多运标准与即时分别展示累计罚分，履约违规仅计实际渠道。罚分由全店合并改渠道隔离，即时单不再拖累常规。局限：二手转述卖家通知，阈值以后台为准。 同期国内规则组（云登汇总，C级）：淘宝直播营销玩法1月9日生效须用平台工具、单场同一消费者奖励不超5万元；快手违规分处置三期1月7日生效；拼多多1月类目调整1月7日生效；微信小店朋友赞补贴1月1日停止；Amazon Best Deal促销费2月起改活动结束后首个账期结算。细则待官方复核。"
+        },
+        {
+          "title": "阿里国际站1月4日六类目新签会员准入收紧：须金品诚企或出口通加保证金",
+          "author": "AMZ123（引阿里巴巴国际站公告）",
+          "date": "2026-12-29公告，2027-01-04实施",
+          "url": "https://www.amz123.com/kx/30nZYX69",
+          "grade": "B",
+          "note": "新签经营男鞋女鞋香水香氛运动户外服装等类目须经金品诚企或出口通加保证金路径；保证金按新签账号收与会员费分开，存量按原合同；售假关店扣划剩余保证金100%最高5万元。与在册1688半托管扩张叙事相反，国际站侧同步抬高准入门槛。局限：保证金逐类金额未给出。"
+        },
+        {
+          "title": "Google Merchant Center商品图500乘500强制线1月31日生效，自动放大1月14日默认开启",
+          "author": "Google Merchant Center Help官方；Search Engine Roundtable",
+          "date": "2027-01-31强制，自动放大01-14默认开",
+          "url": "https://support.google.com/merchants/answer/16989427",
+          "grade": "A",
+          "note": "image_link与附加图全类目最低分辨率由100乘100（服装250乘250）升至500乘500推荐1500乘1500；主图不达标拒批、附加图不展示；自动图片改进可放大低清图，对已通知未退出账户1月14日自动开启，覆盖层移除仍手动。独立站/POD存量feed须1月31日前批量换图，AI放大图与实物一致性仍商家担责。商业利益：Google推广购物面。"
+        },
+        {
+          "title": "Etsy Share and Save自带流量返佣1月4日由6.5%回落至4%，非美监管费1月1日更新多源核查未见",
+          "author": "MerchSurvey与SellerFeeTools（核Etsy费率卡）",
+          "date": "2027-01-04后恢复4%，费率卡2027-01-01核查",
+          "url": "https://www.merchsurvey.com/blog/etsy-s-january-2027-changes-what-print-on-demand-sellers-need-to-do-before-each-",
+          "grade": "B",
+          "note": "自有链接订单假期期全额返6.5%交易费，1月4日后恢复标准4%（点击后30天内下单，Offsite Ads末次点击优先），到手率回落2.5个百分点。同时核查称Etsy 1月1日无费率变化、现行费率卡为2026-06-22版，监管运营费上次更新亦在2026-06-22，与在册待核说法冲突，以官方费率页为准。局限：卖家工具站，返佣为预定到期非新政策。"
+        },
+        {
+          "title": "Temu爱荷华州800万美元和解：居民数据须存美国境内服务器，安全警报后2个工作日内下架",
+          "author": "AMZ123（转述州总检察长宣布）",
+          "date": "2026-12-31宣布，2027-01-01报道",
+          "url": "https://www.amz123.com/t/SghqTbSl",
+          "grade": "B",
+          "note": "500万美元补偿消费者、100万美元捐赠，Temu须将爱荷华居民个人数据存于美国实体拥有控制的境内服务器，安全警报后2个工作日内下架相关商品。平台执法与数据本地化信号，与在册Temu招商机制不同，作风险观察。局限：二手转述，未直读和解文本。"
         }
       ],
       "notes": []
@@ -4194,6 +4338,22 @@ const catalog = {
           "url": "https://www.inferse.com/871967/ai-support-agents-with-a-price-per-resolution/",
           "grade": "B",
           "note": "价格梯：HubSpot 0.50、Help Scout 0.75、Re:amaze 0.85、Front 0.89、Gorgias 0.90、Intercom Fin 0.99、Kayako 1.00、Zendesk 1.50承诺量、Salesforce 2.00美元/解决；另3家不公开单价。各家解决定义不同且多须另付席位/平台费，不能直接比价。商业利益：评测站引流。"
+        },
+        {
+          "title": "Creatio 2027新定价：每许可含10000 AI Credits/年、Growth版退役、最低合同额15000美元",
+          "author": "Creatio官方新闻页",
+          "date": "2027-01-01生效",
+          "url": "https://www.creatio.com/company/news/25139",
+          "grade": "A",
+          "note": "AI用量由单独购买转入席位打包；版本简化Enterprise/Unlimited两档砍低档；最低合同额15000美元抬高中小客户门槛；Bank.AI 35美元/用户/月、CPQ 10美元/用户/月。局限：未给Credits与token/任务换算，存量Growth续约处理未说明。商业利益：厂商定价获客。与在册2026-12-15版Credits加顾问小时结构不同。"
+        },
+        {
+          "title": "医保AI拒付限制扩至乔治亚、犹他、爱荷华三州，与科罗拉多同日生效",
+          "author": "RoundsMed（引各州立法记录）",
+          "date": "2027-01-01生效",
+          "url": "https://roundsmed.tech/story/state-laws-health-insurers-ai-denials-january-2027-colorado-georgia-utah-iowa",
+          "grade": "B",
+          "note": "乔治亚SB 444、犹他SB 319、爱荷华HF 2635与科罗拉多HB26-1139同日生效：医疗必要性拒付不得仅凭AI输出须临床复核，犹他另要求披露AI审核使用，爱荷华要求合格医师或临床同行附签署声明；AI仍可加速批准，限制只在拒绝端，自保雇主计划一般不在射程。同一机制由单州扩多州，医疗AI交付合规覆盖实质扩大。局限：二手汇总未逐条核法条，罚则待监管。"
         }
       ],
       "notes": []
@@ -4968,6 +5128,86 @@ const catalog = {
           "url": "https://www.invedeck.com/en/learn/media/2027-01-01-tencent-cloud-tdsql-boundless-repricing/",
           "grade": "B",
           "note": "仅大陆区部分内存、增强云盘与CPU配置，预付实例本周期保留旧价下周期切换。内存密集型数据库与知识库部署成本显著上移。局限：未核官方原文，实际折扣价未知。商业利益：资讯站流量。"
+        },
+        {
+          "title": "Seeweb 2027 GPU服务器涨价6%至46.5%，12个月承诺价仍高于12月按需价",
+          "author": "cloud-pricing.undefined83.com（云价格目录站逐项对照）",
+          "date": "2027-01-01发布生效",
+          "url": "https://cloud-pricing.undefined83.com/blog/scaleway-seeweb-price-rise-2027-01",
+          "grade": "B",
+          "note": "七款同日上调：A100 0.99升至1.45欧元/卡时加46.5%、H100 1.89升至2.60加37.6%、L4加31.6%、H200/B300各加19.2%（未含VAT按需）；H100签12个月承诺2.21欧元/时仍高于12月无承诺1.89。长约折扣被涨价击穿。局限：非官方原文直读，存量保价未明。商业利益：价格站流量。"
+        },
+        {
+          "title": "Cloudflare R2 Standard存储涨23.3%至0.0185美元/GB月，新订阅1月1日生效存量3月15日切换",
+          "author": "Cloudflare官方文档与changelog",
+          "date": "2026-12-08宣布，2027-01-01新订阅生效",
+          "url": "https://developers.cloudflare.com/r2/pricing/",
+          "grade": "A",
+          "note": "1TB约14.85升至18.32美元/月扣免费后；新开或重开按量订阅立即新价，存量保旧价至2027-03-15，合同续约才变；Infrequent Access与操作费不变出站仍免费。取消后重开即触发新价是易踩计费陷阱，数据集/部署存储成本确定上移。商业利益：Cloudflare收费方。"
+        },
+        {
+          "title": "Cheap GPUs元旦报告：B200中位单日涨8.3%至8.49美元与H100跌5%分化，消费卡出租月收益锚更新",
+          "author": "Cheap GPUs / The Teraflop Tribune（价格报告站）",
+          "date": "2027-01-01报告，出租页数据至01-02",
+          "url": "https://cheap-gpus.com/reports/2027-01-01",
+          "grade": "B",
+          "note": "B200中位8.49美元/卡时7日加1.5%30日加7.2%，H100中位3.24单日负5%，B300 10.61七日加17.9%，4090 0.370、5090 0.720；出租测算扣电费后4090按50%/75%/90%出租率月约110/166/199美元未扣平台费磨损税。局限：第三方指数取各供应商最便宜按需价中位，预测市场隐含价非报价。商业利益：价格站导流。"
+        },
+        {
+          "title": "LLM Opex元旦牌价：DeepInfra Gemini 3.7 Flash翻倍，Fireworks上Kimi K3.2 Flash且Flex缓存免费",
+          "author": "LLM Opex（公开牌价采集周报）",
+          "date": "2027-01-01采集",
+          "url": "https://llmopex.com/api/newsletter/pdf?days=7",
+          "grade": "B",
+          "note": "DeepInfra gemini-3.7-flash输入0.75升至1.50、输出3.75升至7.50美元/百万token Batch同步翻倍；Together DeepSeek V4.1 Flash spot输出0.24升至0.30；Fireworks Kimi K3.2 Flash 0.15/0.60、Flex档0.075/0.30且缓存输入0，Nebius同模型0.30/1.20跨聚合商2倍价差。仅牌价不含承诺折扣。商业利益：周报订阅流量。"
+        },
+        {
+          "title": "界面新闻：OpenAI 2027年拟采购1亿小时具身数据约50亿美元，传感器厂商转做数据生意",
+          "author": "界面新闻（媒体调查）",
+          "date": "2026-12-31前后",
+          "url": "https://www.jiemian.com/article/15510806.html",
+          "grade": "B",
+          "note": "据报道OpenAI 2026年数据采购近2000万小时占北美具身采购六至七成，数据商称2027年拟采购1亿小时对应约50亿美元；标注后双目约200元/小时、真机遥操作与触觉500至1000元/小时；速腾聚创、禾赛等空间相机厂商以采集清洗对齐入局，良率决定价值。局限：关键数字匿名数据商透露未审计，OpenAI未确认。商业利益：受访厂商卖设备/数据。"
+        },
+        {
+          "title": "Translated收购TAUS 74亿词语言数据资产整库买断IP，价格未披露",
+          "author": "Translated公司公告，经Data Licensing News报道",
+          "date": "2026-09交割，12-28宣布，2027-01-01报道",
+          "url": "https://datalicensingnews.com/news/translated-buys-7-4-billion-words-taus-language-data/",
+          "grade": "A",
+          "note": "74亿词480加语言对平行语料/翻译记忆/领域数据集及全部知识产权归Translated用于Lara翻译AI训练，TAUS公司保持独立。垂直语料整库资产收购、卖方退出所有权的样本，不同于在册授权分成按查询出售。局限：买断价未公开无法算单价。商业利益：买方宣传。"
+        },
+        {
+          "title": "Silicon Data 2026复盘：GPU租金涨而token价跌，盈亏平衡吞吐量自峰值回落17%至28%",
+          "author": "Silicon Data博客（算力价格指数商）",
+          "date": "2026-12-31前后，数据至12-29",
+          "url": "https://www.silicondata.com/blog/compute-has-more-than-one-price-2026",
+          "grade": "B",
+          "note": "2026-05-31至12-29租金指数B200加37%、H200加31.5%、H100加15.8%，同期token指数各跌约30%；覆盖租金盈亏平衡吞吐量12-28 H100开源价2176 tok/s、B200 5091 tok/s较峰值低27%/28%但仍较5月高约65%/96%；NYMEX租金期货CFTC审查延至2027-01-08。给出租金token残值债务四价背离框架。局限：指数样本偏开发者流量，指数商有卖指数利益。"
+        },
+        {
+          "title": "GPU二级市场2027渠道清单：Backchannel零佣金撮合、EverXCloud卖家免佣至1月12日、Ornn Relisting上线",
+          "author": "cleverhack.com（GPU市场指南站）",
+          "date": "2027-01-01更新",
+          "url": "https://cleverhack.com/gpu-marketplaces",
+          "grade": "C",
+          "note": "Computable/Backchannel转需求供给撮合上架免费零佣金；Ornn Relisting卖家自定价转售闲置GPU；EverXCloud平台代收代付卖家免佣至2027-01-12；转租多需原厂商批准与承租方信用审查原承租人仍担责。跨厂商二级市场结构不同于在册厂商内预留转售。局限：指南汇总未逐家核成交，可能含导流，须复核官方页。"
+        },
+        {
+          "title": "腾讯云TencentDB for MySQL 1月1日取消按量阶梯定价，长时运行实例可能涨价",
+          "author": "腾讯云官方公告",
+          "date": "2027-01-01 16:00北京时间生效",
+          "url": "https://www.tencentcloud.com/announce/detail/101609",
+          "grade": "A",
+          "note": "本地盘版双节点三节点四节点只读实例取消按量三档时长折扣（原96小时360小时分档）统一标准按量单价，云盘版不受影响；官方明示长时连续运行原享第三档价者成本可能上升。影响自建部署与云转售长时实例成本模型。局限：未给新旧单价对照，涨幅按规格核。"
+        },
+        {
+          "title": "Aguasto复盘：前缀缓存失效使50轮Agent会话成本放大3.8至10.9倍",
+          "author": "Aguasto工程博客（推理服务商）",
+          "date": "2027-01-01",
+          "url": "https://www.aguasto.com/blog/prefix-caching-agent-economics",
+          "grade": "B",
+          "note": "六款开源模型50轮会话565.5万输入token中544.88万为重复前缀，有缓存复用0.0485至1.5762美元，失去复用0.3836至9.3680美元；新输入价为缓存价约18.6至20倍；旧截图重编码使缓存占比0.96降至0.03。提示词排序与前缀稳定性是聚合自建API毛利乘数级变量。局限：厂商自有牌价测算，卖推理服务有利益。"
         }
       ],
       "notes": []
@@ -5898,6 +6138,14 @@ const catalog = {
           "url": "https://www.llms.blog/posts/3-99-to-record-19-99-to-explain-the-ai-security-camera-price-ladder-of-late-2026",
           "grade": "B",
           "note": "Blink拆ai档Basic ai 6.99/Plus ai 19.99美元对无AI 3.99/11.99；Ring视频描述/熟脸/对话搜索入19.99 Pro档另售Pro Intelligence 5美元/月/台；Wyze Pro AI附加包4.99美元/月/台；三家顶配年价收敛199.99美元；Ring真人值守39.99至99美元/月。局限：12月快照促销价与常价并存。商业利益：内容站流量。AI附加费成独立价格带约加3至8美元/月。"
+        },
+        {
+          "title": "CES 2027预览强制订阅型AI眼镜：Gobi Sense取消订阅即停采集，Moonix 399美元含一年后29.80美元/月",
+          "author": "VR.org（CES 2027眼镜专题汇总参展商信息）",
+          "date": "2027-01-01更新，产品多为01-06发布",
+          "url": "https://vr.org/ces-2027",
+          "grade": "C",
+          "note": "Gobi Sense无屏常开采集预订449美元强制订阅9.99美元/月取消即停采集，原始音视频48小时删转写保留；Moonix会议纪要眼镜399美元含一年顶级计划之后29.80美元/月；Lawaken X Pro众筹119美元起预计2027年Q4销售。硬件功能被订阅开关控制的新样本。局限：展前预告价与交付可能1月6日变更，CES开幕后再核。商业利益：参展商获客。"
         }
       ],
       "notes": []
@@ -6758,6 +7006,14 @@ const catalog = {
           "url": "https://www.pcmarket.com.hk/google-gemini-ai-rules-get-stricter-on-january-5/",
           "grade": "B",
           "note": "新版Generative AI Prohibited Use Policy覆盖Gemini及全部Google生成式AI；删除为了欺骗主观前提，谎报生成内容来源即违规（教育/记录/科学/艺术例外）；执法阶梯可限制暂停终止各产品服务访问不限AI本身；非自愿私密内容扩至任何形式；逆向工程提取复制模型明文入政策。局限：未直读政策原文，连坐执行尺度未明。商业利益：媒体流量。抬高刷量冒充深伪分发封号成本。"
+        },
+        {
+          "title": "纽约州RAISE Act 1月1日生效：前沿模型开发商强制登记，重大安全事故72小时上报",
+          "author": "纽约州州长办公室官方新闻稿",
+          "date": "2027-01-01生效",
+          "url": "https://www.governor.ny.gov/news/governor-hochul-holds-ai-developers-accountable-new-yorks-nation-leading-raise-act-now-effect",
+          "grade": "A",
+          "note": "在纽约运营前沿开发商须向DFS下属DIGIT登记，关键安全事故72小时内经门户上报、涉即时死亡重伤24小时通知，发布新或重大变更前沿模型发透明度报告；已登记Anthropic、Google、Meta、Microsoft、OpenAI、SpaceX Super Intelligence六家；公众可举报。门槛为超1e26 FLOPs与年营收超5亿美元，对中小开源去对齐无直接义务，价值在托管分发合规与举报通道信号。"
         }
       ],
       "notes": [
